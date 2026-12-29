@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台灣信用卡優惠匯集</title>
+<meta name="description" content="依通路、發卡銀行與卡片層級，查詢台灣各銀行的信用卡優惠。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#where"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1c10 0 17 7 17 16 0 11-17 22-17 22S3 28 3 17C3 8 10 1 20 1z" fill="#ff6b5e"/><rect x="10" y="10" width="20" height="14" rx="3" fill="#fff"/><path d="M10 14h20v3.500H10z" fill="#2563eb"/><rect x="13" y="19.500" width="5" height="2.500" rx="1" fill="#ffb400"/></svg>台灣信用卡優惠匯集</a>
+    <nav aria-label="主選單">
+      <a href="#where" data-tab="where" data-icon="i-pin">去哪裡刷</a>
+      <a href="#cards" data-tab="cards" data-icon="i-card">我有哪張卡</a>
+      <a href="#wallet" data-tab="wallet" data-icon="i-wallet">卡包<span class="tally" id="walletCount" hidden></span></a>
+      <a href="#saved" data-tab="saved" data-icon="i-heart">收藏<span class="tally" id="savedCount" hidden></span></a>
+      <a href="#calc" data-tab="calc" data-icon="i-calc">試算</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="foot"><div class="wrap">
+  <details>
+    <summary><h2>資料來源與更新</h2><span id="sourceNote"></span></summary>
+    <p class="beige">米色字：優惠不是由銀行網站發布，或最近一次抓取失敗、沿用先前資料。</p>
+    <ul id="sources"></ul>
+    <p>標示「人工整理」的機構，優惠來自購物平台、新聞與信用卡資訊網站，或銀行官網的個別頁面，不會每天自動更新，過期會自動下架；其中陽信、安泰、第一、遠東在樂天市場的活動每天自動更新。取自非官網來源的，每筆都附出處。</p>
+    <p>「我有哪張卡」的卡片清單於 2026/12/29 整理自各銀行官網；華南、合庫、中信、兆豐、新光、三信、華泰的官網清單讀不完整，以 iCard.AI 補足。發卡組織與多數卡面圖整理自 iCard.AI，其餘約 120 張取自各銀行官網，第一、星展、華南有 4 張取自 Roo.Cash，永豐與星展另有數張為人工補上；優惠縮圖取自該活動的官網頁面，官網沒有附圖的改用 Unsplash 情境照片；新發卡資訊於 2026/12/29 人工整理，上市滿一年後不再顯示；銀行標誌取自各銀行官網與維基百科，發卡組織標誌取自維基共享資源。圖案權利屬於各銀行與發卡組織，層級的卡面只是該層級其中一張卡的示意，實際發行種類以銀行為準。</p>
+    <p>其餘優惠整理自各銀行官網公開頁面，分類、卡別與回饋率由程式依官網文字判讀，可能有遺漏或誤判。</p>
+  </details>
+  <details>
+    <summary><h2>目前沒有收錄優惠的發卡機構</h2><span id="unlistedNote"></span></summary>
+    <p>官網無法自動讀取，其他公開平台也沒有查到可核對的優惠，請直接到官網查詢。</p>
+    <ul id="unlisted"></ul>
+  </details>
+  <p class="fine">實際條件、名額與上限以銀行官網公告為準。本站與各銀行無隸屬關係。謹慎理財，信用至上。</p>
+</div></footer>
+<noscript><p class="wrap">此網站需要啟用 JavaScript 才能篩選優惠。</p></noscript>
+<script src="data/offers.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

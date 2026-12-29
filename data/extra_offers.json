@@ -1,0 +1,1279 @@
+{
+ "checked": "2026-12-29",
+ "offers": [
+  {
+   "bank": "ctbc",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/ctbcbank-credit-card-recommend/",
+   "title": "LINE Pay卡 國外實體消費最高5%回饋",
+   "summary": "登錄後刷卡才算，加碼部分每月上限450點，每週二開放登錄。",
+   "cats": [
+    "overseas"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": true
+  },
+  {
+   "bank": "ctbc",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/ctbcbank-credit-card-recommend/",
+   "title": "uniopen聯名卡 國外實體消費最高11%回饋",
+   "summary": "加碼8%的部分每月上限500點，免登錄。",
+   "cats": [
+    "overseas"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "ctbc",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/ctbcbank-credit-card-recommend/",
+   "title": "uniopen聯名卡 統一集團通路最高7%回饋",
+   "summary": "基本3%，每月到不同品牌單筆滿199元再逐級加碼，兩項加碼每月各有500點上限。",
+   "cats": [
+    "grocery",
+    "food"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "ctbc",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/ctbcbank-credit-card-recommend/",
+   "title": "ALL ME卡 指定電商、超商、百貨美妝3%回饋",
+   "summary": "需綁Pi拍錢包、Hami Pay等指定支付，加碼2%每月上限200點。",
+   "cats": [
+    "online",
+    "grocery",
+    "shopping",
+    "beauty"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "ctbc",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/ctbcbank-credit-card-recommend/",
+   "title": "和泰聯名卡 iRent、yoxi等通路最高10%回饋",
+   "summary": "用和泰Pay綁卡付款，加碼9%與其他通路共用每月800點上限。",
+   "cats": [
+    "transport"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "ctbc",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/ctbcbank-credit-card-recommend/",
+   "title": "中油聯名卡 中油Pay儲值最高4%紅利金",
+   "summary": "單筆儲值滿500元回饋2%，每週一滿3,000元再加2%。",
+   "cats": [
+    "transport"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "ctbc",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/ctbcbank-credit-card-recommend/",
+   "title": "LaLaport聯名卡 台中館內餐飲4%回饋",
+   "summary": "指定超市2%、生日當月6%，加碼每月上限500點。",
+   "cats": [
+    "shopping",
+    "food"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "ctbc",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/ctbcbank-credit-card-recommend/",
+   "title": "foodpanda聯名卡 單筆滿288元享5%回饋",
+   "summary": "加碼部分每月上限200元，全體卡友共用每月總額度，常提早用完。",
+   "cats": [
+    "delivery"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "ctbc",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/ctbcbank-credit-card-recommend/",
+   "title": "Agoda聯名卡 Agoda訂房3%回饋",
+   "summary": "生日當月6%，回饋為只能折抵Agoda的A金。",
+   "cats": [
+    "stay"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "ctbc",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/ctbcbank-credit-card-recommend/",
+   "title": "Agoda聯名卡 高鐵、台鐵與指定餐飲最高5%回饋",
+   "summary": "加碼部分每月上限500 A金。",
+   "cats": [
+    "transport",
+    "food"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "ctbc",
+   "by": "寶可孟部落格",
+   "url": "https://pokem.tw/ctbcbank-2027-creditcard-notice/",
+   "title": "酷玩卡 2027年指定網購、電信與中油紅利3倍",
+   "summary": "網購由5倍、電信由4倍調降為3倍，生日當月網購加碼取消。",
+   "cats": [
+    "online",
+    "bills",
+    "transport"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null
+  },
+  {
+   "bank": "ctbc",
+   "by": "寶可孟部落格",
+   "url": "https://pokem.tw/ctbcbank-2027-creditcard-notice/",
+   "title": "享想生活卡 2027年指定通路紅利3倍",
+   "summary": "六大指定通路由6倍調降為3倍，日本與韓國交易不再給點。",
+   "cats": [
+    "shopping"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null
+  },
+  {
+   "bank": "first",
+   "by": "蝦皮幫助中心",
+   "url": "https://help.shopee.tw/portal/4/article/79765",
+   "title": "蝦皮購物 累積滿5,000元享10%現金回饋",
+   "summary": "回饋上限500元，限量1,500份，12/16下午3點起登錄。",
+   "cats": [
+    "online"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "register": true
+  },
+  {
+   "bank": "first",
+   "by": "蝦皮幫助中心",
+   "url": "https://help.shopee.tw/portal/4/article/79765",
+   "title": "蝦皮購物 單筆分期滿10,000元享2%現金回饋",
+   "summary": "回饋上限1,500元，限量500份，12/16下午3點起登錄。",
+   "cats": [
+    "online"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "register": true
+  },
+  {
+   "bank": "first",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/firstbank-credit-card/",
+   "title": "iLEO卡 綁指定行動支付單筆滿1,000元享3%回饋",
+   "summary": "適用LINE Pay、街口支付，加碼每月上限200元；台灣Pay另有每月上限100元。",
+   "cats": [
+    "pay"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "first",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/firstbank-credit-card/",
+   "title": "iLEO卡 ChatGPT、Netflix、Disney+最高7%回饋",
+   "summary": "需先領券，加碼每月上限200元。",
+   "cats": [
+    "fun"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "first",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/firstbank-credit-card/",
+   "title": "綠活卡 大眾運輸、健身與綠色消費5%回饋",
+   "summary": "當月一般消費滿1,000元才適用，每月上限200元。",
+   "cats": [
+    "transport",
+    "fun"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null,
+   "cap": 200
+  },
+  {
+   "bank": "first",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/firstbank-credit-card/",
+   "title": "icash聯名卡 7-ELEVEN單筆滿150元享10%回饋",
+   "summary": "用icash Pay付款，每月上限100點，有每月總額度。",
+   "cats": [
+    "grocery"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "first",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/firstbank-credit-card/",
+   "title": "icash聯名卡 綁全支付、中油Pay等享3%回饋",
+   "summary": "每月上限300元；全聯與7-ELEVEN消費不適用。",
+   "cats": [
+    "pay"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": true
+  },
+  {
+   "bank": "first",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/firstbank-credit-card/",
+   "title": "桃園認同卡 國外外幣消費最高4%回饋",
+   "summary": "其中2%需設定電子帳單或自動扣繳，每月上限1,000元；新戶另加1%。",
+   "cats": [
+    "overseas"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "first",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/firstbank-credit-card/",
+   "title": "義享天地卡 餐廳、加油與高鐵3%回饋",
+   "summary": "單筆滿500元，每月回饋上限300元。",
+   "cats": [
+    "food",
+    "transport"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "first",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/firstbank-credit-card/",
+   "title": "宜蘭認同卡 餐飲、住宿與旅行社3%回饋",
+   "summary": "單筆滿300元並登錄才適用，每月上限300元。",
+   "cats": [
+    "food",
+    "stay",
+    "travel"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": true,
+   "cap": 300
+  },
+  {
+   "bank": "bot",
+   "by": "卡優新聞網（Yahoo 新聞）",
+   "url": "https://tw.news.yahoo.com/2026%E5%85%8D%E8%B2%BB%E6%A9%9F%E5%A0%B4%E6%8E%A5%E9%80%81-23-1%E5%AE%B6%E9%8A%80%E8%A1%8C%E4%BF%A1%E7%94%A8%E5%8D%A1%E5%84%AA%E6%83%A0%E6%87%B6%E4%BA%BA%E5%8C%85-070140650.html",
+   "title": "鈦金商旅卡 刷機票或團費享免費機場接送",
+   "summary": "出國機票或團費單筆滿3萬元送單程1次，滿8萬元送2次，有服務區域限制。",
+   "cats": [
+    "travel"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null,
+   "levels": "鈦金"
+  },
+  {
+   "bank": "skbank",
+   "by": null,
+   "url": "https://www.skbank.com.tw/CC-Activity",
+   "title": "義大聯名卡 義大皇家酒店優惠",
+   "summary": "持義大聯名鈦金卡入住或用餐優惠，內容見官網活動頁。",
+   "cats": [
+    "stay"
+   ],
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "skbank",
+   "by": "卡優新聞網（Yahoo 新聞）",
+   "url": "https://tw.news.yahoo.com/2026%E5%85%8D%E8%B2%BB%E6%A9%9F%E5%A0%B4%E6%8E%A5%E9%80%81-23-1%E5%AE%B6%E9%8A%80%E8%A1%8C%E4%BF%A1%E7%94%A8%E5%8D%A1%E5%84%AA%E6%83%A0%E6%87%B6%E4%BA%BA%E5%8C%85-070140650.html",
+   "title": "世界卡、無限卡 刷機票或團費享免費機場接送",
+   "summary": "6個月內刷國際線機票或團費單筆滿16,000元，且累計一般消費達標，次數依卡別不同。",
+   "cats": [
+    "travel"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "sunny",
+   "by": "卡優新聞網（Yahoo 新聞）",
+   "url": "https://tw.news.yahoo.com/2026%E5%85%8D%E8%B2%BB%E6%A9%9F%E5%A0%B4%E6%8E%A5%E9%80%81-23-1%E5%AE%B6%E9%8A%80%E8%A1%8C%E4%BF%A1%E7%94%A8%E5%8D%A1%E5%84%AA%E6%83%A0%E6%87%B6%E4%BA%BA%E5%8C%85-070140650.html",
+   "title": "陽信信用卡 刷機票或團費享機場接送",
+   "summary": "每年最多4次，需在服務前6個月內刷卡購買且單筆達標；不含鑫世界商務卡。",
+   "cats": [
+    "travel"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "tcbb",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/tcbbank-credit-card/",
+   "title": "My Sense御璽卡 LINE Taxi 20%回饋",
+   "summary": "當期非指定通路消費滿2,000元才適用，每月上限200元。",
+   "cats": [
+    "transport"
+   ],
+   "start": null,
+   "end": "2027-01-05",
+   "register": null,
+   "cap": 200
+  },
+  {
+   "bank": "tcbb",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/tcbbank-credit-card/",
+   "title": "My Sense御璽卡 行動支付、外送與影音10%回饋",
+   "summary": "含LINE Pay、街口、foodpanda、Netflix等，當期其他消費滿2,000元才適用，每月上限300元。",
+   "cats": [
+    "pay",
+    "delivery",
+    "fun"
+   ],
+   "start": null,
+   "end": "2027-01-05",
+   "register": null,
+   "cap": 300
+  },
+  {
+   "bank": "tcbb",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/tcbbank-credit-card/",
+   "title": "悠遊加油鈦金卡 加油最高20%回饋",
+   "summary": "當期一般消費滿3,000元回饋10%、滿20,000元回饋20%，每月上限分別為100元與500元。",
+   "cats": [
+    "transport"
+   ],
+   "start": null,
+   "end": "2027-01-05",
+   "register": null,
+   "cap": 500
+  },
+  {
+   "bank": "tcbb",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/tcbbank-credit-card/",
+   "title": "新光影城 2D數位全票66折",
+   "summary": "每人每日同場次限購2張，不含VISA金融卡。",
+   "cats": [
+    "fun"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "tcbb",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/tcbbank-credit-card/",
+   "title": "7-ELEVEN 綁icash Pay單筆滿150元享10%回饋",
+   "summary": "每月上限100點，全體每月限量1.5萬點。",
+   "cats": [
+    "grocery"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "tcbb",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/tcbbank-credit-card/",
+   "title": "台亞、福懋、山隆加油站 每公升最高折1.7元",
+   "summary": "自助加油折扣較高，山隆於週三優惠最多。",
+   "cats": [
+    "transport"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "rakuten",
+   "by": "樂天市場",
+   "url": "https://www.rakuten.com.tw/event/bank/",
+   "title": "樂天市場專屬連結辦卡 首刷送400元刷卡金",
+   "summary": "限180天內未持卡的新戶，核卡後45天內在樂天市場消費任一筆；限量80名。",
+   "cats": [
+    "online"
+   ],
+   "start": "2026-11-01",
+   "end": "2026-12-31",
+   "register": true
+  },
+  {
+   "bank": "sc",
+   "by": null,
+   "url": "https://www.sc.com/tw/credit-cards/signature-card/",
+   "title": "現金回饋御璽卡 一般消費1%現金回饋",
+   "summary": "不含保險費與學費；優先理財客戶的保險費另享1%。",
+   "cats": [
+    "other"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": null
+  },
+  {
+   "bank": "sc",
+   "by": null,
+   "url": "https://www.sc.com/tw/credit-cards/signature-card/",
+   "title": "現金回饋御璽卡 頂級餐廳兩人同行8折",
+   "summary": "需3個工作天前預約，每月限量50組，不含服務費。",
+   "cats": [
+    "food"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "sc",
+   "by": null,
+   "url": "https://www.sc.com/tw/credit-cards/signature-card/",
+   "title": "現金回饋御璽卡 國際機場接送優惠價675元起",
+   "summary": "需以本卡購買國際線機票，或刷團費8成以上，並事先預約。",
+   "cats": [
+    "travel"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "feib",
+   "by": null,
+   "url": "https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html",
+   "title": "快樂信用卡 指定百貨、超市、網購與LINE Pay最高6%回饋",
+   "summary": "當月指定通路刷滿5,000元回饋300元，每月限登錄15,000名。",
+   "cats": [
+    "shopping",
+    "grocery",
+    "online",
+    "pay"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": true,
+   "cap": 300
+  },
+  {
+   "bank": "feib",
+   "by": null,
+   "url": "https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html",
+   "title": "快樂信用卡 高鐵、台鐵刷滿3,000元享3%回饋",
+   "summary": "每月上限200元，需當月登錄。",
+   "cats": [
+    "transport"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": true
+  },
+  {
+   "bank": "feib",
+   "by": null,
+   "url": "https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html",
+   "title": "快樂信用卡 外幣消費每滿30,000元回饋600元",
+   "summary": "每月上限6,000元，需當月登錄；歐洲實體商店不列入。",
+   "cats": [
+    "overseas"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": true
+  },
+  {
+   "bank": "feib",
+   "by": null,
+   "url": "https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html",
+   "title": "快樂信用卡 悠遊卡自動加值5%回饋",
+   "summary": "每月上限50元，需當月登錄。",
+   "cats": [
+    "transport"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": true
+  },
+  {
+   "bank": "feib",
+   "by": null,
+   "url": "https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html",
+   "title": "快樂信用卡 桃園、小港機場周邊免費停車",
+   "summary": "刷機票或團費8成以上，或近期消費滿25,000元，兩機場各2次、每次最多7天。",
+   "cats": [
+    "travel",
+    "transport"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null
+  },
+  {
+   "bank": "feib",
+   "by": null,
+   "url": "https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html",
+   "title": "快樂信用卡 嘟嘟房、永固24TPS每日免費停車2小時",
+   "summary": "當月一般消費滿15,000元，次月適用，每場每月最多5次。",
+   "cats": [
+    "transport"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": null
+  },
+  {
+   "bank": "feib",
+   "by": null,
+   "url": "https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html",
+   "title": "快樂信用卡 香格里拉指定自助餐廳兩人同行一人免費",
+   "summary": "近兩期任一期帳單一般消費滿25,000元可用一次，另收原價一成服務費。",
+   "cats": [
+    "food"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": null
+  },
+  {
+   "bank": "feib",
+   "by": "Newtalk 新頭殼",
+   "url": "https://newtalk.tw/news/view/2026-12-28/1079112",
+   "title": "樂行卡 指定交通與旅遊最高5%回饋",
+   "summary": "含加油、租車、機票與指定旅遊平台，當期消費滿3,000元並登錄；兩類加碼每期各400元上限。",
+   "cats": [
+    "transport",
+    "travel"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": true,
+   "cap": 400
+  },
+  {
+   "bank": "scsb",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/scsb-credit-card-recommend/",
+   "title": "小小兵回饋卡 指定六大影城最高12%回饋",
+   "summary": "需設定帳戶自動扣繳，每期上限200元。",
+   "cats": [
+    "fun"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "scsb",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/scsb-credit-card-recommend/",
+   "title": "小小兵回饋卡 環球影城10%回饋",
+   "summary": "每期上限500元。",
+   "cats": [
+    "fun",
+    "overseas"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "scsb",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/scsb-credit-card-recommend/",
+   "title": "簡單卡 日本、韓國實體消費3%回饋",
+   "summary": "無上限；其他國外消費2%。",
+   "cats": [
+    "overseas"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "scsb",
+   "by": "CreditCards 信用卡社",
+   "url": "https://creditcards.com.tw/creditcard/scsb-credit-card-recommend/",
+   "title": "Teresa卡 餐廳、外送與指定網購3.8%回饋",
+   "summary": "每月上限380元；2027年續辦，但Yahoo拍賣、mo店+與餐廳儲值改為不適用。",
+   "cats": [
+    "food",
+    "delivery",
+    "online"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "scsb",
+   "by": "卡優新聞網（Yahoo 新聞）",
+   "url": "https://tw.news.yahoo.com/2026%E5%85%8D%E8%B2%BB%E6%A9%9F%E5%A0%B4%E6%8E%A5%E9%80%81-23-1%E5%AE%B6%E9%8A%80%E8%A1%8C%E4%BF%A1%E7%94%A8%E5%8D%A1%E5%84%AA%E6%83%A0%E6%87%B6%E4%BA%BA%E5%8C%85-070140650.html",
+   "title": "傳富理財世界卡、世界商務卡 免費機場接送",
+   "summary": "每年最多2次不限消費金額，另依三個月累計消費加贈。",
+   "cats": [
+    "travel"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "bok",
+   "by": "iCard.AI",
+   "url": "https://icard.ai/home/all_cards/channel_concept%2F5dccdfaf82d7a71059d90673",
+   "title": "高雄going鈦金卡 單筆滿1,000元最高1.2%回饋",
+   "summary": "國內外與網購皆適用，無上限；期限請向銀行確認。",
+   "cats": [
+    "other"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "tcbb",
+   "by": "卡優新聞網（Yahoo 新聞）",
+   "url": "https://tw.news.yahoo.com/2026%E5%85%8D%E8%B2%BB%E6%A9%9F%E5%A0%B4%E6%8E%A5%E9%80%81-23-1%E5%AE%B6%E9%8A%80%E8%A1%8C%E4%BF%A1%E7%94%A8%E5%8D%A1%E5%84%AA%E6%83%A0%E6%87%B6%E4%BA%BA%E5%8C%85-070140650.html",
+   "title": "世界卡 刷機票或團費享免費機場接送",
+   "summary": "一般消費滿8萬元並支付出國機票或團費達標，每年最多2次。",
+   "cats": [
+    "travel"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "hwatai",
+   "by": null,
+   "url": "https://www.hwataibank.com.tw/bank_announcement/30262/",
+   "title": "全支付綁定華泰信用卡 消費5%全點回饋",
+   "summary": "限全聯、大全聯以外的國內通路，用付款碼或掃碼付款；每週上限30點，每週限量4,000點，送完為止。",
+   "cats": [
+    "pay"
+   ],
+   "start": "2026-06-29",
+   "end": "2027-01-03",
+   "register": null,
+   "cap": 30
+  },
+  {
+   "bank": "hwatai",
+   "by": null,
+   "url": "https://www.hwataibank.com.tw/bank_announcement/29335/",
+   "title": "保費、旅行社單筆滿5萬元 紅利點數加倍",
+   "summary": "以華泰卡支付，加倍的點數沒有上限；須在活動期間內入帳。",
+   "cats": [
+    "bills",
+    "travel"
+   ],
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "hwatai",
+   "by": null,
+   "url": "https://www.hwataibank.com.tw/uncategorized/29343/",
+   "title": "限定卡友 當期一般消費滿3萬元加贈1,500點紅利",
+   "summary": "只限收到銀行簡訊通知的卡友；每期帳單限一次，保費與旅行社消費不計入。",
+   "cats": [
+    "other"
+   ],
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "cota",
+   "by": null,
+   "url": "https://www.cotabank.com.tw/card/doc/card_pdf_feedback.pdf",
+   "title": "樂活卡 一般消費1%現金回饋",
+   "summary": "1元起算，次月折抵帳款；沒有設定自動扣款時為0.9%。官網未載明期限。",
+   "cats": [
+    "other"
+   ],
+   "start": null,
+   "end": null,
+   "register": null,
+   "levels": "白金卡 普卡"
+  },
+  {
+   "bank": "cota",
+   "by": null,
+   "url": "https://www.cotabank.com.tw/card/doc/card_pdf_feedback.pdf",
+   "title": "一般晶片卡 當期消費滿1,001元享0.7%現金回饋",
+   "summary": "次月折抵帳款；沒有設定自動扣款時為0.5%。官網未載明期限。",
+   "cats": [
+    "other"
+   ],
+   "start": null,
+   "end": null,
+   "register": null,
+   "levels": "白金卡 普卡"
+  },
+  {
+   "bank": "cota",
+   "by": null,
+   "url": "https://www.cotabank.com.tw/card/doc/card_pdf_loha_new.pdf",
+   "title": "樂活卡 單筆滿2,000元分3期0利率0手續費",
+   "summary": "要在刷卡前先向銀行設定分期金額，刷完不能補辦；稅費、醫療與學雜費等不適用。官網未載明期限。",
+   "cats": [
+    "other"
+   ],
+   "start": null,
+   "end": null,
+   "register": true,
+   "levels": "白金卡 普卡"
+  },
+  {
+   "bank": "cota",
+   "by": null,
+   "url": "https://www.cotabank.com.tw/card/car-parking.htm",
+   "title": "白金卡 桃園機場周邊免費停車5天",
+   "summary": "刷國外旅遊全額交通票款或八成以上團費，且滿1萬元；出國3個營業日前電話預約，一年2次。官網未載明期限。",
+   "cats": [
+    "travel",
+    "transport"
+   ],
+   "start": null,
+   "end": null,
+   "register": true,
+   "levels": "白金卡"
+  },
+  {
+   "bank": "cota",
+   "by": null,
+   "url": "https://www.cotabank.com.tw/card/car-save.htm",
+   "title": "白金卡 24小時道路救援免費拖吊",
+   "summary": "一般道路20公里內免費，國道與快速道路10公里且1,500元內免費；一年3次，春節與天災期間每次加收600元。官網未載明期限。",
+   "cats": [
+    "transport"
+   ],
+   "start": null,
+   "end": null,
+   "register": null,
+   "levels": "白金卡"
+  },
+  {
+   "bank": "cota",
+   "by": null,
+   "url": "https://www.cotabank.com.tw/card/ShowData.aspx?sNo=435",
+   "title": "115年度刷卡繳稅免手續費",
+   "summary": "適用牌照稅、地價稅、房屋稅、綜合所得稅與汽機車公路養管費；這些款項沒有其他刷卡優惠。",
+   "cats": [
+    "bills"
+   ],
+   "start": null,
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "rakuten",
+   "by": null,
+   "url": "https://www.card.rakuten.com.tw/corp/ads/04.xhtml",
+   "title": "樂天Panda J卡 國內指定通路最高3%回饋",
+   "summary": "LINE Pay、街口、三大航空、七家加油站與12家旅行社適用；其中加碼2.5%每期帳單上限250元。",
+   "cats": [
+    "pay",
+    "travel",
+    "transport"
+   ],
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "rakuten",
+   "by": null,
+   "url": "https://www.card.rakuten.com.tw/corp/ads/04.xhtml",
+   "title": "樂天Panda J卡 日韓泰實體消費最高4%回饋",
+   "summary": "限日本、韓國、泰國當地實體交易；其中加碼2.5%每期帳單上限300元，其他海外消費1.5%無上限。",
+   "cats": [
+    "overseas"
+   ],
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "rakuten",
+   "by": null,
+   "url": "https://www.card.rakuten.com.tw/corp/ads/16.xhtml",
+   "title": "樂虎卡 LINE Pay、街口、台灣虎航最高3%回饋",
+   "summary": "一般消費0.5%刷卡金無上限，加碼2.5%為虎航點數，每期上限500點。",
+   "cats": [
+    "pay",
+    "travel"
+   ],
+   "start": "2026-01-07",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "rakuten",
+   "by": null,
+   "url": "https://www.card.rakuten.com.tw/corp/ads/16.xhtml",
+   "title": "樂虎卡 日本、韓國實體消費2%刷卡金",
+   "summary": "無上限，限當地實體交易。",
+   "cats": [
+    "overseas"
+   ],
+   "start": "2026-01-07",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "rakuten",
+   "by": null,
+   "url": "https://www.card.rakuten.com.tw/corp/ads/16.xhtml",
+   "title": "樂虎卡 台灣虎航購票最優8折",
+   "summary": "透過專屬連結購票85折，當月壽星8折；另享優先登機。官網未載明期限。",
+   "cats": [
+    "travel"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "rakuten",
+   "by": null,
+   "url": "https://www.card.rakuten.com.tw/corp/ads/11.xhtml",
+   "title": "樂翔卡 海外最優每6元累積1積分",
+   "summary": "無限卡海外6元、御璽卡海外12元累積1積分，國內都是18元1積分。官網未載明期限。",
+   "cats": [
+    "overseas",
+    "travel"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "rakuten",
+   "by": null,
+   "url": "https://www.card.rakuten.com.tw/corp/ads/09.xhtml",
+   "title": "桃猿卡 樂天市場與指定店面最高5%回饋",
+   "summary": "樂天Kobo與樂天旅遊也適用，回饋比例依卡別不同。官網未載明期限。",
+   "cats": [
+    "online",
+    "shopping"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "rakuten",
+   "by": null,
+   "url": "https://www.card.rakuten.com.tw/corp/ads/09.xhtml",
+   "title": "桃猿卡 樂天桃猿周邊商品最優8折",
+   "summary": "限桃猿指定實體店面，折扣依卡別不同；另有內野全票優惠。官網未載明期限。",
+   "cats": [
+    "fun",
+    "shopping"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "chb",
+   "by": null,
+   "url": "https://www.bankchb.com/frontend/mashup.jsp?funcId=f0f6e5d215",
+   "title": "VISA無限卡 國內0.8%、國外1.8%現金回饋",
+   "summary": "國外實體商店於2026年7月至12月加碼後為3%，加碼每月上限30,000元，歐盟實體商店除外。",
+   "cats": [
+    "overseas",
+    "other"
+   ],
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "chb",
+   "by": null,
+   "url": "https://www.bankchb.com/frontend/mashup.jsp?funcId=1b99b30a15",
+   "title": "Mastercard世界卡 國內0.8%、國外1.8%現金回饋",
+   "summary": "國外實體商店於2026年7月至12月加碼後為3%，加碼每月上限30,000元，歐盟實體商店除外。",
+   "cats": [
+    "overseas",
+    "other"
+   ],
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "chb",
+   "by": null,
+   "url": "https://www.bankchb.com/frontend/mashup.jsp?funcId=1b99b30a15",
+   "title": "Mastercard世界卡 Sisley生日禮",
+   "summary": "生日禮兌換方式與門市依官網公告。",
+   "cats": [
+    "beauty"
+   ],
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "chb",
+   "by": null,
+   "url": "https://www.bankchb.com/frontend/mashup.jsp?funcId=f0f6e5d215",
+   "title": "VISA無限卡 嬌蘭生日禮",
+   "summary": "生日禮兌換方式與門市依官網公告。官網未載明期限。",
+   "cats": [
+    "beauty"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "chb",
+   "by": null,
+   "url": "https://www.bankchb.com/frontend/mashup.jsp?funcId=62aed72f16",
+   "title": "My購卡 指定海外電商、旅遊與影音遊戲加碼4%回饋",
+   "summary": "一般消費1%，網購再加1%，週六日指定國內電商再加2%；加碼每月上限300元。",
+   "cats": [
+    "online",
+    "travel",
+    "fun"
+   ],
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "register": null
+  },
+  {
+   "bank": "chb",
+   "by": null,
+   "url": "https://www.bankchb.com/frontend/mashup.jsp?funcId=cdf27f7215",
+   "title": "My樂卡 指定六大通路加碼最高2.5%回饋",
+   "summary": "國內0.5%、國外1%無上限；加碼需搭配數位存款帳戶扣繳、行動支付與電子帳單等條件。官網未載明期限。",
+   "cats": [
+    "pay",
+    "shopping",
+    "overseas"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "chb",
+   "by": null,
+   "url": "https://www.bankchb.com/frontend/mashup.jsp?funcId=84fdc35817",
+   "title": "馬偕認同卡 國外3%、國內1%現金回饋",
+   "summary": "無回饋上限。官網未載明期限。",
+   "cats": [
+    "overseas",
+    "other"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "chb",
+   "by": null,
+   "url": "https://www.bankchb.com/frontend/mashup.jsp?funcId=84fdc35817",
+   "title": "馬偕認同卡 院內與周邊指定商店2%回饋",
+   "summary": "每月上限300元，院內消費另可分期，最高12期0利率。官網未載明期限。",
+   "cats": [
+    "beauty",
+    "other"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "amex",
+   "by": null,
+   "url": "https://www.americanexpress.com/zh-tw/charge-cards/plat/",
+   "title": "簽帳白金卡 新戶最高25,000元刷卡金或60,000積分",
+   "summary": "兩種新戶禮擇一，需達成官網所列消費門檻。官網未載明期限。",
+   "cats": [
+    "other"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "amex",
+   "by": null,
+   "url": "https://www.americanexpress.com/zh-tw/charge-cards/plat/",
+   "title": "簽帳白金卡 白金美饌最高10,000元刷卡金",
+   "summary": "2026年度活動，需先登錄。",
+   "cats": [
+    "food"
+   ],
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "register": true
+  },
+  {
+   "bank": "amex",
+   "by": null,
+   "url": "https://www.americanexpress.com/zh-tw/charge-cards/plat/",
+   "title": "簽帳白金卡 五星飯店餐廳二人同行一人免費",
+   "summary": "另有指定米其林餐廳85折，適用餐廳見官網。官網未載明期限。",
+   "cats": [
+    "food",
+    "stay"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "amex",
+   "by": null,
+   "url": "https://www.americanexpress.com/zh-tw/charge-cards/eva-plat/",
+   "title": "長榮航空簽帳白金卡 新戶首刷60,000哩",
+   "summary": "需達成官網所列消費門檻。官網未載明期限。",
+   "cats": [
+    "travel"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "amex",
+   "by": null,
+   "url": "https://www.americanexpress.com/zh-tw/charge-cards/eva-plat/",
+   "title": "長榮航空簽帳白金卡 海外與長榮機票哩程加碼50%",
+   "summary": "累積方式依官網說明。官網未載明期限。",
+   "cats": [
+    "overseas",
+    "travel"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "amex",
+   "by": null,
+   "url": "https://www.americanexpress.com/zh-tw/charge-cards/gold/",
+   "title": "耀金卡 新戶最高7,000元刷卡金或20,000積分",
+   "summary": "兩種新戶禮擇一，需達成官網所列消費門檻。官網未載明期限。",
+   "cats": [
+    "other"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "amex",
+   "by": null,
+   "url": "https://www.americanexpress.com/zh-tw/charge-cards/gold/",
+   "title": "耀金卡 五星飯店餐廳最優5折",
+   "summary": "折扣依用餐人數與餐廳而定。官網未載明期限。",
+   "cats": [
+    "food",
+    "stay"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "amex",
+   "by": null,
+   "url": "https://www.americanexpress.com/zh-tw/charge-cards/gold/",
+   "title": "耀金卡 Uber Eats、星巴克、Expedia、KLOOK年度回饋最高4,400元",
+   "summary": "各品牌回饋分開計算。官網未載明期限。",
+   "cats": [
+    "delivery",
+    "food",
+    "travel"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "amex",
+   "by": null,
+   "url": "https://www.americanexpress.com/zh-tw/charge-cards/eva-gold/",
+   "title": "長榮航空簽帳金卡 新戶首刷3,000哩",
+   "summary": "需達成官網所列消費門檻。官網未載明期限。",
+   "cats": [
+    "travel"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "amex",
+   "by": null,
+   "url": "https://www.americanexpress.com/zh-tw/charge-cards/eva-gold/",
+   "title": "長榮航空簽帳金卡 海外15元累積1哩",
+   "summary": "國內每月首2,000哩最優20元累積1哩。官網未載明期限。",
+   "cats": [
+    "overseas",
+    "travel"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "hsbc",
+   "by": null,
+   "url": "https://www.hsbc.com.tw/credit-cards/products/premier/",
+   "title": "卓越理財信用卡 指定通路最優10元累積1點",
+   "summary": "一般消費18元累積1點。官網未載明期限。",
+   "cats": [
+    "other"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "hsbc",
+   "by": null,
+   "url": "https://www.hsbc.com.tw/credit-cards/products/travel/visa-infinite/",
+   "title": "旅人無限卡 海外10元累積1旅遊積分",
+   "summary": "國內18元累積1旅遊積分。官網未載明期限。",
+   "cats": [
+    "overseas",
+    "travel"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "hsbc",
+   "by": null,
+   "url": "https://www.hsbc.com.tw/credit-cards/products/travelone-signature/",
+   "title": "旅人御璽卡 海外15元累積1旅遊積分",
+   "summary": "國內18元累積1旅遊積分。官網未載明期限。",
+   "cats": [
+    "overseas",
+    "travel"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "hsbc",
+   "by": null,
+   "url": "https://www.hsbc.com.tw/credit-cards/products/travelone/",
+   "title": "旅人輕旅卡 消費20元累積1旅遊積分",
+   "summary": "官網未載明期限。",
+   "cats": [
+    "overseas",
+    "travel"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "hsbc",
+   "by": null,
+   "url": "https://www.hsbc.com.tw/credit-cards/products/cashback-signature/",
+   "title": "現金回饋御璽卡 海外2.22%、國內1.22%現金回饋",
+   "summary": "回饋無上限。官網未載明期限。",
+   "cats": [
+    "overseas",
+    "other"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "hsbc",
+   "by": null,
+   "url": "https://www.hsbc.com.tw/credit-cards/products/cashback-titanium/",
+   "title": "匯鑽卡 指定通路3%回饋，達門檻最高6%",
+   "summary": "門檻與指定通路見官網。官網未載明期限。",
+   "cats": [
+    "online",
+    "shopping"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  },
+  {
+   "bank": "hsbc",
+   "by": null,
+   "url": "https://www.hsbc.com.tw/credit-cards/products/liveplus/",
+   "title": "Live+ 7大精選國家餐飲最高5.88%回饋",
+   "summary": "國內餐飲、購物、娛樂最高4.88%。官網未載明期限。",
+   "cats": [
+    "food",
+    "overseas",
+    "fun"
+   ],
+   "start": null,
+   "end": null,
+   "register": null
+  }
+ ]
+}

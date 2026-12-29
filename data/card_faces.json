@@ -1,0 +1,3998 @@
+{
+ "checked": "2026-12-29",
+ "by": "iCard.AI",
+ "note": "nets＝發卡組織；src＝卡面圖來源；of＝圖上是哪張卡。lv- 開頭是層級，用該行同層級的一張卡示意。",
+ "banks": {
+  "esun": {
+   "unicard": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1723512742475-cfb502-5e07-78b8-880f-a5c04643fcb",
+    "of": "Unicard"
+   },
+   "ubear": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898a5.png",
+    "of": "U Bear卡"
+   },
+   "pi": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1660196090994-535bc13-6ed7-c8c6-e03e-4f160d6a1013",
+    "of": "Pi拍錢包卡"
+   },
+   "kumamon": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1691477940136-ee20878-b7cf-2672-15b7-a38763e0c3bf",
+    "of": "熊本熊卡"
+   },
+   "travelcard": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898a8.png",
+    "of": "國民旅遊卡"
+   },
+   "lv-infinite": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898c5.png",
+    "of": "牙醫師無限卡"
+   },
+   "lv-world-elite": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1677662191041-a53cc3d-1316-a053-1c1b-bc50e52b6f",
+    "of": "星宇航空聯名卡"
+   },
+   "lv-world": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38983a.png",
+    "of": "世界卡"
+   },
+   "lv-titanium": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898a5.png",
+    "of": "U Bear卡"
+   },
+   "lv-business": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898a5.png",
+    "of": "U Bear卡"
+   },
+   "family": {
+    "nets": [],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/co-branded-card/c4-card/c4-card_460x288.webp?h=288&w=460&hash=E48802BD25E8FC4CF37FE2F9E237DF18",
+    "of": "家樂福聯名卡"
+   },
+   "c-97b5986": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1677662191041-a53cc3d-1316-a053-1c1b-bc50e52b6f",
+    "of": "星宇航空聯名卡"
+   },
+   "c-9c3c7e1": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/co-branded-card/eztravel/ez-card_288x460_2204.png?h=288&w=460&hash=94858EC85A0AC5A71E8561118B00C5DF",
+    "of": "易遊卡"
+   },
+   "c-5eeb462": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38983a.png",
+    "of": "世界卡"
+   },
+   "c-f2d6d11": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898c5.png",
+    "of": "無限卡"
+   },
+   "c-502069e": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1652774090906-d2647d1-2dfa-7e6d-f62-588bf28ffb1",
+    "of": "數位e卡"
+   },
+   "c-9dc811b": {
+    "nets": [
+     "visa",
+     "jcb"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/icash-card/icash-card_460x288_2022.webp?h=288&w=460&hash=E19B417122AE9525B8DD32D6C6A81B95",
+    "of": "icash聯名卡"
+   },
+   "c-8dfcdaf": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d389838.png",
+    "of": "雙幣卡"
+   },
+   "c-e6d7195": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/inscard/460.webp?h=288&w=460&hash=E874FE6B465ACB304C2B83892512A497",
+    "of": "數位保險卡"
+   },
+   "c-c075e33": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/teacher-card/teacher-card_460x288_2022.webp?h=288&w=460&hash=D978F058B2BDCC2C9BA363293B2B0987",
+    "of": "教師卡"
+   },
+   "c-ebcc9ca": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/only-card/only-card_460x288_2022.webp?h=288&w=460&hash=C551D59CE23DA2A5CBA5A90B2CCC72C5",
+    "of": "Only卡"
+   },
+   "c-1d2d094": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d389830.png",
+    "of": "御璽卡"
+   },
+   "c-7aeb7dc": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38982f.png",
+    "of": "JCB晶緻悠遊卡"
+   },
+   "c-888c364": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d389832.png",
+    "of": "幸運PLUS鈦金卡"
+   },
+   "c-f19110a": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1677143703569-1bf5bed-71a-6ad5-b6da-acb317d5cdb8",
+    "of": "寶雅悠遊聯名卡"
+   },
+   "c-2dbe478": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1660875192033-fa5f1c2-47f-1c8-0e1a-17f0eb1718f",
+    "of": "藥師御璽卡"
+   },
+   "c-9ff37b4": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898dc.png",
+    "of": "大江聯名卡"
+   },
+   "c-0855b13": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898d5.png",
+    "of": "中友百貨悠遊聯名卡"
+   },
+   "c-5428b2d": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5f1aa52af8e67d001dcba93d.png",
+    "of": "宏匯廣場聯名卡"
+   },
+   "c-33c6036": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/co-branded-card/hs-card/hs-card_460x288.webp?h=288&w=460&hash=005F685FB09CEA3F1CD3CC2079F531D3",
+    "of": "漢神巨蛋聯名卡"
+   },
+   "c-fb8d0da": {
+    "nets": [
+     "visa",
+     "jcb"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/co-branded-card/LIH-PAO/LIH-PAO_460x288.webp?h=288&w=460&hash=19664F63AB6BC4AED814D1CE751801F1",
+    "of": "麗寶聯名卡"
+   },
+   "c-e56bb7c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ec65306f0014f001d872688.png",
+    "of": "蘭城新月聯名卡"
+   },
+   "c-90b3080": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898de.png",
+    "of": "南山人壽悠遊聯名卡"
+   },
+   "c-ba141d6": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898cb.png",
+    "of": "NISSAN悠遊聯名卡"
+   },
+   "c-3e3723f": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/co-branded-card/luxgen-card/LUXGEN___460x288_240412.webp?h=288&w=460&hash=4C40B4363A17A1AE59E4D3A5950C52F9",
+    "of": "LUXGEN亮點聯名卡"
+   },
+   "c-af6c4fa": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/co-branded-card/shanloong-card/shanloong-card_460x288.webp?h=288&w=460&hash=C96151409FBE82F12F51967293993DB2",
+    "of": "山隆優油鈦金卡"
+   },
+   "c-bfde340": {
+    "nets": [],
+    "of": "台大醫院認同卡"
+   },
+   "c-bc1494c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898b6.png",
+    "of": "清華認同卡"
+   },
+   "c-a6005e5": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898c0.png",
+    "of": "耐斯廣場NP聯名卡"
+   },
+   "c-ef835f8": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1677744874560-e485e01-86e6-ec8e-0e8e-2d207666052",
+    "of": "賀寶芙悠遊聯名卡"
+   },
+   "c-9eedd60": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/co-branded-card/woodpeckers-card/woodpeckers-card_460x288.webp?h=288&w=460&hash=F0758B4F681F3B6D8E7C348364619133",
+    "of": "啄木鳥悠遊聯名卡"
+   },
+   "c-522877f": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/co-branded-card/blood-card/blood-card_460x288_2022.webp?h=288&w=460&hash=B70C49E4275AB864B0643F386485A31C",
+    "of": "愛心卡"
+   },
+   "c-d79bac2": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898c8.png",
+    "of": "醫師尊榮御璽卡"
+   },
+   "c-5a6b10c": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898d6.png",
+    "of": "台灣黑熊認同卡"
+   },
+   "c-47c62cf": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898be.png",
+    "of": "雙北市牙醫師公會會員卡"
+   },
+   "c-0d41a92": {
+    "nets": [],
+    "src": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/traveler-card/government/Government_2308.webp?h=288&w=460&hash=F5D04DA73194401B2A2A8650CC80D5EF",
+    "of": "政府網路採購卡"
+   }
+  },
+  "taishin": {
+   "richart": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1756368360740-6b435d-513-5148-de33-032d03da32ec",
+    "of": "Richart卡"
+   },
+   "everrich": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d38978b.png",
+    "of": "昇恆昌聯名卡"
+   },
+   "skm": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d38977c.png",
+    "of": "新光三越聯名卡"
+   },
+   "cathaypacific": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d389796.png",
+    "of": "國泰航空聯名卡"
+   },
+   "benz": {
+    "nets": [
+     "visa"
+    ]
+   },
+   "street": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed95c386d001d389b48.png",
+    "of": "街口聯名卡"
+   },
+   "rtmart": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1757586258704-c11c8d6-574c-4bd4-cac6-67862a5c724e",
+    "of": "大全聯信用卡"
+   },
+   "lv-infinite": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d38978c.png",
+    "of": "昇恆昌無限卡"
+   },
+   "lv-world": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d389796.png",
+    "of": "國泰航空世界卡"
+   },
+   "lv-signature": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d38977c.png",
+    "of": "新光三越聯名卡"
+   },
+   "lv-titanium": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d38976e.png",
+    "of": "遠傳friDay聯名卡"
+   },
+   "lv-business": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1756368360740-6b435d-513-5148-de33-032d03da32ec",
+    "of": "Richart卡"
+   },
+   "c-a6811f0": {
+    "nets": [],
+    "of": "全家Richart聯名卡"
+   },
+   "c-7021d41": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d38976e.png",
+    "of": "遠傳friDay聯名卡"
+   },
+   "c-470fb47": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2018/createCard/Gogoro_b-166x127.png",
+    "of": "Gogoro Rewards聯名卡"
+   },
+   "c-5fb3660": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/b-166x127-052.gif",
+    "of": "雙幣卡"
+   },
+   "c-88cd7bc": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2018/createCard/166x127.gif",
+    "of": "玫瑰卡"
+   },
+   "c-891db5d": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d389785.png",
+    "of": "太陽卡"
+   },
+   "c-fb59ca9": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.taishinbank.com.tw/TSB/images/creditcard/cg045_639x1011_2023.png",
+    "of": "卓富無限卡"
+   },
+   "c-c21a95a": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d389769.png",
+    "of": "燦坤生活聯名卡"
+   },
+   "c-4825eb9": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/creditcard/-250x190-.png",
+    "of": "美麗華聯名卡"
+   },
+   "c-c4d9471": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/creditcard/EDAcard_1.png",
+    "of": "義大世界聯名卡"
+   }
+  },
+  "fubon": {
+   "j": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d389941.png",
+    "of": "富邦J卡"
+   },
+   "costco": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1675231507212-01b226-6b55-566e-8781-cc01c7a11a66",
+    "of": "Costco聯名卡"
+   },
+   "momo": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed95c386d001d389b45.png",
+    "of": "momo聯名卡"
+   },
+   "guardians": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1767669452572-1e67b65-1c83-11c0-f210-b5ac3b7a835",
+    "of": "悍將勇士聯名卡"
+   },
+   "world": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d38992e.png",
+    "of": "尊御世界卡"
+   },
+   "openpossible": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1632819645590-3c211ed-101d-cece-63f-c7cec3f24373",
+    "of": "Open Possible聯名卡"
+   },
+   "c-b94ea39": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d389937.png",
+    "of": "鑽保卡"
+   },
+   "c-6db81de": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d389935.png",
+    "of": "富利生活卡"
+   },
+   "c-1ec5b5c": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d38993f.png",
+    "of": "數位生活卡"
+   },
+   "c-c9934e4": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d38992d.png",
+    "of": "財神卡"
+   },
+   "c-ef5f1d8": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d389926.png",
+    "of": "世界卡"
+   },
+   "c-e053070": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d389925.png",
+    "of": "無限卡"
+   },
+   "c-89d3f34": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d389924.png",
+    "of": "鈦金卡"
+   },
+   "c-385a242": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d389921.png",
+    "of": "銀行卡"
+   },
+   "c-bd0e160": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d389920.png",
+    "of": "商務卡"
+   },
+   "c-2499d93": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d38991e.png",
+    "of": "台茂聯名卡"
+   },
+   "c-01b180e": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d389918.png",
+    "of": "采盟聯名卡"
+   },
+   "c-73db0a6": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d389914.png",
+    "of": "福華聯名卡"
+   },
+   "c-5c9d5b5": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d38990f.png",
+    "of": "Angel天使公益認同卡"
+   },
+   "c-c685012": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d38990e.png",
+    "of": "法鼓山自在卡"
+   },
+   "c-cb58fac": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d38990d.png",
+    "of": "台北市政府認同卡"
+   },
+   "c-4396560": {
+    "nets": [],
+    "src": "https://www.fubon.com/banking/images/personal/credit_card/TW/sogo%E5%8D%A1.png",
+    "of": "廣三SOGO聯名卡"
+   },
+   "c-52c496a": {
+    "nets": [],
+    "src": "https://www.fubon.com/banking/images/personal/credit_card/TW/%E9%BA%97%E5%AC%B0%E6%88%BF.gif",
+    "of": "麗嬰房聯名卡"
+   },
+   "c-f4987b4": {
+    "nets": [],
+    "src": "https://www.fubon.com/banking/images/personal/credit_card/TW/DHC%E5%8D%A1.png",
+    "of": "DHC聯名卡"
+   },
+   "c-ebb4208": {
+    "nets": [],
+    "src": "https://www.fubon.com/banking/images/personal/credit_card/TW/LINE_VP.png",
+    "of": "LINE FRIENDS卡"
+   },
+   "c-963e274": {
+    "nets": [],
+    "src": "https://www.fubon.com/banking/images/personal/credit_card/TW/amiles_MP.png",
+    "of": "a miles航空卡"
+   },
+   "c-1bf15cf": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d38992f.png",
+    "of": "台灣大哥大悠遊聯名卡"
+   },
+   "c-7406af8": {
+    "nets": [],
+    "src": "https://www.fubon.com/banking/images/personal/credit_card/TW/%E6%94%BF%E5%BA%9C%E6%8E%A1%E8%B3%BC%E5%8D%A1.png",
+    "of": "政府採購卡"
+   }
+  },
+  "ubot": {
+   "laidian": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d389984.png",
+    "of": "賴點卡"
+   },
+   "jihe": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658825156855-45b0a0-ccfa-edfa-73f-eb2d86f1250",
+    "of": "吉鶴卡"
+   },
+   "green": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1630903707723-bd3ba24-124b-bcfd-bd27-5d2f871564d0",
+    "of": "綠卡"
+   },
+   "npc": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d389962.png",
+    "of": "全國加油聯名卡"
+   },
+   "lv-infinite": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d389980.png",
+    "of": "無限卡"
+   },
+   "lv-world": {
+    "nets": [
+     "mastercard"
+    ]
+   },
+   "lv-jcb-precious": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658825156855-45b0a0-ccfa-edfa-73f-eb2d86f1250",
+    "of": "吉鶴卡"
+   },
+   "lv-signature": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d389984.png",
+    "of": "賴點卡"
+   },
+   "lv-platinum": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d38996e.png",
+    "of": "理財型白金卡"
+   },
+   "lv-business": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1706585528987-41e4017-646-10c0-c64-1a2a34bf5a40",
+    "of": "幸福M卡"
+   },
+   "lv-classic": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899f3.png",
+    "of": "順發聯名卡"
+   },
+   "c-8c12ef5": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/MW42.png",
+    "of": "M世界卡"
+   },
+   "c-3ec6a16": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1706585528987-41e4017-646-10c0-c64-1a2a34bf5a40",
+    "of": "Ｍ卡"
+   },
+   "c-26e874f": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/VS40.png",
+    "of": "MaiCoin聯名卡"
+   },
+   "c-8918258": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1690171025114-4c820c8-84e-243b-cc75-d1f1b48c4a2b",
+    "of": "LINE Bank聯名卡"
+   },
+   "c-2e6bfba": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d389980.png",
+    "of": "無限卡"
+   },
+   "c-ef536ea": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/MW00.png",
+    "of": "世界卡"
+   },
+   "c-13c8e9d": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/VI91.png",
+    "of": "微風黑鑽無限卡"
+   },
+   "c-aff1822": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/VI82.png",
+    "of": "微風晶鑽無限卡"
+   },
+   "c-e576798": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d38997e.png",
+    "of": "微風無限卡"
+   },
+   "c-f73d134": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d38996e.png",
+    "of": "理財型白金卡"
+   },
+   "c-23a078b": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d389970.png",
+    "of": "幸福御守卡"
+   },
+   "c-121dab8": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d389a06.png",
+    "of": "微風聯名卡"
+   },
+   "c-c75814c": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899fe.png",
+    "of": "大立百貨聯名卡"
+   },
+   "c-aa9d1e5": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d389986.png",
+    "of": "Tiger City悠遊聯名卡"
+   },
+   "c-fde28ab": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899d7.png",
+    "of": "農金聯名卡"
+   },
+   "c-44d5a23": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/VS46.png",
+    "of": "安麗精英聯名卡"
+   },
+   "c-aefae49": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899db.png",
+    "of": "大樂聯名卡"
+   },
+   "c-fb42d78": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899f1.png",
+    "of": "守護天使認同卡"
+   },
+   "c-7b543a9": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899ed.png",
+    "of": "平安認同卡"
+   },
+   "c-b7f7fd6": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899d0.png",
+    "of": "八福公益認同卡"
+   },
+   "c-d062a5d": {
+    "nets": [],
+    "src": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/VA00.png",
+    "of": "商務差旅卡"
+   },
+   "c-d26211c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/MTT79.png",
+    "of": "國民旅遊卡"
+   }
+  },
+  "mega": {
+   "megaone": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899bb.png",
+    "of": "Mega One一卡通聯名卡"
+   },
+   "gogoro": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899ca.png",
+    "of": "Gogoro聯名卡"
+   },
+   "lions": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899cb.png",
+    "of": "統一獅聯名卡"
+   },
+   "happy": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5f1aa4d8f8e67d001dcba936.png",
+    "of": "e秒Happy卡"
+   },
+   "dual": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899ba.png",
+    "of": "雙幣卡"
+   },
+   "mayfull": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899c3.png",
+    "of": "美福聯名卡"
+   },
+   "lv-infinite": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899c4.png",
+    "of": "美福聯名卡"
+   },
+   "lv-world": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "@cards/mega.webp",
+    "of": "兆豐世界卡"
+   },
+   "lv-jcb-precious": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899cb.png",
+    "of": "統一獅聯名卡"
+   },
+   "lv-signature": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658716670205-61025be-817c-cff-5146-387a5c5e3480",
+    "of": "宇宙明星BT21卡"
+   },
+   "lv-titanium": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1661939576564-8b26e5-bfc5-ebc8-d637-42e5dc06b72",
+    "of": "e秒刷鈦金卡"
+   },
+   "c-9065b6a": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1661939576564-8b26e5-bfc5-ebc8-d637-42e5dc06b72",
+    "of": "e秒刷鈦金卡"
+   },
+   "c-e4a8b67": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658716670205-61025be-817c-cff-5146-387a5c5e3480",
+    "of": "宇宙明星BT21信用卡"
+   },
+   "c-c705d1d": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1672737242160-060d8f0-fc8d-34f0-206a-23afbeb3c6a7",
+    "of": "利多御璽卡"
+   },
+   "c-b80bcc6": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a69.png",
+    "of": "中鼎集團CTCI/ECOVE認同卡"
+   },
+   "c-b1ee0ab": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1703818453641-f88584b-dcab-bf70-4a18-7ec2debd50d",
+    "of": "將來銀行聯名卡"
+   },
+   "c-88d157c": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a67.png",
+    "of": "VISA公司商務御璽卡"
+   },
+   "c-60f0292": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899c8.png",
+    "of": "歐付寶悠遊聯名卡"
+   },
+   "c-e499ef7": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1659082313483-287e8fc-288-32ee-e3-ab770fcb1781",
+    "of": "雅芳御璽悠遊聯名卡"
+   },
+   "c-e1b0339": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1615886106329-d15d05f-ca0c-4ab5-54d-25bbd87eda",
+    "of": "海悅國際聯名卡"
+   },
+   "c-685fa42": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a68.png",
+    "of": "公司商務鈦金卡"
+   },
+   "c-f4361bb": {
+    "nets": [
+     "visa",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899c6.png",
+    "of": "兆豐悠遊聯名卡"
+   },
+   "c-9bd766f": {
+    "nets": [
+     "visa"
+    ],
+    "of": "中興保全聯名卡"
+   },
+   "c-b8a324b": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.megabank.com.tw/-/media/mega/images/bankv2/personal/credit-card/card/credit-card-detail/520x520/08_world-card.png#trim",
+    "of": "世界卡"
+   },
+   "c-f47e28e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.megabank.com.tw/-/media/mega/images/bankv2/personal/credit-card/card/credit-card-detail/520x520/22_infinitev2.png#trim",
+    "of": "無限卡"
+   },
+   "c-70411ad": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899be.png",
+    "of": "自然美聯名卡"
+   },
+   "c-21c7649": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1692591907543-bfa00cb-a6c-532-0cf-03240b20ff6",
+    "of": "威天宮關聖帝君認同卡"
+   },
+   "c-51e6ac3": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.megabank.com.tw/-/media/mega/images/bankv2/personal/credit-card/card/credit-card-detail/520x520/48_megaone.png#trim",
+    "of": "Mega One卡"
+   }
+  },
+  "cathay": {
+   "lv-infinite": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d3896f9.png",
+    "of": "長榮航空聯名卡"
+   },
+   "lv-world": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d3896fe.png",
+    "of": "亞洲萬里通聯名卡"
+   },
+   "c-f5e58a5": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1628135182179-4a51a74-1e3e-c5c3-bea3-6cfd8b0630",
+    "of": "CUBE卡"
+   },
+   "c-568e5d4": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed95c386d001d389b49.png",
+    "of": "蝦皮購物聯名卡"
+   },
+   "c-750298b": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d3896f9.png",
+    "of": "長榮航空聯名卡"
+   },
+   "c-f4c83dd": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d3896fb.png",
+    "of": "亞洲萬里通聯名卡"
+   },
+   "c-8ec5508": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/product/credit-card/world.png#trim",
+    "of": "世界卡"
+   },
+   "c-c715c2e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d3897b6.png",
+    "of": "現金回饋御璽卡"
+   },
+   "c-48889f1": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/product/credit-card/corporate.png#trim",
+    "of": "商務卡"
+   },
+   "c-bff903b": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d3897af.png",
+    "of": "雙幣卡"
+   }
+  },
+  "ctbc": {
+   "linepay": {
+    "nets": [
+     "visa",
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1780297782793-c458de1-cc2d-f864-bd-b1f8fa4f018",
+    "of": "LINE Pay卡"
+   },
+   "uniopen": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1758505446649-c217a2a-d31-dd36-2654-c8d432f632b",
+    "of": "uniopen聯名卡"
+   },
+   "allme": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1657085659395-584a307-c5c-aae6-23bc-377bee5814",
+    "of": "ALL ME卡"
+   },
+   "hotai": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_Hotai_VEH_8687.png",
+    "of": "和泰聯名卡"
+   },
+   "cpc": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d38980a.png",
+    "of": "中油聯名卡"
+   },
+   "lalaport": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1675419253576-ee7e5b-1fb0-c3ff-c28-0dcd72e41248",
+    "of": "LaLaport聯名卡"
+   },
+   "foodpanda": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_FP_VEH_8822.png",
+    "of": "foodpanda聯名卡"
+   },
+   "agoda": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1686706527744-c45df7-d34a-851c-f5c0-68db368d6aef",
+    "of": "Agoda聯名卡"
+   },
+   "cool": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/B_CoolPlay_MEH_7302.png",
+    "of": "酷玩卡"
+   },
+   "life": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/B_EL_VEH_7501_01.jpg",
+    "of": "享想生活卡"
+   },
+   "c-ce2e68b": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1780911151445-14cede-3680-b822-245-825d27a434",
+    "of": "遠東SOGO聯名卡"
+   },
+   "c-66d396e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1780911201941-d0182-2f1b-74d1-d234-7dbb8771f027",
+    "of": "中華航空聯名卡-鼎尊無限卡"
+   },
+   "c-e5f1adc": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d389731.png",
+    "of": "商旅鈦金卡"
+   },
+   "c-c2c6672": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d389810.png",
+    "of": "中華電信聯名卡"
+   },
+   "c-6bbeac7": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1676612469462-02b3c37-c03b-5ad1-c284-b02c1c5f184",
+    "of": "TAIPEI 101 聯名卡"
+   },
+   "c-ad0a951": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d389730.png",
+    "of": "鼎極卡"
+   },
+   "c-dfa5a93": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_HanShin_VTH_8101.png",
+    "of": "漢神百貨聯名卡"
+   },
+   "c-0ea07ad": {
+    "nets": [
+     "amex"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/B_HAE_AGH_8116.png",
+    "of": "寰遊美國運通卡"
+   },
+   "c-ce794f0": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/B_Business_VEH_7050.png",
+    "of": "商務卡"
+   },
+   "c-56b4a7f": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897fc.png",
+    "of": "大中華攜手飛聯名卡"
+   },
+   "c-85fffc4": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897e8.png",
+    "of": "LEXUS聯名卡"
+   },
+   "c-32a2b73": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897eb.png",
+    "of": "南紡購物中心聯名卡"
+   },
+   "c-3173518": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_Globalmall_VEH_8118.png",
+    "of": "Global Mall聯名卡"
+   },
+   "c-4ec2156": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d389818.png",
+    "of": "中信兄弟聯名卡"
+   },
+   "c-8b241b7": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/B_Bounspoint_VEH_7010.png",
+    "of": "紅利御璽卡(居家族)"
+   },
+   "c-a884300": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/B_Bounspoint_VEH_7010.png",
+    "of": "紅利御璽卡(旅遊族)"
+   },
+   "c-463ff0e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/B_Bounspoint_VEH_7010.png",
+    "of": "紅利御璽卡(行動族)"
+   },
+   "c-6bb87e1": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/B_Bounspoint_VEH_7010.png",
+    "of": "紅利御璽卡(時尚族)"
+   },
+   "c-a944eba": {
+    "nets": [
+     "visa",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebc5c386d001d389755.png",
+    "of": "ANA聯名卡"
+   },
+   "c-2d67271": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897ca.png",
+    "of": "學學認同卡"
+   },
+   "c-e6f5baf": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897cc.png",
+    "of": "東吳大學認同卡"
+   },
+   "c-b6732be": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897cd.png",
+    "of": "慈濟卡"
+   },
+   "c-d196561": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897d7.png",
+    "of": "秀泰聯名卡"
+   },
+   "c-f933f7c": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897dd.png",
+    "of": "紙風車認同卡"
+   },
+   "c-e3a46c5": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897ff.png",
+    "of": "大葉高島屋百貨聯名卡"
+   },
+   "c-ca900ff": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_CCF_VEH_8002.png",
+    "of": "家扶公益認同卡"
+   },
+   "c-3f13076": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://mkt.ctbcbank.com/long/creditcard/Marriott/content/images/cards/plan-card-03-2x.png",
+    "of": "萬豪旅享家聯名卡"
+   }
+  },
+  "sinopac": {
+   "dawho": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898a3.png",
+    "of": "大戶DAWHO卡"
+   },
+   "sport": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1683531290532-48f0fd8-0d8d-661c-aa3f-e32acb4403",
+    "of": "SPORT卡"
+   },
+   "dual": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1750753586979-028747-df6e-8a5-34a8-f2425c4dc38",
+    "of": "幣倍卡"
+   },
+   "daway": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1751344101661-6562227-5c-62a4-efa6-20b8f1b62e",
+    "of": "DAWAY卡"
+   },
+   "yongfu": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1703820523755-cc4653f-e702-6567-f783-6805dd1a6b62",
+    "of": "永富世界卡"
+   },
+   "yongchuan": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/18bae49fecc000004d68.png#trim",
+    "of": "永傳世界卡"
+   },
+   "lv-infinite": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898a4.png",
+    "of": "財富無限卡"
+   },
+   "lv-world": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1703820523755-cc4653f-e702-6567-f783-6805dd1a6b62",
+    "of": "永富世界卡"
+   },
+   "lv-platinum": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d389881.png",
+    "of": "美樂家生活卡"
+   },
+   "c-a1fa433": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1792724405656-173341e-56db-e3a5-e031-6b3c63a17d4e",
+    "of": "現金回饋Green卡"
+   },
+   "c-7ba5028": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e4530c3a86a4b08eb5f6a52.png",
+    "of": "現金回饋JCB卡"
+   },
+   "c-34e2b56": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1792725202003-5fc8707-417-6e22-1c6a-44c7a1df14a",
+    "of": "保倍卡"
+   },
+   "c-4422da7": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d38989b.png",
+    "of": "夢行卡"
+   },
+   "c-d6c1732": {
+    "nets": [
+     "visa"
+    ],
+    "src": "@../data/face_files/sinopac-infinite.png#trim",
+    "of": "無限卡"
+   },
+   "c-81e7135": {
+    "nets": [
+     "visa"
+    ],
+    "of": "御璽卡"
+   },
+   "c-f741dcf": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d389892.png",
+    "of": "世界卡"
+   },
+   "c-da3ed70": {
+    "nets": [
+     "mastercard"
+    ],
+    "of": "鈦金卡"
+   },
+   "c-d18506d": {
+    "nets": [
+     "jcb"
+    ],
+    "of": "JCB晶緻卡"
+   },
+   "c-8ed4b01": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/1600bdc8840000008783.png#trim",
+    "of": "商務御璽公司卡"
+   },
+   "c-c1c8e79": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/16d487838a1000008a87.png#trim",
+    "of": "鈦金商務公司卡"
+   },
+   "c-c38c0f8": {
+    "nets": [
+     "mastercard"
+    ],
+    "of": "世界商務卡"
+   },
+   "c-7557bd4": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/18b6b0e557e000006a32.jpg#trim",
+    "of": "點字金融信用卡"
+   },
+   "c-f731a5a": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d3898a4.png",
+    "of": "財富無限卡"
+   },
+   "c-c8e9bfd": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/16b92d9eb5b000007b4c.png#trim",
+    "of": "SEA鈦金商務悠遊卡"
+   },
+   "c-991e323": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/1a031bfcdb1000007992.png#trim",
+    "of": "鈦豐卡"
+   },
+   "c-c11c3a8": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1782729806573-2531a7-2874-323e-3660-3a2b7026d41",
+    "of": "MITSUI OUTLET PARK卡"
+   },
+   "c-ad2dce6": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1636007077738-0ad4b16-1af1-ee06-f020-fd5f028bf3",
+    "of": "55688聯名卡"
+   },
+   "c-34a9b20": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d389890.png",
+    "of": "美麗華卡"
+   },
+   "c-1b85cb2": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1660183194974-1c11b87-ac4-de48-a1c-13782f08af02",
+    "of": "美安聯名卡"
+   },
+   "c-0cf50be": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/1712e49f02b000008b02.png#trim",
+    "of": "東森網連通聯名卡"
+   },
+   "c-5d47a2e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/16754b04951000004d95.png#trim",
+    "of": "中興大學悠遊認同卡"
+   },
+   "c-8ea8b5f": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d389881.png",
+    "of": "美樂家生活卡"
+   },
+   "c-a27a385": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec65c386d001d389880.png",
+    "of": "VOGUE卡"
+   },
+   "c-5fdaa73": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/17075c8056d0000006d6.jpg#trim",
+    "of": "農騰卡"
+   },
+   "c-f49a081": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/15fecb4cb1d0000098f6.png#trim",
+    "of": "雄獅T&T白金卡"
+   },
+   "c-3d1b63a": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://bank.sinopac.com/upload/sinopac/picture/19401de1e9c000006192.png#trim",
+    "of": "旅天下白金卡"
+   }
+  },
+  "first": {
+   "ileo": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e4b8145f25483001dc38c94.png",
+    "of": "iLEO卡"
+   },
+   "green": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1695285966859-c57ee20-f403-c86d-1337-b0150c578f",
+    "of": "綠活卡"
+   },
+   "icash": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "https://static.roo.cash/cards/first-icash_JCB.png",
+    "of": "icash聯名卡"
+   },
+   "taoyuan": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1616573407642-34eec5c-b353-bc4d-b6b4-1602f378144",
+    "of": "桃園認同卡"
+   },
+   "eda": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1615182092206-df4edb-746-8e7e-44d0-22d084bc2fc",
+    "of": "義享天地卡"
+   },
+   "yilan": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "https://static.roo.cash/cards/first-yilan.png",
+    "of": "宜蘭認同卡"
+   },
+   "wonderful": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1679624167552-350b2-53-502-faad-f7ed46748fd",
+    "of": "wonderful星璨卡"
+   },
+   "c-e33c09d": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ec65305f0014f001d87267c.png",
+    "of": "GLORY+世界卡"
+   },
+   "c-6de14bb": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1679624195264-7f28351-b5c1-f8a1-5b5a-503d77fd6f",
+    "of": "鈦金商旅卡"
+   },
+   "c-8629657": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a88.png",
+    "of": "雙幣鈦金商旅卡"
+   },
+   "c-7d2bd18": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1679623704793-671f1-0701-876f-4b5e-6e408fe54",
+    "of": "御璽商旅卡"
+   },
+   "c-3d575bb": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658979590790-77e18cf-84bd-d8e-be42-cfb3a81420f",
+    "of": "一卡通聯名卡"
+   },
+   "c-e862bde": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b36.png",
+    "of": "悠遊聯名卡"
+   },
+   "c-1fa7330": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a85.png",
+    "of": "菁英御璽卡"
+   },
+   "c-0bfb9ff": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a7e.png",
+    "of": "由你分期卡"
+   },
+   "c-5ff9773": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a74.png",
+    "of": "里仁為美福智聯名卡"
+   },
+   "c-a4e442a": {
+    "nets": [
+     "jcb"
+    ],
+    "of": "環貫綠佳利聯名卡"
+   },
+   "c-e9d4253": {
+    "nets": [
+     "visa"
+    ],
+    "of": "曼黛瑪璉聯名卡"
+   },
+   "c-25ff99e": {
+    "nets": [
+     "mastercard"
+    ],
+    "of": "媚儷鈦金卡"
+   },
+   "c-e9615a2": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a83.png",
+    "of": "i-Fun愛玩樂卡"
+   },
+   "c-f1d932c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a87.png",
+    "of": "白金商旅卡"
+   },
+   "c-b2ab6e4": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a80.png",
+    "of": "尊榮白金卡"
+   },
+   "c-acc5dc7": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a7d.png",
+    "of": "JCB晶緻卡"
+   },
+   "c-54cdc97": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ec65305f0014f001d872680.png",
+    "of": "i-FIRST生活卡"
+   },
+   "c-b2254eb": {
+    "nets": [
+     "mastercard"
+    ],
+    "of": "公司鈦金商旅卡"
+   },
+   "c-0129fef": {
+    "nets": [
+     "visa"
+    ],
+    "of": "公司御璽商旅卡"
+   },
+   "c-b6d380b": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b29.png",
+    "of": "臺科大悠遊認同卡"
+   },
+   "c-dcf4f40": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b2a.png",
+    "of": "長庚紀念醫院悠遊認同卡"
+   }
+  },
+  "skbank": {
+   "eda": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a9c.png",
+    "of": "義大聯名卡"
+   },
+   "lv-infinite": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aa3.png",
+    "of": "無限卡"
+   },
+   "lv-world": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aa2.png",
+    "of": "世界卡"
+   },
+   "c-a8420a2": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1650855724754-36fc45c-c33e-4205-efe1-7e08108563a",
+    "of": "OU點點卡"
+   },
+   "c-38839fe": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aa6.png",
+    "of": "寰宇現金回饋卡"
+   },
+   "c-8653dc7": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aa3.png",
+    "of": "無限卡"
+   },
+   "c-83ee248": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aa4.png",
+    "of": "悠遊聯名晶緻卡"
+   },
+   "c-d548ae0": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aa2.png",
+    "of": "世界卡"
+   },
+   "c-6a0fea8": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1705548905298-f4ae7b8-dac-26b-8dbb-30d6f7c02e0",
+    "of": "ESG白金卡"
+   },
+   "c-ea944a9": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a8d.png",
+    "of": "日本航空聯名卡"
+   },
+   "c-3d303bb": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a9d.png",
+    "of": "美麗華聯名卡"
+   },
+   "c-b0204b2": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aa0.png",
+    "of": "新光三越聯名卡"
+   },
+   "c-453dfc9": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.skbank.com.tw/resource/ed98b16f-a34a-4272-9da3-a38e693c98e5.png",
+    "of": "鼎鑽財富無限卡"
+   }
+  },
+  "tcbb": {
+   "mysense": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1620892453570-8687f0d-2a3-e23-3537-5c1a0d8ee74a",
+    "of": "My Sense御璽卡"
+   },
+   "gas": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a40.png",
+    "of": "悠遊加油鈦金卡"
+   },
+   "lv-world": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a32.png",
+    "of": "世界卡"
+   },
+   "lv-signature": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1620892453570-8687f0d-2a3-e23-3537-5c1a0d8ee74a",
+    "of": "My Sense御璽卡"
+   },
+   "lv-titanium": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a42.png",
+    "of": "媽祖卡"
+   },
+   "c-8074f5a": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ec65306f0014f001d872692.png",
+    "of": "JCB櫻花晶緻卡"
+   },
+   "c-63f2dc7": {
+    "nets": [
+     "jcb"
+    ],
+    "of": "JCB現金回饋晶緻卡"
+   },
+   "c-4f313c9": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a32.png",
+    "of": "Mastercard世界卡"
+   },
+   "c-b3e2cf1": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a31.png",
+    "of": "VISA白金卡"
+   },
+   "c-908235c": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a30.png",
+    "of": "VISA普卡"
+   },
+   "c-d6dfdff": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a2d.png",
+    "of": "Mastercard樂購卡"
+   },
+   "c-4381767": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a2a.png",
+    "of": "瑪利亞公益認同卡"
+   },
+   "c-97a0fd5": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a41.png",
+    "of": "媽祖卡"
+   }
+  },
+  "sc": {
+   "cashback": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a96.png",
+    "of": "現金回饋御璽卡"
+   },
+   "lv-signature": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a96.png",
+    "of": "現金回饋御璽卡"
+   },
+   "c-9a7fa10": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.sc.com/content/dam/sc/tw/zh_tw/credit-cards/beyond-card/beyond%20card%20face.png",
+    "of": "Beyond世界之極卡"
+   },
+   "c-c60b474": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a97.png",
+    "of": "優先理財無限卡"
+   },
+   "c-1d84571": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1690171389840-030ade5-776-8c24-ddf4-8e3207a1685",
+    "of": "LINE Bank聯名卡"
+   },
+   "c-91cb52e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a94.png",
+    "of": "昇利卡"
+   },
+   "c-231253c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.sc.com/content/dam/sc/tw/zh_tw/credit-cards/tw-product-category-world-card-400x-400y.png#sc",
+    "of": "世界卡"
+   },
+   "c-c551ba8": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.sc.com/content/dam/sc/tw/zh_tw/credit-cards/tw-product-category-post-office-card-400x-400y.png#sc",
+    "of": "中華郵政遨郵卡"
+   },
+   "c-a68eae2": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.sc.com/content/dam/sc/tw/zh_tw/credit-cards/tw-product-category-combo-card-400x-400y.png#sc",
+    "of": "Combo信用卡"
+   },
+   "c-0284207": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.sc.com/content/dam/sc/tw/zh_tw/credit-cards/tw-product-category-h-card-400x-400y.png#sc",
+    "of": "H信用卡"
+   },
+   "c-c740a7d": {
+    "nets": [],
+    "of": "TheShoppingCard省息卡"
+   },
+   "c-ed0cda6": {
+    "nets": [],
+    "of": "餘額代償卡"
+   }
+  },
+  "feib": {
+   "happy": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1705483781013-6260116-ff0-ab31-c5ee-5b360e80145",
+    "of": "快樂信用卡"
+   },
+   "lohas": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1688115945788-031c4b4-4fbf-681-8a17-084b38dcdc40",
+    "of": "樂行卡"
+   },
+   "c-45882f5": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d389732.png",
+    "of": "頂級快樂卡"
+   },
+   "c-6fe285b": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1780371887783-e144a67-df65-e5c1-04a2-1cae42365122",
+    "of": "快樂無限卡"
+   },
+   "c-81ef616": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1749801061067-1a86e88-183-d265-b7d5-35a3c1fed6ab",
+    "of": "快樂世界商務卡"
+   },
+   "c-1fd49a1": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1609231425310-f8c5ba-1235-1508-7d22-a58e1280f4df",
+    "of": "樂家+卡"
+   },
+   "c-440cdd6": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "https://www.feib.com.tw/upload/WebSiteImages/creditcard/card/002VI.jpg#trim",
+    "of": "HAPPY GO頂級卡"
+   },
+   "c-bd13164": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d38974c.png",
+    "of": "世界卡"
+   },
+   "c-d80b090": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d38974d.png",
+    "of": "無限卡"
+   },
+   "c-fd049de": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d38974a.png",
+    "of": "C'est Moi我的卡"
+   },
+   "c-600487f": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "https://www.feib.com.tw/upload/WebSiteImages/creditcard/card/006JS.jpg#trim",
+    "of": "C'est Moi旅遊悠遊卡"
+   },
+   "c-6ec4a37": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1622706368539-dddca7-07b3-b2-7ca-f7a6d52fe22",
+    "of": "Bankee信用卡"
+   },
+   "c-214750c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d389740.png",
+    "of": "Combo卡"
+   },
+   "c-168f0ab": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeb95c386d001d389742.png",
+    "of": "NewCentury信用卡"
+   },
+   "c-14d6925": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.feib.com.tw/upload/WebSiteImages/creditcard/card/13.jpg#trim",
+    "of": "MC2卡"
+   },
+   "c-cf46f63": {
+    "nets": [],
+    "of": "雲端iCloud信用卡"
+   },
+   "c-4df66f0": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.feib.com.tw/upload/WebSiteImages/creditcard/card/TopBCorp.jpg#trim",
+    "of": "頂極商務卡"
+   },
+   "c-8c3531c": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "https://www.feib.com.tw/upload/WebSiteImages/creditcard/card/008VP.jpg#trim",
+    "of": "eTag聯名卡"
+   },
+   "c-4f7f0c5": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1668579883168-4ddc0de-8148-d0d2-8068-71a86fb0118",
+    "of": "伊甸愛心卡"
+   },
+   "c-00ad6eb": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.feib.com.tw/upload/WebSiteImages/creditcard/card/18.jpg#trim",
+    "of": "華信航空聯名卡"
+   },
+   "c-eb37110": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.feib.com.tw/upload/WebSiteImages/creditcard/card/19.jpg#trim",
+    "of": "遠企尊榮金卡"
+   },
+   "c-5681fe6": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.feib.com.tw/upload/WebSiteImages/creditcard/card/17.jpg#trim",
+    "of": "校園卡"
+   },
+   "c-ea9c74a": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.feib.com.tw/upload/WebSiteImages/creditcard/card/14.jpg#trim",
+    "of": "工會卡"
+   }
+  },
+  "scsb": {
+   "minions": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38983d.png",
+    "of": "小小兵回饋卡"
+   },
+   "simple": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38983e.png",
+    "of": "簡單卡"
+   },
+   "teresa": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d389857.png",
+    "of": "Teresa卡"
+   },
+   "lv-world": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d389847.png",
+    "of": "牙醫師全聯會悠遊卡"
+   },
+   "lv-business": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38983d.png",
+    "of": "小小兵回饋卡"
+   },
+   "c-769ed5c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38983c.png",
+    "of": "小小兵分期卡"
+   },
+   "c-89e9630": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38983b.png",
+    "of": "國防醫學院校友會聯名卡"
+   },
+   "c-b0e75d9": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.scsb.com.tw/content/card/files/cardcover/image_card03_b7.gif",
+    "of": "寶吉祥鈦金卡"
+   },
+   "c-ab0c65e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38984c.png",
+    "of": "鳳凰旅遊聯名卡"
+   },
+   "c-57d154f": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.scsb.com.tw/content/card/files/cardcover/image_card03_e.png",
+    "of": "世界商務卡"
+   },
+   "c-a90f4de": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.scsb.com.tw/content/card/files/cardcover/image_card03_i.png",
+    "of": "傳富理財世界商務卡"
+   },
+   "c-4e7b580": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d389853.png",
+    "of": "悠遊ONE卡"
+   },
+   "c-8efd5d8": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d389855.png",
+    "of": "悠遊卡"
+   },
+   "c-05a8f05": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38985a.png",
+    "of": "利倍商務御璽卡"
+   },
+   "c-aaceda9": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d389858.png",
+    "of": "JCB晶緻卡"
+   },
+   "c-06e5905": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.scsb.com.tw/content/card/files/cardcover/image_card03_a2.gif",
+    "of": "鈦金卡"
+   },
+   "c-7e4d4ab": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d38985b.png",
+    "of": "白金卡"
+   },
+   "c-05eb660": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.scsb.com.tw/content/card/files/cardcover/image_card03_d2.png",
+    "of": "商務鈦金卡"
+   },
+   "c-c59d03c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d389847.png",
+    "of": "牙醫師全聯會世界悠遊卡"
+   },
+   "c-73d813b": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.scsb.com.tw/content/card/files/cardcover/image_card03_c1.png",
+    "of": "牙醫師公會認同卡"
+   },
+   "c-a9b6d20": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.scsb.com.tw/content/card/files/cardcover/image_card03_c2.gif",
+    "of": "會計師公會認同卡"
+   },
+   "c-06b1c9e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aec35c386d001d389843.png",
+    "of": "建築師公會認同卡"
+   }
+  },
+  "bok": {
+   "going": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a48.png",
+    "of": "高雄going鈦金卡"
+   },
+   "lv-titanium": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a48.png",
+    "of": "高雄going鈦金卡"
+   },
+   "c-9080337": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a4a.png",
+    "of": "一般卡（金卡）"
+   },
+   "c-e30f8a5": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a49.png",
+    "of": "高雄市政府認同卡"
+   }
+  },
+  "cota": {
+   "lohas": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed95c386d001d389b4c.png",
+    "of": "樂活卡"
+   },
+   "lv-platinum": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed95c386d001d389b4c.png",
+    "of": "樂活卡"
+   }
+  },
+  "hncb": {
+   "lv-jcb-precious": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658387230839-2f5b185-d8c5-52e2-d687-c52a35f746e",
+    "of": "超鑽現金回饋卡"
+   },
+   "lv-business": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d38999a.png",
+    "of": "享利樂活Combo卡"
+   },
+   "c-2924462": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1655977436855-475f303-46ce-a173-1835-e16d83dd241",
+    "of": "SnY信用卡"
+   },
+   "c-b991430": {
+    "nets": [
+     "visa",
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658387230839-2f5b185-d8c5-52e2-d687-c52a35f746e",
+    "of": "超鑽現金回饋卡"
+   },
+   "c-64c9de4": {
+    "nets": [
+     "visa",
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1641022603885-6c78c21-0505-b44e-7e6-deb120f287",
+    "of": "i網購生活卡"
+   },
+   "c-7867b58": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d3898f3.png",
+    "of": "Love晶緻悠遊聯名卡寵愛紅卡"
+   },
+   "c-8c9c2b0": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658987331449-72c576a-8d6-8784-fbb-7554723d356a",
+    "of": "嘟嘟房聯名卡"
+   },
+   "c-1bf76b1": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d38999a.png",
+    "of": "享利樂活Combo卡"
+   },
+   "c-c8e0032": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1784188314299-40d42ae-26c0-464-3334-aac188670f00",
+    "of": "熊Q卡"
+   },
+   "c-3502d45": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d3899aa.png",
+    "of": "中國醫藥大學暨附設醫院認同卡"
+   },
+   "c-2027e87": {
+    "nets": [
+     "mastercard"
+    ],
+    "of": "大甲媽祖認同卡"
+   },
+   "c-fc57d07": {
+    "nets": [
+     "mastercard"
+    ],
+    "of": "信望愛認同卡"
+   },
+   "c-656f2bd": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d389999.png",
+    "of": "Combo Life卡"
+   },
+   "c-84dde64": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d3898e4.png",
+    "of": "臺灣大學卡"
+   },
+   "c-1f9e57e": {
+    "nets": [
+     "visa"
+    ],
+    "of": "領航極致尊榮卡"
+   },
+   "c-02c98d6": {
+    "nets": [
+     "visa"
+    ],
+    "of": "領航尊榮卡"
+   },
+   "c-1d309b4": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "https://static.roo.cash/cards/huanan-love-black.png",
+    "of": "Love晶緻悠遊聯名卡酷愛黑卡"
+   },
+   "c-223fb22": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aeca5c386d001d3898fb.png",
+    "of": "夢時代聯名卡"
+   },
+   "c-a6ab574": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "of": "美饌紅利卡"
+   },
+   "c-b854a42": {
+    "nets": [
+     "mastercard"
+    ],
+    "of": "美饌遨遊卡"
+   },
+   "c-02b2de1": {
+    "nets": [
+     "mastercard"
+    ],
+    "of": "Rich+富家卡"
+   }
+  },
+  "tcb": {
+   "lv-infinite": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1666604058759-02e8cc-17a0-1cf8-a481-1136faa0070",
+    "of": "VISA無限金鑽卡"
+   },
+   "lv-world": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389ab8.png",
+    "of": "世界卡"
+   },
+   "lv-jcb-precious": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1705039131448-4a06d1-6e3b-e656-ae48-5b4eb30e10",
+    "of": "利high卡"
+   },
+   "lv-signature": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5eb8424cb8b63b001d828228.png",
+    "of": "樂活卡"
+   },
+   "lv-titanium": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658196089744-40202f-a831-66d3-718c-44b3888c2ae",
+    "of": "卡娜赫拉悠遊聯名卡"
+   },
+   "lv-business": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5eb8424cb8b63b001d828228.png",
+    "of": "樂活卡"
+   },
+   "c-01ec154": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5eb8424cb8b63b001d828228.png",
+    "of": "樂活卡"
+   },
+   "c-4959218": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658196089744-40202f-a831-66d3-718c-44b3888c2ae",
+    "of": "卡娜赫拉悠遊聯名卡(環保綠)"
+   },
+   "c-7f44467": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1659002677483-6727b5-6e5-f707-ed70-47d68dc040",
+    "of": "i享樂生活卡"
+   },
+   "c-7a4f2f8": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1630569555412-ed4e7e0-7fc4-8dd-147-5ab3244f72a",
+    "of": "i運動卡"
+   },
+   "c-4c92c4a": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1705039131448-4a06d1-6e3b-e656-ae48-5b4eb30e10",
+    "of": "利high卡"
+   },
+   "c-e4bea79": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1666604058759-02e8cc-17a0-1cf8-a481-1136faa0070",
+    "of": "VISA無限金鑽卡"
+   },
+   "c-27817e5": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389ab8.png",
+    "of": "MASTER世界卡"
+   },
+   "c-c7c9707": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389ad5.png",
+    "of": "醫院卡"
+   },
+   "c-79a56bb": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389ad6.png",
+    "of": "台大醫院卡"
+   },
+   "c-5121ce8": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5f5b38251296d30ae3175865.png",
+    "of": "漢來美食聯名卡"
+   },
+   "c-f89a0dc": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5eb8424cb8b63b001d828227.png",
+    "of": "活力御璽卡"
+   },
+   "c-292d701": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ec65306f0014f001d87268e.png",
+    "of": "國立臺中科技大學認同卡"
+   },
+   "c-ffb0da1": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a13.png",
+    "of": "卡娜赫拉icash聯名卡(夢想藍)"
+   },
+   "c-6df115a": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a12.png",
+    "of": "卡娜赫拉icash聯名卡(幸福粉)"
+   },
+   "c-579fcbe": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/visa-mortgage/visa-mortgage-card.jpg",
+    "of": "愛家卡"
+   },
+   "c-af4c16c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389abc.png",
+    "of": "晶片COMBO卡"
+   },
+   "c-01bdeb3": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/temple/mastercard.jpg",
+    "of": "鹿港天后宮認同卡"
+   },
+   "c-2d1eaf1": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/cooperative/cooperative10/kaohsiung.jpeg",
+    "of": "高雄市第三信用合作社聯名卡"
+   },
+   "c-92b1964": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/cooperative/cooperative09/changhua.bmp",
+    "of": "彰化第五信用合作社聯名卡"
+   },
+   "c-d26dbb6": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a37.png",
+    "of": "宜蘭信用合作社聯名卡"
+   },
+   "c-c14c61c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ec65306f0014f001d87268d.png",
+    "of": "台北市第五信用合作社聯名卡"
+   },
+   "c-29c7457": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/cooperative18/113-0208-card.png",
+    "of": "中台世界博物館御璽悠遊認同卡"
+   },
+   "c-423004b": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/dual/dualcurrency_3x.png",
+    "of": "日圓雙幣卡"
+   },
+   "c-c31c70c": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/dual/dualcurrency_3x.png",
+    "of": "美元雙幣卡"
+   },
+   "c-edae072": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/icash/icash.jpg",
+    "of": "icash聯名卡"
+   },
+   "c-7535679": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/profit-visa-card/profit-visa-card.png",
+    "of": "個人VISA御璽商旅卡"
+   },
+   "c-d0b9655": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/unlimit-card/unlimit.png",
+    "of": "VISA無限卡"
+   },
+   "c-1a5ceb6": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/cooperative/cooperative03/n23white-gold.png",
+    "of": "靈鷲山富貴卡"
+   },
+   "c-a20d83c": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389acf.png",
+    "of": "白金卡"
+   },
+   "c-1de187c": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389ac5.png",
+    "of": "悠遊聯名卡"
+   },
+   "c-b244dd8": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.tcb-bank.com.tw/-/media/images/bank/personal-banking/credit-card/intro/company01/n18.png",
+    "of": "雄獅旅遊旺來卡"
+   }
+  },
+  "yuanta": {
+   "lv-infinite": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1661408623981-2e13cea-fbd-738b-51d0-8de540ee860",
+    "of": "鑽金智富卡"
+   },
+   "c-167c26a": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1661408623981-2e13cea-fbd-738b-51d0-8de540ee860",
+    "of": "鑽金智富卡"
+   },
+   "c-aa308da": {
+    "nets": [],
+    "of": "零碳信用卡"
+   },
+   "c-7a65274": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.yuantabank.com.tw/bankwebIMG/img/IMG_68b81d5be5000000545ec0b5a9864618.png",
+    "of": "鑽金智富悠遊聯名卡"
+   },
+   "c-251456f": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.yuantabank.com.tw/bankwebIMG/img/IMG_6845972a5c000000ac0b906ae16a10b7.png",
+    "of": "鑽金智富iPASS聯名卡"
+   },
+   "c-e30abe8": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1660795297239-4b3ccc-fbaa-d4e-44c1-cb5e25ff2b60",
+    "of": "鑽金智富icash聯名卡"
+   },
+   "c-4295aae": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.yuantabank.com.tw/bankwebIMG/img/IMG_6981d06a2d00000072e61d09ea212cf0.png",
+    "of": "分享黑啤悠遊聯名卡"
+   },
+   "c-ec869e6": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.yuantabank.com.tw/bankwebIMG/img/IMG_6981d0fcf700000055be81c08cc7a7ee.png",
+    "of": "鑽金悠遊聯名卡"
+   },
+   "c-02cda22": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1660640522455-2b0eed7-18f3-f2cf-43f5-f08eacdf77a7",
+    "of": "元大證券聯名卡"
+   },
+   "c-17e24c5": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897c9.png",
+    "of": "Hello Kitty鑽金聯名卡"
+   },
+   "c-ffaeed1": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.yuantabank.com.tw/bankwebIMG/img/IMG_6845aa25f9000000296eb249e70344f8.png",
+    "of": "Hello Kitty分享聯名卡"
+   },
+   "c-9c4d853": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897c7.png",
+    "of": "Hello Kitty點數聯名卡"
+   },
+   "c-a618caf": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aebf5c386d001d3897c0.png",
+    "of": "鑽金icash聯名卡"
+   },
+   "c-db85118": {
+    "nets": [
+     "mastercard",
+     "jcb"
+    ],
+    "src": "https://www.yuantabank.com.tw/bankwebIMG/img/IMG_6845ae4ffe000000a5f59dd2bd673c48.png",
+    "of": "icash愛現卡"
+   },
+   "c-3e03fec": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "https://www.yuantabank.com.tw/bankwebIMG/img/IMG_2ef21a9876000000a8cd40283564728c.jpg",
+    "of": "icash樂享卡"
+   }
+  },
+  "kgi": {
+   "lv-signature": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aab.png",
+    "of": "魔FUN悠遊御璽卡"
+   },
+   "c-66b6dba": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1767680201403-640171c-452a-48de-754-0040c247e770",
+    "of": "誠品聯名卡"
+   },
+   "c-2ae815d": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1767680369790-c7d7eeb-bba8-2ecc-36f7-c4f4c853081",
+    "of": "幣享卡"
+   },
+   "c-0d048a6": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aac.png",
+    "of": "無限卡"
+   },
+   "c-af14727": {
+    "nets": [],
+    "src": "https://www.kgibank.com.tw/zh-tw/-/media/images/kgib/personal/0004-credit-card-detail/dual-currency-mileage-credit-card/d_86x86_list.gif?h=86&iar=0&w=86",
+    "of": "雙幣哩程卡"
+   },
+   "c-4cc1a12": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5eb8424cb8b63b001d82822f.png",
+    "of": "魔BUY卡"
+   },
+   "c-41fbd7e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389abe.png",
+    "of": "凱基人壽卡"
+   },
+   "c-5538064": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1679545081301-08b40ae-666c-43e1-4dbe-e21b54162114",
+    "of": "丁丁聯名卡"
+   },
+   "c-2c1f440": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aab.png",
+    "of": "魔FUN悠遊御璽卡"
+   },
+   "c-7cbd309": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389aa9.png",
+    "of": "悠遊聯名白金卡"
+   },
+   "c-4bf5493": {
+    "nets": [
+     "visa",
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389ac1.png",
+    "of": "現金回饋卡"
+   }
+  },
+  "land": {
+   "lv-jcb-precious": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389aea.png",
+    "of": "極緻卡"
+   },
+   "lv-titanium": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1668396006484-0b51a00-0a7a-1df7-5c67-7753df6878d",
+    "of": "icash2.0聯名鈦金卡"
+   },
+   "c-b0c1347": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1668396006484-0b51a00-0a7a-1df7-5c67-7753df6878d",
+    "of": "icash2.0聯名鈦金卡"
+   },
+   "c-068107a": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389aea.png",
+    "of": "極緻卡"
+   },
+   "c-bf99910": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b03.png",
+    "of": "白金商務卡"
+   },
+   "c-099c703": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389ae9.png",
+    "of": "JCB一卡通聯名晶緻卡"
+   },
+   "c-1fa79b8": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b01.png",
+    "of": "國際信用卡"
+   },
+   "c-c506040": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ec65305f0014f001d87267a.png",
+    "of": "康鉑晶片卡"
+   },
+   "c-4624b39": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b00.png",
+    "of": "菁英康鉑晶片卡"
+   },
+   "c-59f457e": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389afe.png",
+    "of": "勞動保障康鉑晶片卡"
+   },
+   "c-f39e655": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389ae6.png",
+    "of": "圓山大飯店一卡通聯名卡"
+   },
+   "c-288fa5e": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389ae8.png",
+    "of": "澎湖縣一卡通認同卡"
+   },
+   "c-68b061e": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389ae5.png",
+    "of": "白沙屯拱天宮媽祖認同卡"
+   },
+   "c-bf8b0cc": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1630459877649-3ef563e-3d6d-3a5-1503-f8f23fc2cf",
+    "of": "麟洋羽球認同卡"
+   },
+   "c-f67f3e4": {
+    "nets": [
+     "jcb"
+    ],
+    "of": "亞洲微創手術中心認同卡"
+   }
+  },
+  "dbs": {
+   "lv-world-elite": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1702879098391-1fffa00-566c-dbda-c8b-aee337c0550",
+    "of": "飛行世界之極卡"
+   },
+   "c-caf06f9": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1759889483647-8d00144-a375-6eab-825b-a736bdccad8",
+    "of": "傳說對決聯名卡"
+   },
+   "c-2deff31": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5f1aa502f8e67d001dcba93b.png",
+    "of": "eco永續卡"
+   },
+   "c-6c81c1b": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1671159324388-563433-b62-20d2-77df-0e4a504d7ab7",
+    "of": "飛行世界商務卡"
+   },
+   "c-38c7945": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1702879098391-1fffa00-566c-dbda-c8b-aee337c0550",
+    "of": "飛行世界之極卡"
+   },
+   "c-668692d": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1671158772615-a63337-a412-f28d-4d0-ab6e4e4eb7d",
+    "of": "飛行鈦金卡"
+   },
+   "c-1960aa3": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://static.roo.cash/cards/dbs-everyday-signature.png",
+    "of": "everyday威士御璽卡"
+   },
+   "c-290153b": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1705651021641-53a717-5d63-d68e-acb4-b0b55cd3771",
+    "of": "everyday白金卡"
+   },
+   "c-7b09de2": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ecb4cd7b3f02e001c0d1c09.png",
+    "of": "everyday鈦金卡"
+   },
+   "c-8cdb8b9": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1710985889567-378d618-fa11-afee-ec13-2a34a6d0160",
+    "of": "極耀無限卡"
+   },
+   "c-8cd3686": {
+    "nets": [
+     "visa"
+    ],
+    "src": "@../data/face_files/dbs-vantage.png",
+    "of": "晶耀無限卡"
+   },
+   "c-77d6de0": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1713421010517-8d7ab8-f548-be4b-622-81d71ed67ef",
+    "of": "饗樂生活卡"
+   },
+   "c-580fe14": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1710412890542-1c343d-35b8-308b-3408-1ac06ed32b81",
+    "of": "PChome Prime聯名卡"
+   },
+   "c-085b8fb": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1710412932143-5563135-3532-c032-424-44eeab8ec4",
+    "of": "HAPPY GO聯名卡"
+   },
+   "c-ab2d95e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "@../data/face_files/dbs-cru.png",
+    "of": "喜憨兒認同卡"
+   },
+   "c-cf2c0b0": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ecb4d9db3f02e001c0d1c0e.png",
+    "of": "炫晶商務御璽卡"
+   },
+   "c-77443da": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a8f.png",
+    "of": "炫晶御璽卡"
+   },
+   "c-d2a301d": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "@../data/face_files/dbs-live-fresh-titanium.png",
+    "of": "炫晶鈦金卡"
+   },
+   "c-b9d8c75": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "@../data/face_files/dbs-eco-business.png",
+    "of": "商務eco卡"
+   },
+   "c-249a1c0": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ec65306f0014f001d872695.png",
+    "of": "優仕商務卡"
+   },
+   "c-a775a25": {
+    "nets": [
+     "visa"
+    ],
+    "src": "@../data/face_files/dbs-treasures-signature.png",
+    "of": "豐盛御璽卡"
+   },
+   "c-689c519": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed55c386d001d389a92.png",
+    "of": "豐盛無限卡"
+   },
+   "c-b3834b7": {
+    "nets": [
+     "visa"
+    ],
+    "src": "@../data/face_files/dbs-classic.png",
+    "of": "金卡／普卡"
+   }
+  },
+  "amex": {
+   "lv-business": {
+    "nets": [
+     "amex"
+    ]
+   },
+   "c-201adfa": {
+    "nets": [
+     "amex"
+    ],
+    "src": "https://icm.aexp-static.com/Internet/internationalcardshop/zh_tw/images/cards/plat.png",
+    "of": "簽帳白金卡"
+   },
+   "c-3972aad": {
+    "nets": [
+     "amex"
+    ],
+    "src": "https://icm.aexp-static.com/Internet/internationalcardshop/zh_tw/images/cards/eva-plat.png",
+    "of": "長榮航空簽帳白金卡"
+   },
+   "c-fe90b30": {
+    "nets": [
+     "amex"
+    ],
+    "src": "https://icm.aexp-static.com/Internet/internationalcardshop/zh_tw/images/cards/chg_gold_dod_480x304.png",
+    "of": "耀金卡"
+   },
+   "c-8b51d2c": {
+    "nets": [
+     "amex"
+    ],
+    "src": "https://icm.aexp-static.com/Internet/internationalcardshop/zh_tw/images/cards/EVAGold_480x304.png",
+    "of": "長榮航空簽帳金卡"
+   },
+   "c-3e3b139": {
+    "nets": [
+     "amex"
+    ],
+    "src": "https://icm.aexp-static.com/Internet/internationalcardshop/zh_tw/images/cards/grcc-plat.png",
+    "of": "信用白金卡"
+   },
+   "c-0973d20": {
+    "nets": [
+     "amex"
+    ],
+    "src": "https://icm.aexp-static.com/Internet/internationalcardshop/zh_tw/images/cards/regent-plat.png",
+    "of": "晶華珍饌信用白金卡"
+   },
+   "c-2aefbd6": {
+    "nets": [
+     "amex"
+    ],
+    "src": "https://icm.aexp-static.com/Internet/internationalcardshop/zh_tw/images/cards/green.png",
+    "of": "簽帳卡"
+   }
+  },
+  "bot": {
+   "lv-titanium": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b28.png",
+    "of": "一卡通鈦金商旅卡"
+   },
+   "lv-business": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b28.png",
+    "of": "一卡通鈦金商旅卡"
+   },
+   "c-e648ab5": {
+    "nets": [],
+    "of": "綠行卡"
+   },
+   "c-486d05f": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b28.png",
+    "of": "一卡通鈦金商旅卡"
+   },
+   "c-ded6927": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b27.png",
+    "of": "一卡通導盲犬認同卡"
+   },
+   "c-2ddccf0": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b26.png",
+    "of": "Combo地球儀白金卡"
+   },
+   "c-3d3436f": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b24.png",
+    "of": "金采卡"
+   },
+   "c-cd0ae59": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b25.png",
+    "of": "祝福認同卡"
+   }
+  },
+  "rakuten": {
+   "panda": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "https://image.card.tw.r10s.com/images/common/p1.png",
+    "of": "樂天Panda J卡"
+   },
+   "tiger": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1767754924986-5bbe8-d41-f33-0051-7036db53b8",
+    "of": "樂虎卡"
+   },
+   "lexiang": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1750688853815-4c4a382-b3e2-3cf8-cd42-ccca6d31cba",
+    "of": "樂翔卡"
+   },
+   "monkeys": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5f602badbc7a89001c705faf.png",
+    "of": "桃猿卡"
+   },
+   "rosegold": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d389990.png",
+    "of": "玫瑰金卡"
+   },
+   "c-1b9b09f": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecc5c386d001d389992.png",
+    "of": "樂天信用卡"
+   }
+  },
+  "chb": {
+   "c-acb2ed7": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.bankchb.com/chb_2a_resource/leap_do/card_picture/1574321860608/%E7%84%A1%E9%99%90%E5%8D%A1.png",
+    "of": "VISA無限卡"
+   },
+   "c-6d95cb6": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed95c386d001d389b3e.png",
+    "of": "Mastercard世界卡"
+   },
+   "c-c82ed0d": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1625637393526-a0b2437-41b2-d3e8-5bd5-77fd7b584",
+    "of": "My購卡"
+   },
+   "c-f758c6d": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a62.png",
+    "of": "My樂現金回饋卡"
+   },
+   "c-1fdc857": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a61.png",
+    "of": "商旅御璽Fun心卡"
+   },
+   "c-c9b1aba": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a5e.png",
+    "of": "鈦金卡"
+   },
+   "c-1074e6b": {
+    "nets": [
+     "jcb"
+    ],
+    "of": "晶緻卡"
+   },
+   "c-4262eb6": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a60.png",
+    "of": "白金卡"
+   },
+   "c-57ba97a": {
+    "nets": [
+     "visa",
+     "mastercard",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aecf5c386d001d3899ac.png",
+    "of": "金卡／普卡"
+   },
+   "c-98b0316": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a72.png",
+    "of": "Combo信用卡"
+   },
+   "c-ad43f74": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a6f.png",
+    "of": "悠遊聯名卡"
+   },
+   "c-4d12cbc": {
+    "nets": [
+     "visa",
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a6d.png",
+    "of": "一卡通聯名卡"
+   },
+   "c-91c1978": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1712886414948-76dad07-37d8-58e8-ca5-a1d585e74cb",
+    "of": "馬偕認同卡"
+   },
+   "c-682d6cd": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a6c.png",
+    "of": "商務御璽卡"
+   },
+   "c-8a71bf2": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a6b.png",
+    "of": "商務白金卡"
+   },
+   "c-8eb2c53": {
+    "nets": [
+     "visa"
+    ],
+    "of": "商務金卡"
+   }
+  },
+  "hsbc": {
+   "c-e21bc33": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.hsbc.com.tw/content/dam/hsbc/tw/images/16-9/16966-premier-black-credit-card-1600x900.jpg",
+    "of": "卓越理財信用卡"
+   },
+   "c-d2fd53c": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.hsbc.com.tw/content/dam/hsbc/tw/images/credit-cards/7745/7745-infinite-black-front-cmyk-1600x900.jpg",
+    "of": "旅人無限卡"
+   },
+   "c-f300501": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.hsbc.com.tw/content/dam/hsbc/tw/images/credit-cards/16-9/16557-travel-one-signature-1600x900.jpg",
+    "of": "旅人御璽卡"
+   },
+   "c-86a178c": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.hsbc.com.tw/content/dam/hsbc/tw/images/credit-cards/16-9/16557-travel-one-1600x900.jpg",
+    "of": "旅人輕旅卡"
+   },
+   "c-784ee35": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.hsbc.com.tw/content/dam/hsbc/tw/images/credit-cards/7745/7745-hsbc-cashback-signature-card-1600x900.jpg",
+    "of": "現金回饋御璽卡"
+   },
+   "c-3098bad": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.hsbc.com.tw/content/dam/hsbc/tw/images/credit-cards/7745/7745-hsbc-cashback-business-titanium-credit-card-1600x900.jpg",
+    "of": "匯鑽卡"
+   },
+   "c-29c6575": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1720174112098-c544c03-cef5-f0f0-2ac5-aa0dcad04a5",
+    "of": "Live+現金回饋卡"
+   }
+  },
+  "tbb": {
+   "c-6e61e2f": {
+    "nets": [
+     "visa"
+    ],
+    "src": "https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/390.jpg",
+    "of": "福企無限卡"
+   },
+   "c-9689197": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389ae0.png",
+    "of": "鈦金商旅卡"
+   },
+   "c-3f670a2": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658990869434-abf880e-2b8b-7fd-18bc-a086acdeca2",
+    "of": "永續生活悠遊鈦金卡"
+   },
+   "c-f9c4091": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658991701663-82e4256-c6c-24a-b14e-11366007d44",
+    "of": "永續生活一卡通"
+   },
+   "c-9a92998": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1614334378590-55877a0-6eb7-b341-f03e-fe8327d5f37",
+    "of": "藝FUN悠遊御璽卡"
+   },
+   "c-a297796": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed95c386d001d389b50.png",
+    "of": "北港朝天宮認同卡"
+   },
+   "c-abd37c6": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed95c386d001d389b57.png",
+    "of": "宜蘭悠遊認同卡"
+   },
+   "c-df94448": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/daily-combo-creditcard3x.png",
+    "of": "得利Combo鈦金卡"
+   },
+   "c-cf4149e": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1644890842094-d8ebfda-504c-0eb-80f3-bba73211b4d",
+    "of": "銀色之愛卡"
+   },
+   "c-3378bf4": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed95c386d001d389b60.png",
+    "of": "信保基金111關懷認同卡"
+   },
+   "c-5c2eef8": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1659089883298-256f235-2377-cc5c-ee37-c730844765a",
+    "of": "信保基金111關懷商務卡"
+   },
+   "c-10d8fd8": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5fbdda56a072ae001cac1504.png",
+    "of": "國際獅子會台灣總會認同卡"
+   }
+  },
+  "sunny": {
+   "c-372478a": {
+    "nets": [
+     "mastercard"
+    ],
+    "of": "鑫世界商務卡"
+   },
+   "c-5377171": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a3c.png",
+    "of": "曜晶卡"
+   },
+   "c-94a3398": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1668670177813-4524a-46f-c1f8-336c-28a20d7d31a",
+    "of": "Sunny Life賞利點卡"
+   },
+   "c-0761f66": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a3d.png",
+    "of": "JCB晶緻卡"
+   },
+   "c-ecc94a1": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1658997407857-b42da7e-1eaa-07d0-27a4-17e5e706fd75",
+    "of": "彭大家族聯名晶緻卡"
+   },
+   "c-ff959e4": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a56.png",
+    "of": "一卡通聯名鈦金卡"
+   },
+   "c-36aba52": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a39.png",
+    "of": "逢甲人一卡通鈦金認同卡"
+   },
+   "c-0e4e774": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a54.png",
+    "of": "COMBO卡"
+   }
+  },
+  "entie": {
+   "c-86429e2": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "https://www.entiebank.com.tw/upload/1736917156492.png",
+    "of": "Mastercard世界卡"
+   },
+   "c-549878f": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b10.png",
+    "of": "Mastercard鈦金卡"
+   },
+   "c-435eab8": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5ec65306f0014f001d872694.png",
+    "of": "Mastercard分期卡"
+   },
+   "c-e039959": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1719289546065-3bc845-a781-4f18-3218-82676c6d5ff",
+    "of": "VISA御璽卡"
+   },
+   "c-9471d75": {
+    "nets": [
+     "visa"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1719288731277-d1e7fc8-2dbc-6851-86dd-e81afa87cb0",
+    "of": "VISA分期白金卡"
+   },
+   "c-0727181": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b11.png",
+    "of": "VISA白金卡"
+   },
+   "c-5c53116": {
+    "nets": [
+     "mastercard"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5f1aa5acf8e67d001dcba951.png",
+    "of": "悠遊聯名卡"
+   },
+   "c-97abb4b": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "3685e330ec5277a9dd5661c61f2bc55811f5a628/1666923849516-824265-c202-f1e-bb24-a03e4114",
+    "of": "JCB晶緻卡"
+   },
+   "c-618a605": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed85c386d001d389b0d.png",
+    "of": "JCB白金卡"
+   }
+  },
+  "hwatai": {
+   "c-378975c": {
+    "nets": [
+     "jcb"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a4b.png",
+    "of": "JCB晶緻卡"
+   },
+   "c-24c8c47": {
+    "nets": [
+     "visa"
+    ],
+    "src": "c8d3756e45b644ce8b817869739736d39c31e30e/5e15aed25c386d001d389a4c.png",
+    "of": "VISA金卡"
+   }
+  }
+ }
+}
