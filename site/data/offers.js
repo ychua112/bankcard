@@ -1,5 +1,5 @@
 window.OFFER_DATA = {
- "generated": "2026-12-29T21:39+08:00",
+ "generated": "2026-12-29T21:45+08:00",
  "categories": [
   {
    "id": "food",

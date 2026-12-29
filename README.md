@@ -81,6 +81,10 @@ macOS 的 launchd 每天 06:17 執行 `scripts/daily.sh`，登入電腦時也會
 
 華南（官網連線逾時）、台北富邦與星展（拒絕程式讀取）沒有卡面圖，使用網站自己的玻璃卡。
 
+## 滑鼠游標
+
+`scripts/cursor.py` 產生 `site/cursor/` 的游標圖，改造型後手動執行一次，再跑 `build.py`。
+
 ## 版本庫
 
 `cache/`（下載暫存）、`dist/`（發布輸出）、`.tools/`（發布工具）不納入版本庫，換電腦後需重新安裝 wrangler 並登入 Cloudflare。每日更新只發布網站，不會自動提交到 GitHub。
