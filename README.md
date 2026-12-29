@@ -88,3 +88,5 @@ macOS 的 launchd 每天 06:17 執行 `scripts/daily.sh`，登入電腦時也會
 ## 版本庫
 
 `cache/`（下載暫存）、`dist/`（發布輸出）、`.tools/`（發布工具）不納入版本庫，換電腦後需重新安裝 wrangler 並登入 Cloudflare。每日更新只發布網站，不會自動提交到 GitHub。
+
+`scripts/pages.sh` 把 `dist/` 發布到 GitHub Pages（<https://ychua112.github.io/bankcard/>），目前要手動執行。
