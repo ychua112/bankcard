@@ -41,15 +41,15 @@ main{min-height:70vh;overflow:clip;background:radial-gradient(620px 460px at 4% 
 
 /* 主視覺 */
 .hero{position:relative;color:#fff;background:radial-gradient(60% 75% at 100% 108%,#5cb4ff 0%,#2a4bef 34%,#2a4bef00 72%),radial-gradient(48% 62% at 0% 108%,#7f9bff 0%,#1b1fd0 38%,#1b1fd000 74%),linear-gradient(180deg,#040126 0%,#07034a 46%,#0d0a9c 100%);border-radius:0 0 40px 40px;padding:52px 0 84px;overflow:hidden}
-/* 光在直條玻璃後面流動：兩團色光漂移，一道斜光定時掃過 */
+/* 光在直條玻璃後面流動：兩團色光漂移，每一片直條依序升起、亮起，像波浪傳過去 */
 .flow,.flow::before,.flow::after,.flow i,.hero::after{content:"";position:absolute;pointer-events:none}
 .flow{inset:0;overflow:hidden}
 .flow::before{left:-10%;bottom:-55%;width:62%;height:120%;background:radial-gradient(closest-side,#7d6bffc7,#4a3cf066 48%,#3a30e000);animation:drift 15s ease-in-out infinite alternate}
 .flow::after{right:-14%;bottom:-60%;width:66%;height:130%;background:radial-gradient(closest-side,#45c8ffb8,#2f7bff66 46%,#2a5bff00);animation:drift 19s ease-in-out -7s infinite alternate-reverse}
-.flow i{top:-30%;left:0;width:34%;height:160%;background:linear-gradient(90deg,#8fa6ff00,#9fb4ff4d 42%,#dfe8ff6b 52%,#8fd4ff40 62%,#8fa6ff00);animation:sweep 11s cubic-bezier(.45,.05,.55,.95) infinite}
+.flow i{top:0;left:calc(var(--i)*46px);width:46px;height:100%;background:linear-gradient(90deg,#ffffff05,#c9d6ff4d 88%,#ffffff14),linear-gradient(0deg,#8fc4ff80,#7d8cff59 40%,#a9b8ff1f 78%,#a9b8ff00);-webkit-mask:linear-gradient(#0000,#000 38%);mask:linear-gradient(#0000,#000 38%);opacity:.05;transform:translate3d(0,58%,0);animation:slab 5.2s ease-in-out calc(var(--i)*.2s - 20s) infinite}
 .hero::after{inset:0;background:var(--flute)}
 @keyframes drift{0%{transform:translate3d(-12%,8%,0) scale(.9)}50%{transform:translate3d(34%,-16%,0) scale(1.12)}100%{transform:translate3d(72%,4%,0) scale(1)}}
-@keyframes sweep{0%{transform:translate3d(-130%,0,0) skewX(-18deg)}80%,100%{transform:translate3d(330%,0,0) skewX(-18deg)}}
+@keyframes slab{0%,100%{opacity:.05;transform:translate3d(0,58%,0)}45%{opacity:.75;transform:translate3d(0,0,0)}}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:center}
 .hero h1{font-weight:700;font-size:clamp(2rem,5vw,3rem);line-height:1.2}
 .hero.big{padding:52px 0 118px}
@@ -79,8 +79,8 @@ main{min-height:70vh;overflow:clip;background:radial-gradient(620px 460px at 4% 
 .promo{margin:0;min-width:0;position:relative}
 .stage{display:grid;position:relative}
 .promo::before{content:"";position:absolute;right:-60px;top:-34px;width:230px;height:230px;border-radius:50%;border:2px dashed #8f9bff99}
-.slide-ad{--fg:#fff;--dim:#d5d9ff;grid-area:1/1;position:relative;display:grid;grid-template:"bank end" auto "card info" 1fr "base base" auto/230px minmax(0,1fr);gap:16px 26px;padding:24px 32px 16px;border-radius:28px;border:2px solid #aab5ffcc;text-decoration:none;color:var(--fg);background:radial-gradient(70% 26% at 50% 0,#ffffff73,#ffffff00),linear-gradient(150deg,#4f5cf5b8,#1d1ac6a6 55%,#3f7df0a6);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);box-shadow:inset 0 0 26px #b9c4ff66,0 0 34px #5b6cff80,0 22px 50px #02002a80;visibility:hidden;opacity:0;transform:translateX(18px);transition:opacity .4s,transform .4s,visibility .4s}
-.slide-ad.on{visibility:visible;opacity:1;transform:none}
+.slide-ad{--fg:#fff;--dim:#d5d9ff;grid-area:1/1;position:relative;display:grid;grid-template:"bank end" auto "card info" 1fr "base base" auto/230px minmax(0,1fr);gap:16px 26px;padding:24px 32px 16px;border-radius:28px;border:2px solid #aab5ffcc;text-decoration:none;color:var(--fg);background:radial-gradient(70% 26% at 50% 0,#ffffff73,#ffffff00),linear-gradient(150deg,#4f5cf5b8,#1d1ac6a6 55%,#3f7df0a6);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);box-shadow:inset 0 0 26px #b9c4ff66,0 0 34px #5b6cff80,0 22px 50px #02002a80;visibility:hidden;opacity:0;transform:translateX(18px);transition:opacity .16s,transform .16s,visibility .16s}
+.slide-ad.on{visibility:visible;opacity:1;transform:none;transition:opacity .4s .14s,transform .4s .14s,visibility 0s .14s}
 .tone1{--fg:var(--ink);--dim:var(--soft);-webkit-backdrop-filter:none;backdrop-filter:none;border-color:#ffffffcc;background:linear-gradient(150deg,#fffffff2,#dfe5fff0 60%,#f7f8fff2)}
 .ad-bank{grid-area:bank;align-self:center;font-size:1.15rem}
 .ad-base{grid-area:base;display:flex;align-items:center;gap:8px;padding-top:12px;border-top:1px solid #ffffff40}

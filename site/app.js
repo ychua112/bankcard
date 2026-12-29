@@ -118,7 +118,7 @@
   function pill(text, href, light) { return h("a", { class: "pill" + (light ? " light" : ""), href: href }, text, icon("i-next", "arrow")); }
   function hero(title, sub, opt) {
     opt = opt || {};
-    return h("div", { class: "hero" + (opt.big ? " big" : "") + (opt.side ? " split" : "") }, h("div", { class: "flow", "aria-hidden": "true" }, h("i")), h("div", { class: "wrap" },
+    return h("div", { class: "hero" + (opt.big ? " big" : "") + (opt.side ? " split" : "") }, h("div", { class: "flow", "aria-hidden": "true" }, Array.from({ length: Math.ceil(Math.max(screen.width, innerWidth) / 46) }, function (_, i) { return h("i", { style: "--i:" + i }); })), h("div", { class: "wrap" },
       h("div", {}, h("h1", {}, title), h("p", { class: "lead" }, sub), opt.extra), opt.side || h("div", { class: "deco", "aria-hidden": "true" }, icon(opt.icon))));
   }
   // ---------- 首頁促銷 banner ----------
