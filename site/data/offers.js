@@ -1,5 +1,5 @@
 window.OFFER_DATA = {
- "generated": "2026-12-29T21:45+08:00",
+ "generated": "2026-12-30T11:50+08:00",
  "categories": [
   {
    "id": "food",
@@ -5824,17 +5824,17 @@ window.OFFER_DATA = {
  "unlisted": [],
  "rakuten": {
   "ok": true,
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
  },
  "banks": [
   {
    "id": "esun",
    "name": "玉山銀行",
    "home": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops/all",
-   "count": 158,
+   "count": 179,
    "ok": true,
-   "raw": 159,
-   "updated": "2026-12-29"
+   "raw": 180,
+   "updated": "2026-12-30"
   },
   {
    "id": "taishin",
@@ -5843,16 +5843,16 @@ window.OFFER_DATA = {
    "count": 222,
    "ok": true,
    "raw": 224,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "fubon",
    "name": "台北富邦銀行",
    "home": "https://cardpromote.taipeifubon.com.tw/promotion/Index",
-   "count": 43,
+   "count": 44,
    "ok": true,
-   "raw": 44,
-   "updated": "2026-12-29"
+   "raw": 45,
+   "updated": "2026-12-30"
   },
   {
    "id": "ubot",
@@ -5861,34 +5861,34 @@ window.OFFER_DATA = {
    "count": 94,
    "ok": true,
    "raw": 94,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "mega",
    "name": "兆豐銀行",
    "home": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-   "count": 236,
+   "count": 238,
    "ok": true,
-   "raw": 237,
-   "updated": "2026-12-29"
+   "raw": 239,
+   "updated": "2026-12-30"
   },
   {
    "id": "cathay",
    "name": "國泰世華銀行",
    "home": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
-   "count": 149,
+   "count": 148,
    "ok": true,
    "raw": 157,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "hncb",
    "name": "華南銀行",
    "home": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining",
-   "count": 53,
-   "ok": false,
-   "raw": 85,
-   "updated": "2026-12-29"
+   "count": 77,
+   "ok": true,
+   "raw": 83,
+   "updated": "2026-12-30"
   },
   {
    "id": "tcb",
@@ -5897,7 +5897,7 @@ window.OFFER_DATA = {
    "count": 64,
    "ok": true,
    "raw": 65,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "yuanta",
@@ -5906,7 +5906,7 @@ window.OFFER_DATA = {
    "count": 33,
    "ok": true,
    "raw": 33,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "kgi",
@@ -5915,7 +5915,7 @@ window.OFFER_DATA = {
    "count": 18,
    "ok": true,
    "raw": 20,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "tbb",
@@ -5924,7 +5924,7 @@ window.OFFER_DATA = {
    "count": 21,
    "ok": true,
    "raw": 24,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "land",
@@ -5933,7 +5933,7 @@ window.OFFER_DATA = {
    "count": 4,
    "ok": true,
    "raw": 8,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "dbs",
@@ -5951,16 +5951,16 @@ window.OFFER_DATA = {
    "count": 162,
    "ok": true,
    "raw": 162,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "chb",
    "name": "彰化銀行",
    "home": "https://www.bankchb.com/frontend/mashup.jsp?funcId=116a6c4815",
-   "count": 9,
+   "count": 10,
    "ok": true,
-   "raw": 9,
-   "updated": "2026-12-29"
+   "raw": 10,
+   "updated": "2026-12-30"
   },
   {
    "id": "amex",
@@ -5969,7 +5969,7 @@ window.OFFER_DATA = {
    "count": 6,
    "ok": true,
    "raw": 6,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "sinopac",
@@ -5978,7 +5978,7 @@ window.OFFER_DATA = {
    "count": 20,
    "ok": true,
    "raw": 21,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "ctbc",
@@ -6620,6 +6620,197 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "esun-91222d39bc",
+   "bank": "esun",
+   "title": "全日空免稅店 (ANA DUTY FREE SHOP)",
+   "summary": "指定商品享消費現折5%",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3009",
+   "cats": [
+    "travel",
+    "shopping",
+    "bills"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 5.0,
+   "rateText": "5%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2028-03-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-91222d39bc.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
+   "id": "esun-1eeccfe4a7",
+   "bank": "esun",
+   "title": "BRIEFING",
+   "summary": "玉山卡消費最高10%折扣",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3102",
+   "cats": [
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 10.0,
+   "rateText": "10%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-02-28",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-1eeccfe4a7.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
+   "id": "esun-704f4f4234",
+   "bank": "esun",
+   "title": "PARIS MIKI (巴黎三城)",
+   "summary": "玉山卡消費最高5%折扣",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3101",
+   "cats": [
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 5.0,
+   "rateText": "5%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-704f4f4234.webp",
+    "w": 532,
+    "h": 532,
+    "plain": true
+   }
+  },
+  {
+   "id": "esun-368830ef6b",
+   "bank": "esun",
+   "title": "鶴羽藥妝店",
+   "summary": "玉山卡消費滿額最高享7%折扣！",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3073",
+   "cats": [
+    "travel",
+    "beauty"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 7.0,
+   "rateText": "7%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-368830ef6b.webp",
+    "w": 532,
+    "h": 532,
+    "plain": true
+   }
+  },
+  {
+   "id": "esun-f71051f115",
+   "bank": "esun",
+   "title": "山田電機 (YAMADA)",
+   "summary": "玉山卡消費滿額最高享7%折扣！",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3291",
+   "cats": [
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 7.0,
+   "rateText": "7%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-03-31",
+   "register": true,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-f71051f115.webp",
+    "w": 532,
+    "h": 532,
+    "plain": true
+   }
+  },
+  {
+   "id": "esun-31676e218f",
+   "bank": "esun",
+   "title": "日本小田急百貨新宿店",
+   "summary": "玉山卡消費滿額最高享6%折扣",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3289",
+   "cats": [
+    "travel",
+    "overseas",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 6.0,
+   "rateText": "6%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2028-03-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-31676e218f.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
    "id": "esun-f333352fb9",
    "bank": "esun",
    "title": "秋楓冬雪漫遊趣",
@@ -6686,11 +6877,10 @@ window.OFFER_DATA = {
    "id": "esun-e1399907c8",
    "bank": "esun",
    "title": "易遊網",
-   "summary": "團旅、高鐵假期，最高折1,200元",
+   "summary": "滿額最高折800元，不限金額再抽「萬元旅遊金」",
    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3278",
    "cats": [
-    "travel",
-    "transport"
+    "travel"
    ],
    "levels": [
     "all"
@@ -6701,7 +6891,9 @@ window.OFFER_DATA = {
     "travelcard"
    ],
    "pays": [],
-   "rewards": [],
+   "rewards": [
+    "gift"
+   ],
    "rate": null,
    "rateText": null,
    "cap": null,
@@ -6711,212 +6903,6 @@ window.OFFER_DATA = {
    "added": "2026-12-29",
    "img": {
     "src": "banners/esun-e1399907c8.webp",
-    "w": 532,
-    "h": 532,
-    "plain": false
-   }
-  },
-  {
-   "id": "esun-77dec706d9",
-   "bank": "esun",
-   "title": "鳳凰旅遊",
-   "summary": "【獨家】西班牙、荷蘭指定行程現折2,000元",
-   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3276",
-   "cats": [
-    "travel"
-   ],
-   "levels": [
-    "all"
-   ],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": null,
-   "rateText": null,
-   "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/esun-77dec706d9.webp",
-    "w": 532,
-    "h": 532,
-    "plain": true
-   }
-  },
-  {
-   "id": "esun-fb10d0f932",
-   "bank": "esun",
-   "title": "找到了旅行社",
-   "summary": "歐洲熱門團旅現折1,000元，刷玉山Unicard同享卡片最高4.5%回饋！",
-   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3008",
-   "cats": [
-    "travel",
-    "overseas"
-   ],
-   "levels": [
-    "all"
-   ],
-   "networks": [],
-   "debit": null,
-   "cards": [
-    "unicard"
-   ],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": 4.5,
-   "rateText": "4.5%",
-   "cap": null,
-   "start": "2026-07-01",
-   "end": "2026-12-31",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/esun-fb10d0f932.webp",
-    "w": 532,
-    "h": 532,
-    "plain": true
-   }
-  },
-  {
-   "id": "esun-3d3b07842a",
-   "bank": "esun",
-   "title": "百貨購 旅遊GO",
-   "summary": "國旅卡指定百貨旅遊通路享加碼3%回饋！",
-   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3265",
-   "cats": [
-    "travel",
-    "shopping"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [],
-   "rate": 3.0,
-   "rateText": "3%",
-   "cap": null,
-   "start": "2026-10-01",
-   "end": "2026-12-31",
-   "register": true,
-   "added": "2026-12-29",
-   "img": {
-    "src": "photos/mall-1.webp",
-    "w": 640,
-    "h": 480,
-    "plain": false,
-    "stock": true
-   }
-  },
-  {
-   "id": "esun-91f3e603ae",
-   "bank": "esun",
-   "title": "玉山環球賞",
-   "summary": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
-   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3237",
-   "cats": [
-    "travel"
-   ],
-   "levels": [
-    "world-elite",
-    "world"
-   ],
-   "networks": [
-    "mastercard"
-   ],
-   "debit": "ok",
-   "cards": [
-    "unicard",
-    "pi"
-   ],
-   "pays": [],
-   "rewards": [
-    "cash"
-   ],
-   "rate": 20.0,
-   "rateText": "20%",
-   "cap": null,
-   "start": "2026-10-01",
-   "end": "2026-12-31",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "photos/plane-1.webp",
-    "w": 640,
-    "h": 480,
-    "plain": false,
-    "stock": true
-   }
-  },
-  {
-   "id": "esun-019fddc132",
-   "bank": "esun",
-   "title": "玉山Visa卡",
-   "summary": "日本旅遊刷全球精品名牌享最高10%現金回饋",
-   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3179",
-   "cats": [
-    "travel",
-    "overseas"
-   ],
-   "levels": [],
-   "networks": [
-    "visa"
-   ],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "cash"
-   ],
-   "rate": 10.0,
-   "rateText": "10%",
-   "cap": null,
-   "start": "2026-04-27",
-   "end": "2027-04-30",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/esun-019fddc132.webp",
-    "w": 532,
-    "h": 532,
-    "plain": false
-   }
-  },
-  {
-   "id": "esun-d2b914729a",
-   "bank": "esun",
-   "title": "日本福岡機場免稅店",
-   "summary": "最高享9.5%優惠",
-   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3125",
-   "cats": [
-    "travel",
-    "overseas",
-    "shopping",
-    "bills"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [],
-   "rate": null,
-   "rateText": null,
-   "cap": null,
-   "start": "2026-01-07",
-   "end": "2027-03-31",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/esun-d2b914729a.webp",
     "w": 532,
     "h": 532,
     "plain": false
@@ -7824,6 +7810,37 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "esun-6516669659",
+   "bank": "esun",
+   "title": "南方莊園渡假飯店",
+   "summary": "玉山卡享住宿、餐飲優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3210",
+   "cats": [
+    "food",
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-6516669659.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
    "id": "esun-6c1d834b9d",
    "bank": "esun",
    "title": "大地酒店",
@@ -7911,6 +7928,35 @@ window.OFFER_DATA = {
     "w": 532,
     "h": 532,
     "plain": true
+   }
+  },
+  {
+   "id": "esun-c42eaa0572",
+   "bank": "esun",
+   "title": "天成世貿國際會館",
+   "summary": "玉山卡享餐飲優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3233",
+   "cats": [
+    "food"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-12-29",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-c42eaa0572.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
    }
   },
   {
@@ -8036,39 +8082,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "esun-ce34ee738f",
-   "bank": "esun",
-   "title": "玉山信用卡∣台塑石油PAY",
-   "summary": "首綁滿額享50點回饋，綁定玉山Unicard天天加油享加碼最高3.5%回饋！",
-   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7034",
-   "cats": [
-    "transport"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [
-    "unicard"
-   ],
-   "pays": [],
-   "rewards": [
-    "points"
-   ],
-   "rate": 3.5,
-   "rateText": "3.5%",
-   "cap": null,
-   "start": "2026-07-01",
-   "end": "2026-12-31",
-   "register": true,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/esun-ce34ee738f.webp",
-    "w": 532,
-    "h": 532,
-    "plain": true
-   }
-  },
-  {
    "id": "esun-3aea68b112",
    "bank": "esun",
    "title": "台灣高鐵購票新攻略",
@@ -8099,6 +8112,39 @@ window.OFFER_DATA = {
     "w": 532,
     "h": 532,
     "plain": false
+   }
+  },
+  {
+   "id": "esun-ce34ee738f",
+   "bank": "esun",
+   "title": "玉山信用卡∣台塑石油PAY",
+   "summary": "首綁滿額享50點回饋，綁定玉山Unicard天天加油享加碼最高3.5%回饋！",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7034",
+   "cats": [
+    "transport"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [
+    "unicard"
+   ],
+   "pays": [],
+   "rewards": [
+    "points"
+   ],
+   "rate": 3.5,
+   "rateText": "3.5%",
+   "cap": null,
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "register": true,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/esun-ce34ee738f.webp",
+    "w": 532,
+    "h": 532,
+    "plain": true
    }
   },
   {
@@ -8347,37 +8393,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "esun-2836e07a6d",
-   "bank": "esun",
-   "title": "「土地有情，玉山同行」永續消費抽好禮",
-   "summary": "永續消費滿百 筆筆抽Dyson掃拖機器人",
-   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8111",
-   "cats": [
-    "other"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "gift"
-   ],
-   "rate": null,
-   "rateText": null,
-   "cap": null,
-   "start": "2026-10-01",
-   "end": "2026-12-31",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/esun-2836e07a6d.webp",
-    "w": 532,
-    "h": 532,
-    "plain": false
-   }
-  },
-  {
    "id": "esun-03f5c3d993",
    "bank": "esun",
    "title": "繳學費 就愛刷玉山信用卡",
@@ -8407,6 +8422,37 @@ window.OFFER_DATA = {
     "h": 480,
     "plain": false,
     "stock": true
+   }
+  },
+  {
+   "id": "esun-2836e07a6d",
+   "bank": "esun",
+   "title": "「土地有情，玉山同行」永續消費抽好禮",
+   "summary": "永續消費滿百 筆筆抽Dyson掃拖機器人",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8111",
+   "cats": [
+    "other"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2026-10-01",
+   "end": "2026-12-31",
+   "register": null,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/esun-2836e07a6d.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
    }
   },
   {
@@ -8662,6 +8708,243 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "esun-77dec706d9",
+   "bank": "esun",
+   "title": "鳳凰旅遊",
+   "summary": "英國、葡萄牙指定行程現折2,000元",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3276",
+   "cats": [
+    "travel"
+   ],
+   "levels": [
+    "all"
+   ],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "register": null,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/esun-77dec706d9.webp",
+    "w": 532,
+    "h": 532,
+    "plain": true
+   }
+  },
+  {
+   "id": "esun-fb10d0f932",
+   "bank": "esun",
+   "title": "找到了旅行社",
+   "summary": "指定團旅最高折2,000元",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3008",
+   "cats": [
+    "travel"
+   ],
+   "levels": [
+    "all"
+   ],
+   "networks": [],
+   "debit": null,
+   "cards": [
+    "unicard"
+   ],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "register": null,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/esun-fb10d0f932.webp",
+    "w": 532,
+    "h": 532,
+    "plain": true
+   }
+  },
+  {
+   "id": "esun-6aadbbf940",
+   "bank": "esun",
+   "title": "捷安特旅遊",
+   "summary": "預訂行程贈騎士錢包",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3049",
+   "cats": [
+    "travel",
+    "pay"
+   ],
+   "levels": [
+    "all"
+   ],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-6aadbbf940.webp",
+    "w": 532,
+    "h": 532,
+    "plain": true
+   }
+  },
+  {
+   "id": "esun-3d3b07842a",
+   "bank": "esun",
+   "title": "百貨購 旅遊GO",
+   "summary": "國旅卡指定百貨旅遊通路享加碼3%回饋！",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3265",
+   "cats": [
+    "travel",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": 3.0,
+   "rateText": "3%",
+   "cap": null,
+   "start": "2026-10-01",
+   "end": "2026-12-31",
+   "register": true,
+   "added": "2026-12-29",
+   "img": {
+    "src": "photos/mall-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "esun-91f3e603ae",
+   "bank": "esun",
+   "title": "玉山環球賞",
+   "summary": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3237",
+   "cats": [
+    "travel"
+   ],
+   "levels": [
+    "world-elite",
+    "world"
+   ],
+   "networks": [
+    "mastercard"
+   ],
+   "debit": "ok",
+   "cards": [
+    "unicard",
+    "pi"
+   ],
+   "pays": [],
+   "rewards": [
+    "cash"
+   ],
+   "rate": 20.0,
+   "rateText": "20%",
+   "cap": null,
+   "start": "2026-10-01",
+   "end": "2026-12-31",
+   "register": null,
+   "added": "2026-12-29",
+   "img": {
+    "src": "photos/plane-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "esun-019fddc132",
+   "bank": "esun",
+   "title": "玉山Visa卡",
+   "summary": "日本旅遊刷全球精品名牌享最高10%現金回饋",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3179",
+   "cats": [
+    "travel",
+    "overseas"
+   ],
+   "levels": [],
+   "networks": [
+    "visa"
+   ],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "cash"
+   ],
+   "rate": 10.0,
+   "rateText": "10%",
+   "cap": null,
+   "start": "2026-04-27",
+   "end": "2027-04-30",
+   "register": null,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/esun-019fddc132.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
+   "id": "esun-d2b914729a",
+   "bank": "esun",
+   "title": "日本福岡機場免稅店",
+   "summary": "最高享9.5%優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3125",
+   "cats": [
+    "travel",
+    "overseas",
+    "shopping",
+    "bills"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2026-01-07",
+   "end": "2027-03-31",
+   "register": null,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/esun-d2b914729a.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
    "id": "esun-055813b339",
    "bank": "esun",
    "title": "玉山Wallet • Trip.com 週週領優惠！",
@@ -8806,10 +9089,11 @@ window.OFFER_DATA = {
    "id": "esun-0bc37350d3",
    "bank": "esun",
    "title": "雄獅旅遊",
-   "summary": "指定行程最高折35,000元",
+   "summary": "南極郵輪、中南美洲、紐澳、日本鐵道最高享萬元折扣",
    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3112",
    "cats": [
-    "travel"
+    "travel",
+    "overseas"
    ],
    "levels": [
     "all"
@@ -8820,7 +9104,9 @@ window.OFFER_DATA = {
     "unicard"
    ],
    "pays": [],
-   "rewards": [],
+   "rewards": [
+    "discount"
+   ],
    "rate": null,
    "rateText": null,
    "cap": null,
@@ -8900,21 +9186,22 @@ window.OFFER_DATA = {
    "id": "esun-5d92712a59",
    "bank": "esun",
    "title": "Trip.com",
-   "summary": "訂房、機票、租車刷玉山指定信用卡最高享12.5%優惠",
+   "summary": "指定卡訂房享7%折扣、機票享3%折扣",
    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3182",
    "cats": [
     "stay",
-    "travel",
-    "transport"
+    "travel"
    ],
    "levels": [],
    "networks": [],
    "debit": null,
    "cards": [],
    "pays": [],
-   "rewards": [],
-   "rate": 12.5,
-   "rateText": "12.5%",
+   "rewards": [
+    "discount"
+   ],
+   "rate": 7.0,
+   "rateText": "7%",
    "cap": null,
    "start": "2025-05-01",
    "end": "2026-12-31",
@@ -9219,7 +9506,7 @@ window.OFFER_DATA = {
    "id": "esun-8890f427f0",
    "bank": "esun",
    "title": "Hotels.com",
-   "summary": "玉山Unicard訂房滿額享10%折扣無上限！再享卡片最高4.5%回饋",
+   "summary": "玉山Unicard、國旅卡訂房滿額享10%折扣無上限！",
    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3014",
    "cats": [
     "stay",
@@ -9253,7 +9540,7 @@ window.OFFER_DATA = {
    "id": "esun-70f97c6db7",
    "bank": "esun",
    "title": "Expedia",
-   "summary": "玉山Unicard訂房滿額享10%折扣無上限！再享卡片最高4.5%回饋",
+   "summary": "指定卡飯店滿額享10%折扣無上限；全球機加酒滿額折2,000元",
    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10032",
    "cats": [
     "stay",
@@ -9262,9 +9549,7 @@ window.OFFER_DATA = {
    "levels": [],
    "networks": [],
    "debit": null,
-   "cards": [
-    "unicard"
-   ],
+   "cards": [],
    "pays": [],
    "rewards": [
     "discount"
@@ -9479,10 +9764,11 @@ window.OFFER_DATA = {
    "id": "esun-33108e2684",
    "bank": "esun",
    "title": "東南旅遊",
-   "summary": "指定卡團旅最高享2,000元優惠",
+   "summary": "海外出國獨家最高省萬元",
    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3120",
    "cats": [
-    "travel"
+    "travel",
+    "overseas"
    ],
    "levels": [],
    "networks": [],
@@ -9908,7 +10194,7 @@ window.OFFER_DATA = {
    "id": "esun-be09261efb",
    "bank": "esun",
    "title": "可樂旅遊",
-   "summary": "指定團旅兩人同行，最高折8,000元！",
+   "summary": "指定卡團旅，最高折12,000元！",
    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
    "cats": [
     "travel"
@@ -10064,6 +10350,67 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "esun-dba0d8d40b",
+   "bank": "esun",
+   "title": "溪頭米堤大飯店",
+   "summary": "玉山卡享住宿優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3257",
+   "cats": [
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-dba0d8d40b.webp",
+    "w": 532,
+    "h": 532,
+    "plain": true
+   }
+  },
+  {
+   "id": "esun-b38859c270",
+   "bank": "esun",
+   "title": "天成逸旅-蝴蝶谷",
+   "summary": "玉山卡享住宿、餐飲優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3294",
+   "cats": [
+    "food",
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-12-29",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-b38859c270.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
    "id": "esun-5459cdb2c8",
    "bank": "esun",
    "title": "知本金聯世紀酒店",
@@ -10088,6 +10435,68 @@ window.OFFER_DATA = {
    "added": "2026-12-29",
    "img": {
     "src": "banners/esun-5459cdb2c8.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
+   "id": "esun-5b4c6f2549",
+   "bank": "esun",
+   "title": "天成逸旅-朋趣豪華露營",
+   "summary": "玉山卡享住宿優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3296",
+   "cats": [
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-12-29",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-5b4c6f2549.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
+   "id": "esun-1d5c1b2318",
+   "bank": "esun",
+   "title": "桃園高爾夫俱樂部．悅華大酒店",
+   "summary": "玉山卡享住宿、餐飲優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3297",
+   "cats": [
+    "food",
+    "stay",
+    "travel",
+    "fun"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-12-29",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-1d5c1b2318.webp",
     "w": 532,
     "h": 532,
     "plain": false
@@ -10216,6 +10625,131 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "esun-f493f8c76f",
+   "bank": "esun",
+   "title": "台北天成大飯店",
+   "summary": "玉山卡享住宿、餐飲優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3249",
+   "cats": [
+    "food",
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-12-29",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-f493f8c76f.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
+   "id": "esun-ef39478ef2",
+   "bank": "esun",
+   "title": "台北花園大酒店",
+   "summary": "玉山卡享住宿、SPA及餐飲優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3218",
+   "cats": [
+    "food",
+    "stay",
+    "travel",
+    "beauty"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-12-29",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-ef39478ef2.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
+   "id": "esun-ffc03918c2",
+   "bank": "esun",
+   "title": "天成文旅-蜂巢",
+   "summary": "玉山卡享住宿、餐飲優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3067",
+   "cats": [
+    "food",
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-12-29",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/hotel-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "esun-cb4f219f7b",
+   "bank": "esun",
+   "title": "天成文旅-繪日之丘",
+   "summary": "玉山卡享住宿優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3168",
+   "cats": [
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-12-29",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-cb4f219f7b.webp",
+    "w": 532,
+    "h": 532,
+    "plain": true
+   }
+  },
+  {
    "id": "esun-deabea6c39",
    "bank": "esun",
    "title": "池上牧野渡假村",
@@ -10243,6 +10777,69 @@ window.OFFER_DATA = {
     "w": 532,
     "h": 532,
     "plain": true
+   }
+  },
+  {
+   "id": "esun-5d031893ef",
+   "bank": "esun",
+   "title": "天成文旅-華山町",
+   "summary": "玉山卡享住宿、餐飲優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3247",
+   "cats": [
+    "food",
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-12-29",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-5d031893ef.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
+   }
+  },
+  {
+   "id": "esun-f890262fa1",
+   "bank": "esun",
+   "title": "瑞穗天合國際觀光酒店",
+   "summary": "玉山卡享住宿、SPA及餐飲優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3068",
+   "cats": [
+    "food",
+    "stay",
+    "travel",
+    "beauty"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-12-29",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-f890262fa1.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
    }
   },
   {
@@ -10397,6 +10994,66 @@ window.OFFER_DATA = {
     "w": 532,
     "h": 532,
     "plain": true
+   }
+  },
+  {
+   "id": "esun-f2bbf0b4de",
+   "bank": "esun",
+   "title": "墾丁假期渡假飯店",
+   "summary": "玉山卡享住宿優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3148",
+   "cats": [
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-f2bbf0b4de.webp",
+    "w": 532,
+    "h": 532,
+    "plain": true
+   }
+  },
+  {
+   "id": "esun-09671334a3",
+   "bank": "esun",
+   "title": "F HOTEL",
+   "summary": "玉山卡享住宿優惠",
+   "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3143",
+   "cats": [
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/esun-09671334a3.webp",
+    "w": 532,
+    "h": 532,
+    "plain": false
    }
   },
   {
@@ -11205,6 +11862,39 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "taishin-a7b5e00395",
+   "bank": "taishin",
+   "title": "Klook享最高11%折扣，Richart卡再享3.3%回饋",
+   "summary": "Klook享最高11%折扣",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240827093846396",
+   "cats": [
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": "ok",
+   "cards": [
+    "richart"
+   ],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 11.0,
+   "rateText": "11%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-03-31",
+   "register": false,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/taishin-a7b5e00395.webp",
+    "w": 640,
+    "h": 213,
+    "plain": false
+   }
+  },
+  {
    "id": "taishin-db1829caeb",
    "bank": "taishin",
    "title": "你的 iPhone 就是你的台新Richart萬事達卡",
@@ -11220,7 +11910,8 @@ window.OFFER_DATA = {
    ],
    "debit": null,
    "cards": [
-    "richart"
+    "richart",
+    "c-a6811f0"
    ],
    "pays": [],
    "rewards": [],
@@ -11467,6 +12158,35 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "taishin-ab0648fa0d",
+   "bank": "taishin",
+   "title": "東南旅遊，指定行程最高5%，玩旅刷再享最高3.3%",
+   "summary": "東南旅遊，指定行程最高5%",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260618154039349",
+   "cats": [
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": 5.0,
+   "rateText": "5%",
+   "cap": null,
+   "start": "2026-12-01",
+   "end": "2027-06-30",
+   "register": false,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/taishin-ab0648fa0d.webp",
+    "w": 640,
+    "h": 213,
+    "plain": false
+   }
+  },
+  {
    "id": "taishin-4c5442b525",
    "bank": "taishin",
    "title": "台北大安伊普索酒店台新卡友85折，壽星入住5,000元起!",
@@ -11530,35 +12250,6 @@ window.OFFER_DATA = {
     "h": 480,
     "plain": false,
     "stock": true
-   }
-  },
-  {
-   "id": "taishin-ab0648fa0d",
-   "bank": "taishin",
-   "title": "東南旅遊，指定行程最高5%，玩旅刷再享最高3.3%",
-   "summary": "東南旅遊，指定行程最高5%",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260618154039349",
-   "cats": [
-    "travel"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [],
-   "rate": 5.0,
-   "rateText": "5%",
-   "cap": null,
-   "start": "2026-12-01",
-   "end": "2027-06-30",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/taishin-ab0648fa0d.webp",
-    "w": 640,
-    "h": 213,
-    "plain": false
    }
   },
   {
@@ -11664,40 +12355,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "taishin-f7b316f1dd",
-   "bank": "taishin",
-   "title": "日本愛電王，享最高免稅10%+現折7%",
-   "summary": "日本愛電王最高7%",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260603161356875",
-   "cats": [
-    "travel",
-    "overseas",
-    "shopping",
-    "bills"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": 7.0,
-   "rateText": "7%",
-   "cap": null,
-   "start": "2026-11-01",
-   "end": "2027-12-31",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/taishin-f7b316f1dd.webp",
-    "w": 640,
-    "h": 213,
-    "plain": false
-   }
-  },
-  {
    "id": "taishin-8f515535b5",
    "bank": "taishin",
    "title": "日本指定店家消費，享最高免稅10%+現折7%優惠",
@@ -11726,6 +12383,40 @@ window.OFFER_DATA = {
    "added": "2026-12-29",
    "img": {
     "src": "banners/taishin-8f515535b5.webp",
+    "w": 640,
+    "h": 213,
+    "plain": false
+   }
+  },
+  {
+   "id": "taishin-f7b316f1dd",
+   "bank": "taishin",
+   "title": "日本愛電王，享最高免稅10%+現折7%",
+   "summary": "日本愛電王最高7%",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260603161356875",
+   "cats": [
+    "travel",
+    "overseas",
+    "shopping",
+    "bills"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 7.0,
+   "rateText": "7%",
+   "cap": null,
+   "start": "2026-11-01",
+   "end": "2027-12-31",
+   "register": false,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/taishin-f7b316f1dd.webp",
     "w": 640,
     "h": 213,
     "plain": false
@@ -12149,6 +12840,39 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "taishin-ed3d19f2f8",
+   "bank": "taishin",
+   "title": "KKday享現折最高16.6%，Richart卡再享3.3%",
+   "summary": "KKday享最高16.6%",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+   "cats": [
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": "ok",
+   "cards": [
+    "richart"
+   ],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 16.6,
+   "rateText": "16.6%",
+   "cap": null,
+   "start": "2026-07-01",
+   "end": "2027-12-31",
+   "register": false,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/taishin-ed3d19f2f8.webp",
+    "w": 640,
+    "h": 213,
+    "plain": true
+   }
+  },
+  {
    "id": "taishin-434a45d7aa",
    "bank": "taishin",
    "title": "台新Richart卡，日本三越・伊勢丹百貨最高8.3%",
@@ -12178,6 +12902,70 @@ window.OFFER_DATA = {
    "added": "2026-12-29",
    "img": {
     "src": "banners/taishin-434a45d7aa.webp",
+    "w": 640,
+    "h": 213,
+    "plain": false
+   }
+  },
+  {
+   "id": "taishin-bc920c5221",
+   "bank": "taishin",
+   "title": "AsiaYo滿額現折8.5%，Richart卡再享2%",
+   "summary": "AsiaYo滿額現折8.5%",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+   "cats": [
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [
+    "richart"
+   ],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 8.5,
+   "rateText": "8.5%",
+   "cap": null,
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "register": false,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/taishin-bc920c5221.webp",
+    "w": 640,
+    "h": 213,
+    "plain": false
+   }
+  },
+  {
+   "id": "taishin-90edd4b58a",
+   "bank": "taishin",
+   "title": "AIRSIM上網刷Richart卡，享最高13.3%回饋",
+   "summary": "AIRSIM上網享最高13.3%回饋",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+   "cats": [
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [
+    "richart"
+   ],
+   "pays": [],
+   "rewards": [],
+   "rate": 13.3,
+   "rateText": "13.3%",
+   "cap": null,
+   "start": "2026-07-01",
+   "end": "2027-03-31",
+   "register": false,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/taishin-90edd4b58a.webp",
     "w": 640,
     "h": 213,
     "plain": false
@@ -12246,103 +13034,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "taishin-bc920c5221",
-   "bank": "taishin",
-   "title": "AsiaYo滿額現折8.5%，Richart卡再享2%",
-   "summary": "AsiaYo滿額現折8.5%",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
-   "cats": [
-    "travel"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [
-    "richart"
-   ],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": 8.5,
-   "rateText": "8.5%",
-   "cap": null,
-   "start": "2026-07-01",
-   "end": "2026-12-31",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/taishin-bc920c5221.webp",
-    "w": 640,
-    "h": 213,
-    "plain": false
-   }
-  },
-  {
-   "id": "taishin-ed3d19f2f8",
-   "bank": "taishin",
-   "title": "KKday享現折最高16.6%，Richart卡再享3.3%",
-   "summary": "KKday享最高16.6%",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
-   "cats": [
-    "travel"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": "ok",
-   "cards": [
-    "richart"
-   ],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": 16.6,
-   "rateText": "16.6%",
-   "cap": null,
-   "start": "2026-07-01",
-   "end": "2027-12-31",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/taishin-ed3d19f2f8.webp",
-    "w": 640,
-    "h": 213,
-    "plain": true
-   }
-  },
-  {
-   "id": "taishin-90edd4b58a",
-   "bank": "taishin",
-   "title": "AIRSIM上網刷Richart卡，享最高13.3%回饋",
-   "summary": "AIRSIM上網享最高13.3%回饋",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
-   "cats": [
-    "travel"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [
-    "richart"
-   ],
-   "pays": [],
-   "rewards": [],
-   "rate": 13.3,
-   "rateText": "13.3%",
-   "cap": null,
-   "start": "2026-07-01",
-   "end": "2027-03-31",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/taishin-90edd4b58a.webp",
-    "w": 640,
-    "h": 213,
-    "plain": false
-   }
-  },
-  {
    "id": "taishin-63fa125f82",
    "bank": "taishin",
    "title": "台南晶英、捷絲旅虎山館，Richart卡享升等及最高3.3%",
@@ -12400,42 +13091,6 @@ window.OFFER_DATA = {
    "added": "2026-12-29",
    "img": {
     "src": "banners/taishin-3a6f20865f.webp",
-    "w": 640,
-    "h": 213,
-    "plain": false
-   }
-  },
-  {
-   "id": "taishin-41c5664e7a",
-   "bank": "taishin",
-   "title": "八大訂房網最高現折14%。Richart卡享最高3.3%回饋",
-   "summary": "八大訂房網享最高現折14%",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230140530943",
-   "cats": [
-    "stay",
-    "travel"
-   ],
-   "levels": [],
-   "networks": [
-    "mastercard"
-   ],
-   "debit": null,
-   "cards": [
-    "richart"
-   ],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": 14.0,
-   "rateText": "14%",
-   "cap": null,
-   "start": "2026-04-01",
-   "end": "2026-12-31",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/taishin-41c5664e7a.webp",
     "w": 640,
     "h": 213,
     "plain": false
@@ -12506,6 +13161,42 @@ window.OFFER_DATA = {
    "added": "2026-12-29",
    "img": {
     "src": "banners/taishin-6a3d7a841d.webp",
+    "w": 640,
+    "h": 213,
+    "plain": false
+   }
+  },
+  {
+   "id": "taishin-41c5664e7a",
+   "bank": "taishin",
+   "title": "八大訂房網最高現折14%。Richart卡享最高3.3%回饋",
+   "summary": "八大訂房網享最高現折14%",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230140530943",
+   "cats": [
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [
+    "mastercard"
+   ],
+   "debit": null,
+   "cards": [
+    "richart"
+   ],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 14.0,
+   "rateText": "14%",
+   "cap": null,
+   "start": "2026-04-01",
+   "end": "2026-12-31",
+   "register": false,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/taishin-41c5664e7a.webp",
     "w": 640,
     "h": 213,
     "plain": false
@@ -12920,71 +13611,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "taishin-a3a81016f5",
-   "bank": "taishin",
-   "title": "出國WiFi，享最高75折",
-   "summary": "出國WiFi最高75折",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103738452",
-   "cats": [
-    "travel"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": 25,
-   "rateText": "75折",
-   "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/taishin-a3a81016f5.webp",
-    "w": 640,
-    "h": 213,
-    "plain": false
-   }
-  },
-  {
-   "id": "taishin-175d29fa39",
-   "bank": "taishin",
-   "title": "皇家國際運通刷賓士卡，享最高3%回饋，指定行程再折2千元",
-   "summary": "皇家國際運通 刷賓士無限卡享最高3%回饋",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
-   "cats": [
-    "travel"
-   ],
-   "levels": [
-    "infinite",
-    "signature"
-   ],
-   "networks": [],
-   "debit": null,
-   "cards": [
-    "benz"
-   ],
-   "pays": [],
-   "rewards": [],
-   "rate": 3.0,
-   "rateText": "3%",
-   "cap": null,
-   "start": "2026-01-01",
-   "end": "2027-03-31",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/taishin-175d29fa39.webp",
-    "w": 640,
-    "h": 213,
-    "plain": false
-   }
-  },
-  {
    "id": "taishin-19f7e5a033",
    "bank": "taishin",
    "title": "旅遊刷台新，最高折3,500元，Richart卡再享3.3%",
@@ -13014,6 +13640,38 @@ window.OFFER_DATA = {
    "added": "2026-12-29",
    "img": {
     "src": "banners/taishin-19f7e5a033.webp",
+    "w": 640,
+    "h": 213,
+    "plain": false
+   }
+  },
+  {
+   "id": "taishin-46e50d7b5b",
+   "bank": "taishin",
+   "title": "OwlJourney訂房，享最高現折8%",
+   "summary": "",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+   "cats": [
+    "stay",
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 8.0,
+   "rateText": "8%",
+   "cap": null,
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "register": false,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/taishin-46e50d7b5b.webp",
     "w": 640,
     "h": 213,
     "plain": false
@@ -13088,11 +13746,42 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "taishin-9f96567d20",
+   "id": "taishin-a3a81016f5",
    "bank": "taishin",
-   "title": "雄獅旅遊刷台新，最高折10,000元，再享最高3.3%回饋",
-   "summary": "雄獅旅遊，刷台新卡最高10,000元",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+   "title": "出國WiFi，享最高75折",
+   "summary": "出國WiFi最高75折",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103738452",
+   "cats": [
+    "travel"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 25,
+   "rateText": "75折",
+   "cap": null,
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "register": false,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/taishin-a3a81016f5.webp",
+    "w": 640,
+    "h": 213,
+    "plain": false
+   }
+  },
+  {
+   "id": "taishin-175d29fa39",
+   "bank": "taishin",
+   "title": "皇家國際運通刷賓士卡，享最高3%回饋，指定行程再折2千元",
+   "summary": "皇家國際運通 刷賓士無限卡享最高3%回饋",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
    "cats": [
     "travel"
    ],
@@ -13107,15 +13796,15 @@ window.OFFER_DATA = {
    ],
    "pays": [],
    "rewards": [],
-   "rate": 3.3,
-   "rateText": "3.3%",
+   "rate": 3.0,
+   "rateText": "3%",
    "cap": null,
    "start": "2026-01-01",
-   "end": "2026-12-31",
+   "end": "2027-03-31",
    "register": false,
    "added": "2026-12-29",
    "img": {
-    "src": "banners/taishin-9f96567d20.webp",
+    "src": "banners/taishin-175d29fa39.webp",
     "w": 640,
     "h": 213,
     "plain": false
@@ -13186,32 +13875,34 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "taishin-46e50d7b5b",
+   "id": "taishin-9f96567d20",
    "bank": "taishin",
-   "title": "OwlJourney訂房，享最高現折8%",
-   "summary": "",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+   "title": "雄獅旅遊刷台新，最高折10,000元，再享最高3.3%回饋",
+   "summary": "雄獅旅遊，刷台新卡最高10,000元",
+   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
    "cats": [
-    "stay",
     "travel"
    ],
-   "levels": [],
+   "levels": [
+    "infinite",
+    "signature"
+   ],
    "networks": [],
    "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "discount"
+   "cards": [
+    "benz"
    ],
-   "rate": 8.0,
-   "rateText": "8%",
+   "pays": [],
+   "rewards": [],
+   "rate": 3.3,
+   "rateText": "3.3%",
    "cap": null,
    "start": "2026-01-01",
    "end": "2026-12-31",
    "register": false,
    "added": "2026-12-29",
    "img": {
-    "src": "banners/taishin-46e50d7b5b.webp",
+    "src": "banners/taishin-9f96567d20.webp",
     "w": 640,
     "h": 213,
     "plain": false
@@ -16495,38 +17186,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "taishin-b151a1847c",
-   "bank": "taishin",
-   "title": "全家便利商店刷台新卡，滿額最高贈10,000Fa點！",
-   "summary": "滿額最高贈10,000 全家Fa點",
-   "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261223230423640",
-   "cats": [
-    "grocery"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": "ok",
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "gift"
-   ],
-   "rate": null,
-   "rateText": null,
-   "cap": null,
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "photos/store-0.webp",
-    "w": 640,
-    "h": 480,
-    "plain": false,
-    "stock": true
-   }
-  },
-  {
    "id": "taishin-7590ab8574",
    "bank": "taishin",
    "title": "「大全聯」尾牙家電，大全聯信用卡享最高900元抵用券",
@@ -18485,7 +19144,6 @@ window.OFFER_DATA = {
    "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000294",
    "cats": [
     "food",
-    "travel",
     "online",
     "grocery"
    ],
@@ -18637,6 +19295,37 @@ window.OFFER_DATA = {
     "w": 640,
     "h": 393,
     "plain": true
+   }
+  },
+  {
+   "id": "fubon-646ed69a06",
+   "bank": "fubon",
+   "title": "全球通派車",
+   "summary": "APP享6小時前機場接送預約",
+   "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000343",
+   "cats": [
+    "travel",
+    "transport",
+    "fun"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/fubon-646ed69a06.webp",
+    "w": 640,
+    "h": 391,
+    "plain": false
    }
   },
   {
@@ -18876,37 +19565,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "fubon-95a2f5e9d0",
-   "bank": "fubon",
-   "title": "2027年春季巧虎大型舞臺",
-   "summary": "尋找蒙娜麗莎的微笑｜購票9折",
-   "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000180",
-   "cats": [
-    "fun"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": 10,
-   "rateText": "9折",
-   "cap": null,
-   "start": "2026-11-19",
-   "end": "2027-03-27",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/fubon-95a2f5e9d0.webp",
-    "w": 640,
-    "h": 391,
-    "plain": false
-   }
-  },
-  {
    "id": "fubon-258bbf4105",
    "bank": "fubon",
    "title": "富邦卡海外消費單筆分期優惠",
@@ -18936,6 +19594,40 @@ window.OFFER_DATA = {
     "w": 640,
     "h": 391,
     "plain": false
+   }
+  },
+  {
+   "id": "fubon-55ce982d05",
+   "bank": "fubon",
+   "title": "mo卡 Apple Pay",
+   "summary": "首綁及完成消費任務享mo幣回饋",
+   "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000101",
+   "cats": [
+    "travel",
+    "shopping",
+    "online",
+    "pay"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [
+    "applepay"
+   ],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2026-12-30",
+   "end": "2027-03-31",
+   "register": true,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/fubon-55ce982d05.webp",
+    "w": 640,
+    "h": 427,
+    "plain": true
    }
   },
   {
@@ -19068,8 +19760,7 @@ window.OFFER_DATA = {
    "summary": "指定購車/保修分期最高送1,000元",
    "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312",
    "cats": [
-    "travel",
-    "shopping"
+    "travel"
    ],
    "levels": [],
    "networks": [],
@@ -19378,6 +20069,37 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "fubon-468edf9570",
+   "bank": "fubon",
+   "title": "KKBOX訂閱卡友優惠",
+   "summary": "訂閱最高享家庭方案85折優惠",
+   "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000105",
+   "cats": [
+    "online"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 15,
+   "rateText": "85折",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/fubon-468edf9570.webp",
+    "w": 640,
+    "h": 391,
+    "plain": false
+   }
+  },
+  {
    "id": "fubon-78d0681a53",
    "bank": "fubon",
    "title": "momo卡回饋上限翻倍",
@@ -19463,37 +20185,6 @@ window.OFFER_DATA = {
     "src": "banners/fubon-8fdbe192fc.webp",
     "w": 640,
     "h": 391,
-    "plain": false
-   }
-  },
-  {
-   "id": "fubon-d7e24f4c2f",
-   "bank": "fubon",
-   "title": "momo卡新戶最高送1千",
-   "summary": "送爆！ 1000 mo幣還有免運券！",
-   "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000277",
-   "cats": [
-    "online"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [
-    "momo"
-   ],
-   "pays": [],
-   "rewards": [],
-   "rate": null,
-   "rateText": null,
-   "cap": null,
-   "start": "2026-07-01",
-   "end": "2026-12-31",
-   "register": true,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/fubon-d7e24f4c2f.webp",
-    "w": 640,
-    "h": 397,
     "plain": false
    }
   },
@@ -24301,6 +24992,64 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "mega-4909267eb1",
+   "bank": "mega",
+   "title": "台亞加油站·自助加油天天降1.1元/公升",
+   "summary": "",
+   "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/116h1formosaoil",
+   "cats": [
+    "transport"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": false,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/mega-4909267eb1.webp",
+    "w": 640,
+    "h": 339,
+    "plain": false
+   }
+  },
+  {
+   "id": "mega-b483de847a",
+   "bank": "mega",
+   "title": "福懋加油站·自助加油天天降1.2元/公升",
+   "summary": "",
+   "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/116h1ftc",
+   "cats": [
+    "transport"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": false,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/mega-b483de847a.webp",
+    "w": 640,
+    "h": 339,
+    "plain": false
+   }
+  },
+  {
    "id": "mega-2828eb5ef5",
    "bank": "mega",
    "title": "Trip.com·機票/訂房最高現折7%",
@@ -24328,6 +25077,72 @@ window.OFFER_DATA = {
    "added": "2026-12-29",
    "img": {
     "src": "banners/mega-2828eb5ef5.webp",
+    "w": 640,
+    "h": 339,
+    "plain": false
+   }
+  },
+  {
+   "id": "mega-6e07ede252",
+   "bank": "mega",
+   "title": "可樂旅遊·高鐵假期9折",
+   "summary": "",
+   "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/colatourthsr",
+   "cats": [
+    "stay",
+    "travel",
+    "transport"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": 10,
+   "rateText": "9折",
+   "cap": null,
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "register": false,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/mega-6e07ede252.webp",
+    "w": 640,
+    "h": 339,
+    "plain": false
+   }
+  },
+  {
+   "id": "mega-506bbf81dd",
+   "bank": "mega",
+   "title": "AsiaYo·最高現折NT$800",
+   "summary": "",
+   "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/asiayo",
+   "cats": [
+    "stay",
+    "travel",
+    "transport"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "discount"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "register": false,
+   "added": "2026-12-29",
+   "img": {
+    "src": "banners/mega-506bbf81dd.webp",
     "w": 640,
     "h": 339,
     "plain": false
@@ -24431,39 +25246,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "mega-6e07ede252",
-   "bank": "mega",
-   "title": "可樂旅遊·高鐵假期9折",
-   "summary": "",
-   "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/colatourthsr",
-   "cats": [
-    "stay",
-    "travel",
-    "transport"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": 10,
-   "rateText": "9折",
-   "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/mega-6e07ede252.webp",
-    "w": 640,
-    "h": 339,
-    "plain": false
-   }
-  },
-  {
    "id": "mega-4cd73cf313",
    "bank": "mega",
    "title": "信安旅遊·越南、韓國第二人現折NT$3,000",
@@ -24492,39 +25274,6 @@ window.OFFER_DATA = {
    "added": "2026-12-29",
    "img": {
     "src": "banners/mega-4cd73cf313.webp",
-    "w": 640,
-    "h": 339,
-    "plain": false
-   }
-  },
-  {
-   "id": "mega-506bbf81dd",
-   "bank": "mega",
-   "title": "AsiaYo·最高現折NT$800",
-   "summary": "",
-   "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/asiayo",
-   "cats": [
-    "stay",
-    "travel",
-    "transport"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": null,
-   "rateText": null,
-   "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "register": false,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/mega-506bbf81dd.webp",
     "w": 640,
     "h": 339,
     "plain": false
@@ -31224,38 +31973,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "cathay-4a860c3202",
-   "bank": "cathay",
-   "title": "全家便利商店實體門市 滿額贈點活動",
-   "summary": "單筆滿300元(含)以上，贈全家Fa點1萬點",
-   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202612/202612_familymart",
-   "cats": [
-    "shopping",
-    "grocery"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "gift"
-   ],
-   "rate": null,
-   "rateText": null,
-   "cap": null,
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/cathay-4a860c3202.webp",
-    "w": 640,
-    "h": 384,
-    "plain": false
-   }
-  },
-  {
    "id": "cathay-7ec5b75ab0",
    "bank": "cathay",
    "title": "年末限時領券加碼！全家消費滿額加贈30點小樹點(信用卡)",
@@ -31358,6 +32075,40 @@ window.OFFER_DATA = {
     "w": 640,
     "h": 384,
     "plain": false
+   }
+  },
+  {
+   "id": "cathay-a752f946bf",
+   "bank": "cathay",
+   "title": "遠東百貨生日慶",
+   "summary": "刷CUBE信用卡最高再享3.3%回饋 再享銀行滿額禮!",
+   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202701/feds2027q1",
+   "cats": [
+    "travel",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [
+    "c-f5e58a5"
+   ],
+   "pays": [],
+   "rewards": [
+    "gift"
+   ],
+   "rate": 3.3,
+   "rateText": "3.3%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-01-20",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/cathay-a752f946bf.webp",
+    "w": 640,
+    "h": 384,
+    "plain": true
    }
   },
   {
@@ -32914,43 +33665,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "cathay-a73928b250",
-   "bank": "cathay",
-   "title": "寒舍飯店集團CUBE信用卡活動",
-   "summary": "台北喜來登大飯店、台北寒舍艾美酒店、寒居酒店、礁溪寒沐酒店訂房官網消費刷CUBE信用卡享住宿9折 切換【趣旅行】權益方案，筆筆消費再享最高3.3%小樹點(信用卡)回饋！",
-   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202501/mhhgroup2025",
-   "cats": [
-    "food",
-    "stay",
-    "travel"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [
-    "c-f5e58a5"
-   ],
-   "pays": [],
-   "rewards": [
-    "points",
-    "discount"
-   ],
-   "rate": 3.3,
-   "rateText": "3.3%",
-   "cap": null,
-   "start": "2026-02-01",
-   "end": "2026-12-29",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "photos/hotel-1.webp",
-    "w": 640,
-    "h": 480,
-    "plain": false,
-    "stock": true
-   }
-  },
-  {
    "id": "cathay-10a96f38c5",
    "bank": "cathay",
    "title": "旅日優惠：日本旅遊信用卡推薦，藥妝百貨最高10%折扣｜國泰世華銀行",
@@ -33357,7 +34071,7 @@ window.OFFER_DATA = {
    "id": "cathay-ab13261272",
    "bank": "cathay",
    "title": "國泰世華萬事達卡玩遍全球",
-   "summary": "刷CUBE萬事達卡信用卡 切換【秋日遊】再享日本實體消費3.5%小樹點(信用卡)回饋",
+   "summary": "刷CUBE萬事達卡信用卡 切換【趣旅行】再享海外實體消費最高3.3%小樹點(信用卡)回饋",
    "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202601/mastercardmtrq1",
    "cats": [
     "travel",
@@ -33373,11 +34087,11 @@ window.OFFER_DATA = {
    "rewards": [
     "points"
    ],
-   "rate": 3.5,
-   "rateText": "3.5%",
+   "rate": 3.3,
+   "rateText": "3.3%",
    "cap": null,
-   "start": "2026-10-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-03-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -34790,8 +35504,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -34822,8 +35536,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -34853,8 +35567,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -34946,8 +35660,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -34977,8 +35691,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35008,8 +35722,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35039,8 +35753,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35071,8 +35785,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35180,6 +35894,39 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "hncb-cf072956d3",
+   "bank": "hncb",
+   "title": "遠東SOGO",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。歲末檔期忠孝館/復興館/天母店/中壢店/新竹店/高雄店全館(部份專櫃除外)單卡累積消…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-fb1ade18-8e3d-4d7a-836f-625cd78f0f5a-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-19",
+   "end": "2027-02-10",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
    "id": "hncb-56dcfe9024",
    "bank": "hncb",
    "title": "Mitsui Shopping Park LaLaport 台中",
@@ -35247,7 +35994,7 @@ window.OFFER_DATA = {
    "id": "hncb-31057f1ead",
    "bank": "hncb",
    "title": "MITSUI OUTLET PARK",
-   "summary": "MITSUI OUTLET PARK(三井OUTLET)消費滿額禮冬季好物節(林口店/台中店/台南店)活動期間持華南銀行信用卡於MITSUI…",
+   "summary": "MITSUI OUTLET PARK(三井OUTLET)消費滿額禮春節檔節(林口店/台中店/台南店)活動期間持華南銀行信用卡於MITSUI …",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-36e6590c-5191-426d-96a6-0fbccc69711d-modal",
    "cats": [
     "food",
@@ -35264,8 +36011,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-12-04",
-   "end": "2027-01-03",
+   "start": "2027-01-08",
+   "end": "2027-02-14",
    "register": true,
    "added": "2026-12-29",
    "img": {
@@ -35280,7 +36027,7 @@ window.OFFER_DATA = {
    "id": "hncb-38a716a5be",
    "bank": "hncb",
    "title": "誠品生活",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。Q4銀行刷卡禮單筆分期消費滿6,000元(含)以上，贈誠品禮券100元(限量100份…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。Q1銀行刷卡禮單筆分期消費滿6,000元(含)以上，贈誠品商品禮券100元(限量10…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-3e884bfc-a6d6-4bf2-9456-f870613863a3-modal",
    "cats": [
     "food",
@@ -35298,8 +36045,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-09-08",
-   "end": "2027-01-04",
+   "start": "2027-01-05",
+   "end": "2027-03-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35314,7 +36061,7 @@ window.OFFER_DATA = {
    "id": "hncb-da03dafe96",
    "bank": "hncb",
    "title": "統一時代百貨台北店",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。愛Sharing(聖誕節)當日累積消費滿 6,000元(含)以上贈統一時代商品券10…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期1/4~1/17，1/28~2/21當日累積消費滿 6,000元(含)以上贈…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-a772b41e-ecd1-4823-b2b7-e19a5edf62ac-modal",
    "cats": [
     "food",
@@ -35331,10 +36078,180 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-11-19",
-   "end": "2027-01-03",
+   "start": "2027-01-04",
+   "end": "2027-02-21",
    "register": null,
    "added": "2026-12-29",
+   "img": {
+    "src": "photos/mall-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-fc9dca7b9a",
+   "bank": "hncb",
+   "title": "漢神巨蛋",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿6,000元(含)以上贈漢神巨蛋商品券100元(限量100份)…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-67ccdfc3-d638-4831-a85d-d72ad2a889c4-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-21",
+   "end": "2027-02-21",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-4b8abcef61",
+   "bank": "hncb",
+   "title": "遠東百貨",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。生日慶台中店/信義店/板大店/新竹店桃園店/花蓮店/嘉義店/台南店/高雄店竹北店/板…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-38f9d580-e57d-4453-8d7f-3a05b62eb665-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-01-20",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-20605dd7e1",
+   "bank": "hncb",
+   "title": "京站",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。冬拍二當日累積分期消費滿 5,888元(含)以上贈Qsquare現金禮券100元(限…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-dde853b5-f2eb-4f0b-b75f-4d4d3492ee5f-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "cash",
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-14",
+   "end": "2027-03-03",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-d2ed6b3665",
+   "bank": "hncb",
+   "title": "漢神百貨",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿15,000元(含)以上贈漢神百貨商品券300元(限量100份…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-a6526dc4-0fb7-405b-85e1-62f7dc88ad6d-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-21",
+   "end": "2027-02-21",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-20639a3532",
+   "bank": "hncb",
+   "title": "美麗華",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。冬換季當日累積分期滿6,000元(含)以上贈美麗華商品券100元(限量70份)當日累…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-f05a765d-d26d-48fa-8b5e-034ad0a68404-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-01-27",
+   "register": null,
+   "added": "2026-12-30",
    "img": {
     "src": "photos/mall-1.webp",
     "w": 640,
@@ -35347,7 +36264,7 @@ window.OFFER_DATA = {
    "id": "hncb-21f97a25ea",
    "bank": "hncb",
    "title": "TAIPEI 101",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。聖誕節每滿回饋當日單筆每滿5,000元(含)以上贈台北101電子抵用券200元(回饋…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。春遊101每滿回饋當日單筆每滿5,000元(含)以上贈台北101電子抵用券100元(…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-eb764a17-3343-4c92-8f86-c33816df07fb-modal",
    "cats": [
     "food",
@@ -35364,8 +36281,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-11-27",
-   "end": "2027-01-01",
+   "start": "2027-01-22",
+   "end": "2027-02-22",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35380,7 +36297,7 @@ window.OFFER_DATA = {
    "id": "hncb-69952984f2",
    "bank": "hncb",
    "title": "台茂購物中心",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。聖誕跨年慶當日累積分期滿6,000元(含)以上贈台茂商品券100元(限量100份)當…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。年前採買vs春節特賣當日累積分期滿5,500元(含)以上贈台茂商品券100元(限量1…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-358fb851-ec14-423b-bb84-86704b7c89b7-modal",
    "cats": [
     "food",
@@ -35398,8 +36315,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-11-26",
-   "end": "2027-01-03",
+   "start": "2027-01-07",
+   "end": "2027-02-14",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35411,10 +36328,147 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "hncb-eada9b78d6",
+   "bank": "hncb",
+   "title": "義大世界購物廣場",
+   "summary": "本檔實際活動期間及銀行活動滿額禮相關事宜，依百貨現場公告為準。新春檔期當日單筆分期滿6,000元(含)以上，贈義大世界購物廣場電子抵用券10…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-0f6fcc1d-8021-4571-948b-d5cf7c94a841-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-22",
+   "end": "2027-02-21",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-c3f2d0e311",
+   "bank": "hncb",
+   "title": "屏東太平洋百貨",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿6,000元(含)以上贈太平洋百貨禮券100元(限量200份)…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-89fed297-5d42-4e72-8684-be25527b0833-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-21",
+   "end": "2027-02-23",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-39763a2333",
+   "bank": "hncb",
+   "title": "中友百貨",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。壓歲vs新春檔期當日累積分期滿6,000元(含)以上贈中友電子商品禮券100元(限量…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-7c174845-8057-4f5d-8997-0c71fc2ec6e2-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-14",
+   "end": "2027-02-21",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-dbda573292",
+   "bank": "hncb",
+   "title": "大江購物中心",
+   "summary": "賀歲慶當日累積分期滿5,500元(含)以上贈大江電子現金券100元(限量100份)當日累積分期滿20,000元(含)以上贈大江電子現金券40…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-69ccb9aa-1392-4f72-913d-fcabce8ea843-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "cash",
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-14",
+   "end": "2027-02-05",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
    "id": "hncb-47517614fa",
    "bank": "hncb",
    "title": "義享時尚廣場",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。聖誕節當日累積分期滿6,000元(含)以上贈義享時尚廣場電子商品券100元(限量20…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿6,000元(含)以上贈義享時尚廣場電子商品券100元(限量1…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-6c98cc89-a6eb-4edc-9cc7-09fc3167efe4-modal",
    "cats": [
     "food",
@@ -35432,8 +36486,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-12-03",
-   "end": "2027-01-03",
+   "start": "2027-01-21",
+   "end": "2027-02-21",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35445,10 +36499,44 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "hncb-7a990a554f",
+   "bank": "hncb",
+   "title": "豐原太平洋百貨",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿6,000元(含)以上贈太平洋百貨禮券100元(限量100份)…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-eb510ef9-87c8-48b9-913d-596582388fd9-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-21",
+   "end": "2027-02-14",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
    "id": "hncb-eb4fdf7181",
    "bank": "hncb",
    "title": "南紡購物中心",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。聖誕節當日累積分期消費滿6,000元(含)以上贈南紡商品提貨單100元(限量150份…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期消費滿6,000元(含)以上贈南紡商品提貨單100元(限量100…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-eaa817c3-b94b-4031-83bb-2d9037dc4dc1-modal",
    "cats": [
     "food",
@@ -35466,12 +36554,46 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-11-26",
-   "end": "2027-01-03",
+   "start": "2027-01-21",
+   "end": "2027-02-24",
    "register": null,
    "added": "2026-12-29",
    "img": {
     "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-07666c876a",
+   "bank": "hncb",
+   "title": "台中漢神洲際購物廣場",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。漢神洲際週年慶當日累積分期滿6,000元(含)以上贈漢神電子商品券100元(限量10…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-3bcf8a56-d020-4a03-a9e3-a029862a5f46-modal",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-21",
+   "end": "2027-02-21",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-1.webp",
     "w": 640,
     "h": 480,
     "plain": false,
@@ -35499,8 +36621,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-10-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-03-31",
    "register": true,
    "added": "2026-12-29",
    "img": {
@@ -35515,7 +36637,7 @@ window.OFFER_DATA = {
    "id": "hncb-6220127d8b",
    "bank": "hncb",
    "title": "宏匯廣場",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。跨年慶當日累積分期滿6,000元(含)以上贈宏匯廣場電子禮券100元(限量100份)…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿10,000元(含)以上贈宏匯廣場電子禮券200元(限量100…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-158b000b-b9fd-4b5c-b8d6-900f730e5e4a-modal",
    "cats": [
     "food",
@@ -35533,8 +36655,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-12-28",
-   "end": "2027-01-20",
+   "start": "2027-01-21",
+   "end": "2027-02-24",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35549,7 +36671,7 @@ window.OFFER_DATA = {
    "id": "hncb-8aeea7ce83",
    "bank": "hncb",
    "title": "三創生活",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。聖誕節當日單筆分期滿15,000元(含)以上贈三創抵用券200元(限量100份)當日…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日單筆分期滿15,000元(含)以上贈三創點數700點(限量200份)當日…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/dining#id-4cacd3e8-6110-4970-8ee1-ff9736cc9f30-modal",
    "cats": [
     "food",
@@ -35561,14 +36683,15 @@ window.OFFER_DATA = {
    "cards": [],
    "pays": [],
    "rewards": [
+    "points",
     "gift",
     "installment"
    ],
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-11-05",
-   "end": "2027-01-06",
+   "start": "2027-01-07",
+   "end": "2027-03-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35801,8 +36924,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": null,
-   "end": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -35940,6 +37063,38 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "hncb-de754b7e02",
+   "bank": "hncb",
+   "title": "遠東SOGO",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。歲末檔期忠孝館/復興館/天母店/中壢店/新竹店/高雄店全館(部份專櫃除外)單卡累積消…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-fb1ade18-8e3d-4d7a-836f-625cd78f0f5a-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-19",
+   "end": "2027-02-10",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
    "id": "hncb-14ce1e4bc8",
    "bank": "hncb",
    "title": "Mitsui Shopping Park LaLaport 台中",
@@ -36007,7 +37162,7 @@ window.OFFER_DATA = {
    "id": "hncb-4d9789901a",
    "bank": "hncb",
    "title": "MITSUI OUTLET PARK",
-   "summary": "MITSUI OUTLET PARK(三井OUTLET)消費滿額禮冬季好物節(林口店/台中店/台南店)活動期間持華南銀行信用卡於MITSUI…",
+   "summary": "MITSUI OUTLET PARK(三井OUTLET)消費滿額禮春節檔節(林口店/台中店/台南店)活動期間持華南銀行信用卡於MITSUI …",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-36e6590c-5191-426d-96a6-0fbccc69711d-modal",
    "cats": [
     "shopping"
@@ -36023,8 +37178,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-12-04",
-   "end": "2027-01-03",
+   "start": "2027-01-08",
+   "end": "2027-02-14",
    "register": true,
    "added": "2026-12-29",
    "img": {
@@ -36039,7 +37194,7 @@ window.OFFER_DATA = {
    "id": "hncb-22713d3a63",
    "bank": "hncb",
    "title": "誠品生活",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。Q4銀行刷卡禮單筆分期消費滿6,000元(含)以上，贈誠品禮券100元(限量100份…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。Q1銀行刷卡禮單筆分期消費滿6,000元(含)以上，贈誠品商品禮券100元(限量10…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-3e884bfc-a6d6-4bf2-9456-f870613863a3-modal",
    "cats": [
     "shopping"
@@ -36056,8 +37211,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-09-08",
-   "end": "2027-01-04",
+   "start": "2027-01-05",
+   "end": "2027-03-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -36072,7 +37227,7 @@ window.OFFER_DATA = {
    "id": "hncb-3bc3830406",
    "bank": "hncb",
    "title": "統一時代百貨台北店",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。愛Sharing(聖誕節)當日累積消費滿 6,000元(含)以上贈統一時代商品券10…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期1/4~1/17，1/28~2/21當日累積消費滿 6,000元(含)以上贈…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-a772b41e-ecd1-4823-b2b7-e19a5edf62ac-modal",
    "cats": [
     "shopping"
@@ -36088,10 +37243,175 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-11-19",
-   "end": "2027-01-03",
+   "start": "2027-01-04",
+   "end": "2027-02-21",
    "register": null,
    "added": "2026-12-29",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-805e021d33",
+   "bank": "hncb",
+   "title": "漢神巨蛋",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿6,000元(含)以上贈漢神巨蛋商品券100元(限量100份)…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-67ccdfc3-d638-4831-a85d-d72ad2a889c4-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-21",
+   "end": "2027-02-21",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-7f7a65c470",
+   "bank": "hncb",
+   "title": "遠東百貨",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。生日慶台中店/信義店/板大店/新竹店桃園店/花蓮店/嘉義店/台南店/高雄店竹北店/板…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-38f9d580-e57d-4453-8d7f-3a05b62eb665-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-01-20",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-820f504af1",
+   "bank": "hncb",
+   "title": "京站",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。冬拍二當日累積分期消費滿 5,888元(含)以上贈Qsquare現金禮券100元(限…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-dde853b5-f2eb-4f0b-b75f-4d4d3492ee5f-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "cash",
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-14",
+   "end": "2027-03-03",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-cb2a3f9061",
+   "bank": "hncb",
+   "title": "漢神百貨",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿15,000元(含)以上贈漢神百貨商品券300元(限量100份…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-a6526dc4-0fb7-405b-85e1-62f7dc88ad6d-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-21",
+   "end": "2027-02-21",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-2001faba49",
+   "bank": "hncb",
+   "title": "美麗華",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。冬換季當日累積分期滿6,000元(含)以上贈美麗華商品券100元(限量70份)當日累…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-f05a765d-d26d-48fa-8b5e-034ad0a68404-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-04",
+   "end": "2027-01-27",
+   "register": null,
+   "added": "2026-12-30",
    "img": {
     "src": "photos/mall-0.webp",
     "w": 640,
@@ -36104,7 +37424,7 @@ window.OFFER_DATA = {
    "id": "hncb-7b05eea7ce",
    "bank": "hncb",
    "title": "TAIPEI 101",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。聖誕節每滿回饋當日單筆每滿5,000元(含)以上贈台北101電子抵用券200元(回饋…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。春遊101每滿回饋當日單筆每滿5,000元(含)以上贈台北101電子抵用券100元(…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-eb764a17-3343-4c92-8f86-c33816df07fb-modal",
    "cats": [
     "shopping"
@@ -36120,8 +37440,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-11-27",
-   "end": "2027-01-01",
+   "start": "2027-01-22",
+   "end": "2027-02-22",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -36136,7 +37456,7 @@ window.OFFER_DATA = {
    "id": "hncb-ec4a13b688",
    "bank": "hncb",
    "title": "台茂購物中心",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。聖誕跨年慶當日累積分期滿6,000元(含)以上贈台茂商品券100元(限量100份)當…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。年前採買vs春節特賣當日累積分期滿5,500元(含)以上贈台茂商品券100元(限量1…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-358fb851-ec14-423b-bb84-86704b7c89b7-modal",
    "cats": [
     "shopping"
@@ -36153,10 +37473,143 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-11-26",
-   "end": "2027-01-03",
+   "start": "2027-01-07",
+   "end": "2027-02-14",
    "register": null,
    "added": "2026-12-29",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-1015f72829",
+   "bank": "hncb",
+   "title": "義大世界購物廣場",
+   "summary": "本檔實際活動期間及銀行活動滿額禮相關事宜，依百貨現場公告為準。新春檔期當日單筆分期滿6,000元(含)以上，贈義大世界購物廣場電子抵用券10…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-0f6fcc1d-8021-4571-948b-d5cf7c94a841-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-22",
+   "end": "2027-02-21",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-10f4d4d706",
+   "bank": "hncb",
+   "title": "屏東太平洋百貨",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿6,000元(含)以上贈太平洋百貨禮券100元(限量200份)…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-89fed297-5d42-4e72-8684-be25527b0833-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-21",
+   "end": "2027-02-23",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-b96c7f7274",
+   "bank": "hncb",
+   "title": "中友百貨",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。壓歲vs新春檔期當日累積分期滿6,000元(含)以上贈中友電子商品禮券100元(限量…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-7c174845-8057-4f5d-8997-0c71fc2ec6e2-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-14",
+   "end": "2027-02-21",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-b529460ddc",
+   "bank": "hncb",
+   "title": "大江購物中心",
+   "summary": "賀歲慶當日累積分期滿5,500元(含)以上贈大江電子現金券100元(限量100份)當日累積分期滿20,000元(含)以上贈大江電子現金券40…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-69ccb9aa-1392-4f72-913d-fcabce8ea843-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "cash",
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-14",
+   "end": "2027-02-05",
+   "register": null,
+   "added": "2026-12-30",
    "img": {
     "src": "photos/mall-0.webp",
     "w": 640,
@@ -36169,7 +37622,7 @@ window.OFFER_DATA = {
    "id": "hncb-a9310a41e0",
    "bank": "hncb",
    "title": "義享時尚廣場",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。聖誕節當日累積分期滿6,000元(含)以上贈義享時尚廣場電子商品券100元(限量20…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿6,000元(含)以上贈義享時尚廣場電子商品券100元(限量1…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-6c98cc89-a6eb-4edc-9cc7-09fc3167efe4-modal",
    "cats": [
     "shopping"
@@ -36186,8 +37639,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-12-03",
-   "end": "2027-01-03",
+   "start": "2027-01-21",
+   "end": "2027-02-21",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -36199,10 +37652,43 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "hncb-06da31abd9",
+   "bank": "hncb",
+   "title": "豐原太平洋百貨",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿6,000元(含)以上贈太平洋百貨禮券100元(限量100份)…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-eb510ef9-87c8-48b9-913d-596582388fd9-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-21",
+   "end": "2027-02-14",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
    "id": "hncb-b988bd6c99",
    "bank": "hncb",
    "title": "南紡購物中心",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。聖誕節當日累積分期消費滿6,000元(含)以上贈南紡商品提貨單100元(限量150份…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期消費滿6,000元(含)以上贈南紡商品提貨單100元(限量100…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-eaa817c3-b94b-4031-83bb-2d9037dc4dc1-modal",
    "cats": [
     "shopping"
@@ -36219,12 +37705,45 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-11-26",
-   "end": "2027-01-03",
+   "start": "2027-01-21",
+   "end": "2027-02-24",
    "register": null,
    "added": "2026-12-29",
    "img": {
     "src": "photos/mall-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "hncb-28ebe096a9",
+   "bank": "hncb",
+   "title": "台中漢神洲際購物廣場",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。漢神洲際週年慶當日累積分期滿6,000元(含)以上贈漢神電子商品券100元(限量10…",
+   "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-3bcf8a56-d020-4a03-a9e3-a029862a5f46-modal",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift",
+    "installment"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-21",
+   "end": "2027-02-21",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/mall-0.webp",
     "w": 640,
     "h": 480,
     "plain": false,
@@ -36252,8 +37771,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-10-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-03-31",
    "register": true,
    "added": "2026-12-29",
    "img": {
@@ -36268,7 +37787,7 @@ window.OFFER_DATA = {
    "id": "hncb-75a83617ed",
    "bank": "hncb",
    "title": "宏匯廣場",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。跨年慶當日累積分期滿6,000元(含)以上贈宏匯廣場電子禮券100元(限量100份)…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日累積分期滿10,000元(含)以上贈宏匯廣場電子禮券200元(限量100…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-158b000b-b9fd-4b5c-b8d6-900f730e5e4a-modal",
    "cats": [
     "shopping"
@@ -36285,8 +37804,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-12-28",
-   "end": "2027-01-20",
+   "start": "2027-01-21",
+   "end": "2027-02-24",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -36301,7 +37820,7 @@ window.OFFER_DATA = {
    "id": "hncb-5b67fcffb6",
    "bank": "hncb",
    "title": "三創生活",
-   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。聖誕節當日單筆分期滿15,000元(含)以上贈三創抵用券200元(限量100份)當日…",
+   "summary": "本檔期活動期間及銀行滿額禮相關活動，依百貨現場公告為準。新春檔期當日單筆分期滿15,000元(含)以上贈三創點數700點(限量200份)當日…",
    "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/event/channel/department_store#id-4cacd3e8-6110-4970-8ee1-ff9736cc9f30-modal",
    "cats": [
     "shopping"
@@ -36312,14 +37831,15 @@ window.OFFER_DATA = {
    "cards": [],
    "pays": [],
    "rewards": [
+    "points",
     "gift",
     "installment"
    ],
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-11-05",
-   "end": "2027-01-06",
+   "start": "2027-01-07",
+   "end": "2027-03-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -40159,6 +41679,40 @@ window.OFFER_DATA = {
    }
   },
   {
+   "id": "kgi-5163ee3023",
+   "bank": "kgi",
+   "title": "誠品生活分店&線上購物 享最高7%",
+   "summary": "指定分店116/1/5~3/31單筆分6期/12期滿額享最高500元誠品禮券，最高12期分期0利率，凱基誠品聯名卡116/1/1~116/6/30天天享最高7%回饋(分期交易不適用)，誠品會員於店內刷凱基誠品聯名卡，享會員點及凱基誠品聯名卡現金點雙重累積",
+   "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/eslite",
+   "cats": [
+    "other"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [
+    "c-66b6dba"
+   ],
+   "pays": [],
+   "rewards": [
+    "cash",
+    "installment"
+   ],
+   "rate": 7.0,
+   "rateText": "7%",
+   "cap": null,
+   "start": "2027-01-05",
+   "end": "2027-03-31",
+   "register": true,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/kgi-5163ee3023.webp",
+    "w": 640,
+    "h": 640,
+    "plain": true
+   }
+  },
+  {
    "id": "kgi-e511aa2443",
    "bank": "kgi",
    "title": "誠品線上購物 分期滿額享最高1.6%",
@@ -40256,6 +41810,41 @@ window.OFFER_DATA = {
    "added": "2026-12-29",
    "img": {
     "src": "photos/mall-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "kgi-71082129c9",
+   "bank": "kgi",
+   "title": "1月丁丁卡開運優惠帶回家！滿額贈提貨券+旅行摺疊鍋、指定醫美商品最高4%",
+   "summary": "單筆滿1,111元贈100元提貨券、累積滿額再贈旅行摺疊鍋，指定醫美商品最高享4%",
+   "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/tintin_festival",
+   "cats": [
+    "travel",
+    "beauty"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [
+    "c-5538064"
+   ],
+   "pays": [],
+   "rewards": [
+    "gift"
+   ],
+   "rate": 4.0,
+   "rateText": "4%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/plane-1.webp",
     "w": 640,
     "h": 480,
     "plain": false,
@@ -40462,73 +42051,6 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "kgi-2a48504184",
-   "bank": "kgi",
-   "title": "凱基卡繳保費 最長12期0利率",
-   "summary": "【全卡友】 3期0利率、6期/12期1.88%超低利，【財管會員】3期/6期/12期0利率，需設定約定分期（可同享原卡權益）",
-   "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/ins-premium-installment",
-   "cats": [
-    "bills"
-   ],
-   "levels": [
-    "all"
-   ],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "installment"
-   ],
-   "rate": 1.88,
-   "rateText": "1.88%",
-   "cap": null,
-   "start": "2026-10-01",
-   "end": "2026-12-31",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/kgi-2a48504184.webp",
-    "w": 640,
-    "h": 640,
-    "plain": true
-   }
-  },
-  {
-   "id": "kgi-1701ec452a",
-   "bank": "kgi",
-   "title": "寵愛毛孩 輕鬆守護 享最高5%回饋+3期0利率",
-   "summary": "全卡友刷新安東京寵物險，享最高5%刷卡金回饋，滿額再享3期0利率，投保請致電新安東京海上產險客服，0800-050-119",
-   "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pet-insurance",
-   "cats": [
-    "overseas"
-   ],
-   "levels": [
-    "all"
-   ],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "cash",
-    "installment"
-   ],
-   "rate": 5.0,
-   "rateText": "5%",
-   "cap": null,
-   "start": "2026-09-01",
-   "end": "2026-12-31",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/kgi-1701ec452a.webp",
-    "w": 640,
-    "h": 640,
-    "plain": false
-   }
-  },
-  {
    "id": "tbb-11da421ed4",
    "bank": "tbb",
    "title": "阿爾法集美味 台灣Pay享15%回饋",
@@ -40704,8 +42226,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -40736,8 +42258,8 @@ window.OFFER_DATA = {
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": "2026-01-01",
-   "end": "2026-12-31",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
    "added": "2026-12-29",
    "img": {
@@ -47768,43 +49290,220 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "chb-d1e2c6f59e",
+   "id": "chb-ae72d6380b",
    "bank": "chb",
-   "title": "福懋台灣Pay 加油享回饋",
+   "title": "【保險/稅費】刷卡繳保費超划算 回饋分期自由選",
    "summary": "",
-   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3874",
+   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3399",
    "cats": [
-    "transport",
-    "pay"
+    "bills"
    ],
    "levels": [],
    "networks": [],
    "debit": null,
    "cards": [],
-   "pays": [
-    "taiwanpay"
+   "pays": [],
+   "rewards": [
+    "installment"
    ],
-   "rewards": [],
    "rate": null,
    "rateText": null,
    "cap": null,
-   "start": null,
-   "end": null,
-   "register": null,
-   "added": "2026-12-29",
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": true,
+   "added": "2026-12-30",
    "img": {
-    "src": "banners/chb-d1e2c6f59e.webp",
+    "src": "photos/bills-0.webp",
     "w": 640,
-    "h": 427,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "chb-52febedc65",
+   "bank": "chb",
+   "title": "【其他優惠】全卡友消費滿額贈洗車服務",
+   "summary": "",
+   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3588",
+   "cats": [
+    "other"
+   ],
+   "levels": [
+    "all"
+   ],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "gift"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/chb-52febedc65.webp",
+    "w": 640,
+    "h": 324,
     "plain": false
    }
   },
   {
-   "id": "chb-95bdbbf04b",
+   "id": "chb-2e5721d311",
    "bank": "chb",
-   "title": "台北南門市場台灣Pay消費20%回饋",
+   "title": "【新戶首刷】新戶首刷禮最高送400元刷卡金",
    "summary": "",
-   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3840",
+   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3796",
+   "cats": [
+    "other"
+   ],
+   "levels": [
+    "infinite",
+    "world",
+    "jcb-precious",
+    "signature"
+   ],
+   "networks": [
+    "visa",
+    "mastercard",
+    "jcb"
+   ],
+   "debit": null,
+   "cards": [
+    "c-acb2ed7",
+    "c-6d95cb6",
+    "c-c82ed0d",
+    "c-f758c6d",
+    "c-1fdc857",
+    "c-91c1978"
+   ],
+   "pays": [],
+   "rewards": [
+    "cash",
+    "gift"
+   ],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/card-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "chb-a81f81424a",
+   "bank": "chb",
+   "title": "【交通/加油】台亞加油刷彰銀卡，天天輕鬆享優惠",
+   "summary": "",
+   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3798",
+   "cats": [
+    "transport"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "banners/chb-a81f81424a.webp",
+    "w": 640,
+    "h": 275,
+    "plain": false
+   }
+  },
+  {
+   "id": "chb-43eb436cc9",
+   "bank": "chb",
+   "title": "【其他優惠】全國電子「彰享生活 家電煥新季」",
+   "summary": "",
+   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3828",
+   "cats": [
+    "shopping"
+   ],
+   "levels": [],
+   "networks": [],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [],
+   "rate": null,
+   "rateText": null,
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "register": true,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/online-1.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "chb-91dfa98b4c",
+   "bank": "chb",
+   "title": "【其它優惠】JCB悠遊晶緻卡自動加值10%現金回饋",
+   "summary": "",
+   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3837",
+   "cats": [
+    "other"
+   ],
+   "levels": [
+    "jcb-precious"
+   ],
+   "networks": [
+    "jcb"
+   ],
+   "debit": null,
+   "cards": [],
+   "pays": [],
+   "rewards": [
+    "cash"
+   ],
+   "rate": 10.0,
+   "rateText": "10%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "register": true,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/card-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "chb-ed2b0cba10",
+   "bank": "chb",
+   "title": "【行動支付】台灣行動支付APP x彰銀信用卡感應購物2%回饋",
+   "summary": "",
+   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3838",
    "cats": [
     "pay"
    ],
@@ -47812,17 +49511,15 @@ window.OFFER_DATA = {
    "networks": [],
    "debit": null,
    "cards": [],
-   "pays": [
-    "taiwanpay"
-   ],
+   "pays": [],
    "rewards": [],
-   "rate": 20.0,
-   "rateText": "20%",
+   "rate": 2.0,
+   "rateText": "2%",
    "cap": null,
-   "start": null,
-   "end": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
    "register": null,
-   "added": "2026-12-29",
+   "added": "2026-12-30",
    "img": {
     "src": "photos/pay-1.webp",
     "w": 640,
@@ -47832,47 +49529,15 @@ window.OFFER_DATA = {
    }
   },
   {
-   "id": "chb-d602b0781c",
+   "id": "chb-17b81cb862",
    "bank": "chb",
-   "title": "【旅遊/住宿】刷彰銀卡享Club Med全系列95折",
+   "title": "【旅遊/住宿】深度體驗日本旅遊，旅之行TabiNoKo遊程享10%折扣",
    "summary": "",
-   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3850",
-   "cats": [
-    "stay",
-    "travel"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [
-    "discount"
-   ],
-   "rate": 5,
-   "rateText": "95折",
-   "cap": null,
-   "start": "2027-01-01",
-   "end": "2027-12-31",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/chb-d602b0781c.webp",
-    "w": 640,
-    "h": 304,
-    "plain": false
-   }
-  },
-  {
-   "id": "chb-3be7d45a06",
-   "bank": "chb",
-   "title": "【旅遊/住宿】彰銀卡友享受旅行．高鐵假期9折",
-   "summary": "",
-   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3851",
+   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3852",
    "cats": [
     "stay",
     "travel",
-    "transport"
+    "overseas"
    ],
    "levels": [],
    "networks": [],
@@ -47882,171 +49547,100 @@ window.OFFER_DATA = {
    "rewards": [
     "discount"
    ],
-   "rate": 10,
-   "rateText": "9折",
+   "rate": 10.0,
+   "rateText": "10%",
    "cap": null,
    "start": "2027-01-01",
    "end": "2027-12-31",
    "register": null,
-   "added": "2026-12-29",
+   "added": "2026-12-30",
    "img": {
-    "src": "banners/chb-3be7d45a06.webp",
+    "src": "banners/chb-17b81cb862.webp",
     "w": 640,
     "h": 304,
     "plain": false
    }
   },
   {
-   "id": "chb-f2e140d101",
+   "id": "chb-06530fd2ba",
    "bank": "chb",
-   "title": "時尚穿搭 用台灣Pay彰銀信用卡付 享最高20%額外回饋",
+   "title": "【旅遊/住宿】頂級卡國外消費享3%現金回饋",
    "summary": "",
-   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3854",
-   "cats": [
-    "pay"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [
-    "taiwanpay"
-   ],
-   "rewards": [],
-   "rate": 20.0,
-   "rateText": "20%",
-   "cap": null,
-   "start": null,
-   "end": null,
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "photos/pay-0.webp",
-    "w": 640,
-    "h": 480,
-    "plain": false,
-    "stock": true
-   }
-  },
-  {
-   "id": "chb-4a4c927a47",
-   "bank": "chb",
-   "title": "時尚穿搭 用台灣Pay彰銀信用卡付 享最高20%額外回饋",
-   "summary": "",
-   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3788",
-   "cats": [
-    "pay"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [
-    "taiwanpay"
-   ],
-   "rewards": [],
-   "rate": 20.0,
-   "rateText": "20%",
-   "cap": null,
-   "start": "2027-01-01",
-   "end": "2027-03-15",
-   "register": true,
-   "added": "2026-12-29",
-   "img": {
-    "src": "photos/pay-0.webp",
-    "w": 640,
-    "h": 480,
-    "plain": false,
-    "stock": true
-   }
-  },
-  {
-   "id": "chb-063b4db26f",
-   "bank": "chb",
-   "title": "【百貨購物】遠東SOGO百貨Winter Sale檔期 刷彰銀卡享專屬回饋",
-   "summary": "",
-   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3812",
-   "cats": [
-    "shopping"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [],
-   "rate": null,
-   "rateText": null,
-   "cap": null,
-   "start": "2026-12-28",
-   "end": "2027-01-18",
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "photos/mall-1.webp",
-    "w": 640,
-    "h": 480,
-    "plain": false,
-    "stock": true
-   }
-  },
-  {
-   "id": "chb-d35535e493",
-   "bank": "chb",
-   "title": "【百貨購物】 新春百貨購物優惠，彰銀卡友獨享回饋!",
-   "summary": "",
-   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3797",
-   "cats": [
-    "shopping"
-   ],
-   "levels": [],
-   "networks": [],
-   "debit": null,
-   "cards": [],
-   "pays": [],
-   "rewards": [],
-   "rate": null,
-   "rateText": null,
-   "cap": null,
-   "start": null,
-   "end": null,
-   "register": null,
-   "added": "2026-12-29",
-   "img": {
-    "src": "banners/chb-d35535e493.webp",
-    "w": 640,
-    "h": 459,
-    "plain": false
-   }
-  },
-  {
-   "id": "chb-e0a6fd0a15",
-   "bank": "chb",
-   "title": "【旅遊/住宿】全球旅遊玩透透，刷彰銀卡最優享3,000元回饋",
-   "summary": "",
-   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3844",
+   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3871",
    "cats": [
     "stay",
-    "travel"
+    "travel",
+    "overseas"
    ],
-   "levels": [],
-   "networks": [],
+   "levels": [
+    "infinite",
+    "world"
+   ],
+   "networks": [
+    "visa",
+    "mastercard"
+   ],
    "debit": null,
-   "cards": [],
+   "cards": [
+    "c-acb2ed7",
+    "c-6d95cb6"
+   ],
+   "pays": [],
+   "rewards": [
+    "cash"
+   ],
+   "rate": 3.0,
+   "rateText": "3%",
+   "cap": null,
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": null,
+   "added": "2026-12-30",
+   "img": {
+    "src": "photos/hotel-0.webp",
+    "w": 640,
+    "h": 480,
+    "plain": false,
+    "stock": true
+   }
+  },
+  {
+   "id": "chb-5fa0163771",
+   "bank": "chb",
+   "title": "【旅遊/住宿】「彰銀VISA升級了！國外最高2.5%回饋」",
+   "summary": "",
+   "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3872",
+   "cats": [
+    "stay",
+    "travel",
+    "overseas"
+   ],
+   "levels": [
+    "signature",
+    "business"
+   ],
+   "networks": [
+    "visa"
+   ],
+   "debit": null,
+   "cards": [
+    "c-1fdc857"
+   ],
    "pays": [],
    "rewards": [],
-   "rate": null,
-   "rateText": null,
+   "rate": 2.5,
+   "rateText": "2.5%",
    "cap": null,
-   "start": "2026-12-21",
-   "end": "2027-03-10",
-   "register": true,
-   "added": "2026-12-29",
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "register": null,
+   "added": "2026-12-30",
    "img": {
-    "src": "banners/chb-e0a6fd0a15.webp",
+    "src": "photos/hotel-1.webp",
     "w": 640,
-    "h": 304,
-    "plain": false
+    "h": 480,
+    "plain": false,
+    "stock": true
    }
   },
   {

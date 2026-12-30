@@ -18,7 +18,7 @@
 ## 本機每日排程
 
 macOS 的 launchd 每天 06:17 執行 `scripts/daily.sh`，登入電腦時也會執行一次。睡眠時錯過會在喚醒後補跑。
-抓完資料並通過檢查後，會自動把整個 `site/` 發布到線上；檢查或發布失敗時線上維持舊版。設定檔：`~/Library/LaunchAgents/com.local.card-offers-update.plist`，內含本資料夾的完整路徑，搬移資料夾後要重新設定。
+抓完資料並通過檢查後，會自動把整個 `site/` 發布到 Cloudflare 與 GitHub 兩個網址，各自重試；檢查或發布失敗時該處維持舊版。設定檔：`~/Library/LaunchAgents/com.local.card-offers-update.plist`，內含本資料夾的完整路徑，搬移資料夾後要重新設定。
 
 停用：
 
@@ -89,4 +89,4 @@ macOS 的 launchd 每天 06:17 執行 `scripts/daily.sh`，登入電腦時也會
 
 `cache/`（下載暫存）、`dist/`（發布輸出）、`.tools/`（發布工具）不納入版本庫，換電腦後需重新安裝 wrangler 並登入 Cloudflare。每日更新只發布網站，不會自動提交到 GitHub。
 
-`scripts/pages.sh` 把 `dist/` 發布到 GitHub Pages（<https://ychua112.github.io/bankcard/>），目前要手動執行。
+`scripts/pages.sh` 把 `dist/` 發布到 GitHub Pages（<https://ychua112.github.io/bankcard/>），每日排程會在 Cloudflare 之後自動執行。
