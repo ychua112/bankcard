@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台灣信用卡優惠匯集</title>
+<meta name="description" content="依通路、發卡銀行與卡片層級，查詢台灣各銀行的信用卡優惠。">
+<style>
+:root{--ink:#0a0840;--soft:#565a80;--line:#dde1f2;--mint:#eef1f8;--mint2:#dfe4fd;--teal:#3a40dc;--teal2:#7683ff;--coral:#3a40dc;--warn:#c0264a;--paper:#fff;--night:#040126;--shadow:0 12px 32px #1a179014;--flute:repeating-linear-gradient(90deg,#ffffff00 0,#ffffff17 44px,#0000001f 45px,#ffffff00 46px);--glass:linear-gradient(180deg,#ffffff59,#ffffff14 45%,#ffffff2e);--glass-blue:linear-gradient(180deg,#7f8cffeb,#444bebf0 46%,#505bf2eb);--glass-light:linear-gradient(180deg,#ffffffe6,#e4e8ff8c);--rim:inset 0 1px 0 #ffffffb3,inset 0 -1px 0 #ffffff40;--latin:"Avenir Next","Outfit","Futura","Century Gothic","Montserrat","PingFang TC",sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1120px;margin:auto;padding-inline:20px}
+a{color:inherit}h1,h2,h3,p{margin:0}
+h2{font-size:1.5rem;line-height:1.35;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+/* 虹彩游標（scripts/cursor.py 產生）；可點的地方箭尖有光芒，輸入文字處維持系統游標 */
+:root{--cur:url(cursor/arrow.png) 9 9,auto;--cur-link:url(cursor/link.png) 9 9,pointer}
+@supports(cursor:image-set(url(a.png) 1x) 0 0,auto){:root{--cur:image-set(url(cursor/arrow.png) 1x,url(cursor/arrow@2x.png) 2x) 9 9,auto;--cur-link:image-set(url(cursor/link.png) 1x,url(cursor/link@2x.png) 2x) 9 9,pointer}}
+html{cursor:var(--cur)}
+a,button,select,summary,label,[role=button],input:is([type=checkbox],[type=radio],[type=date]){cursor:var(--cur-link)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+main:focus{outline:none}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--paper);padding:8px;z-index:9}
+
+/* 圖示 */
+.duo,.ui,.jelly,.chipicon{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.duo{width:48px;height:48px;filter:drop-shadow(0 3px 3px #2a1f7a33)}
+.ui{width:22px;height:22px;flex:none;stroke-width:2}
+/* 圖示底色依主色搭配淡彩 */
+:is(.gain.none,.ad-cat .duo){--tint:#e8ecff}
+.gain.none:has(.c-food,.c-transport),.ad-cat .c-food,.ad-cat .c-transport{--tint:#ffe6e2}
+.gain.none:has(.c-delivery,.c-beauty),.ad-cat .c-delivery,.ad-cat .c-beauty{--tint:#d9f7f2}
+.gain.none:has(.c-stay,.c-online,.c-other),.ad-cat .c-stay,.ad-cat .c-online{--tint:#eee5ff}
+.gain.none:has(.c-travel,.c-overseas,.c-pay),.ad-cat .c-overseas{--tint:#dcf0ff}
+.gain.none:has(.c-shopping),.ad-cat .c-shopping{--tint:#ffe3f0}
+.gain.none:has(.c-grocery,.c-fun),.ad-cat .c-grocery,.ad-cat .c-fun{--tint:#fff0cc}
+.gain.none:has(.c-bills){--tint:#dcf6e6}
+.arrow{width:34px;height:34px;padding:8px;border-radius:50%;background:var(--ink);color:#fff;stroke-width:2.6;transition:transform .2s}
+a:hover>.arrow,a:hover .arrow{transform:translateX(3px)}
+
+/* 頁首 */
+.top{background:#0502308c;-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);color:#fff;position:sticky;top:0;z-index:5;box-shadow:inset 0 -1px 0 #ffffff1f}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{font-weight:700;font-size:1.05rem;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}.brand svg{width:34px}
+nav{display:flex;gap:4px}
+nav a{display:flex;align-items:center;gap:7px;padding:9px 15px;border-radius:99px;text-decoration:none;white-space:nowrap;font-weight:600;font-size:.95rem}
+nav a:hover{background:#ffffff1a}
+nav a[aria-current],nav a[aria-current]:hover{background:linear-gradient(180deg,#fff0b8 0%,#f9d266 45%,#e9ab2e 100%);box-shadow:inset 0 0 0 1px #fff3c9,inset 0 -2px 5px #b8740066,0 4px 20px #f5bd4a80;color:#1c1445}
+.tally{background:#fff;color:var(--ink);border-radius:99px;min-width:20px;padding:0 6px;font-size:.8rem;line-height:20px;text-align:center}
+main{min-height:70vh;overflow:clip;background:radial-gradient(620px 460px at 4% 900px,#b9c3ff8c,#b9c3ff00),radial-gradient(700px 520px at 98% 1250px,#a9d4ff80,#a9d4ff00),var(--mint);padding-bottom:36px}
+.page{padding-block:32px 56px}
+
+/* 主視覺 */
+.hero{position:relative;color:#fff;background:radial-gradient(60% 75% at 100% 108%,#5cb4ff 0%,#2a4bef 34%,#2a4bef00 72%),radial-gradient(48% 62% at 0% 108%,#7f9bff 0%,#1b1fd0 38%,#1b1fd000 74%),linear-gradient(180deg,#040126 0%,#07034a 46%,#0d0a9c 100%);border-radius:0 0 40px 40px;padding:52px 0 84px;overflow:hidden}
+/* 光在直條玻璃後面流動：兩團色光漂移，每一片直條依序升起、亮起，像波浪傳過去 */
+.flow,.flow::before,.flow::after,.flow i,.hero::after{content:"";position:absolute;pointer-events:none}
+.flow{inset:0;overflow:hidden}
+.flow::before{left:-10%;bottom:-55%;width:62%;height:120%;background:radial-gradient(closest-side,#7d6bffc7,#4a3cf066 48%,#3a30e000);animation:drift 15s ease-in-out infinite alternate}
+.flow::after{right:-14%;bottom:-60%;width:66%;height:130%;background:radial-gradient(closest-side,#45c8ffb8,#2f7bff66 46%,#2a5bff00);animation:drift 19s ease-in-out -7s infinite alternate-reverse}
+.flow i{top:0;left:calc(var(--i)*46px);width:46px;height:100%;background:linear-gradient(90deg,#ffffff05,#c9d6ff4d 88%,#ffffff14),linear-gradient(0deg,#8fc4ff80,#7d8cff59 40%,#a9b8ff1f 78%,#a9b8ff00);-webkit-mask:linear-gradient(#0000,#000 38%);mask:linear-gradient(#0000,#000 38%);opacity:.05;transform:translate3d(0,58%,0);animation:slab 5.2s ease-in-out calc(var(--i)*.2s - 20s) infinite}
+.hero::after{inset:0;background:var(--flute)}
+@keyframes drift{0%{transform:translate3d(-12%,8%,0) scale(.9)}50%{transform:translate3d(34%,-16%,0) scale(1.12)}100%{transform:translate3d(72%,4%,0) scale(1)}}
+@keyframes slab{0%,100%{opacity:.05;transform:translate3d(0,58%,0)}45%{opacity:.75;transform:translate3d(0,0,0)}}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:center}
+.hero h1{font-weight:700;font-size:clamp(2rem,5vw,3rem);line-height:1.2}
+.hero.big{padding:52px 0 118px}
+.hero.big h1{font-size:clamp(3rem,7.6vw,5.4rem);line-height:1.12;letter-spacing:.01em}
+.split .wrap{grid-template-columns:minmax(0,1fr) clamp(520px,54vw,610px)}
+.lead{margin-top:16px;max-width:36em;color:#cdd2ff}
+.fresh{min-width:0}.fresh h2{margin:0 0 10px;font-size:1.05rem}
+.fresh ul{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0;padding:0;list-style:none}.fresh li{display:grid;min-width:0}
+.fresh button{display:flex;align-items:center;gap:12px;min-width:0;padding:10px 12px;border:1px solid #ffffff59;border-radius:18px;background:var(--glass-blue),#ffffff1a;box-shadow:var(--rim);color:#fff;text-align:left;transition:background .2s}
+.fresh button:hover{background:var(--glass-blue),#ffffff40}
+.fresh img,.fresh .mini{flex:none;width:84px;height:53px;border-radius:7px;box-shadow:0 6px 16px #02002a80}
+.fresh span{min-width:0;display:grid;gap:1px}.fresh b{font-size:.98rem;line-height:1.35}.fresh small{font-size:.76rem;line-height:1.45;color:var(--dim)}
+.deco{width:132px;height:132px;border-radius:36px;background:linear-gradient(160deg,#fffffff2,#dfe5ffd9);border:1.5px solid #b9c2ff99;box-shadow:var(--rim),0 0 40px #5b6cff80;display:grid;place-items:center;transform:rotate(-8deg)}
+.deco .duo{width:88px;height:88px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:50px;padding:7px 28px;border:1px solid #c3caffb3;border-radius:99px;background:var(--glass-blue);color:#fff;font-weight:700;text-decoration:none;text-shadow:0 1px 2px #0a084066;box-shadow:var(--rim),0 10px 26px #3a40dc52;transition:filter .2s,box-shadow .2s}
+.btn:hover{filter:brightness(1.1);box-shadow:var(--rim),0 12px 32px #3a40dc80}
+.btn .arrow{background:#fff;color:var(--ink)}
+.btn:has(.arrow){padding-right:8px}
+.ghost{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:7px 24px;border:1px solid #ffffff80;border-radius:99px;background:var(--glass);box-shadow:var(--rim),0 10px 26px #0003;font-weight:600;text-decoration:none;transition:background-color .2s}
+.ghost:hover{background-color:#ffffff26}
+.hero :focus-visible{outline-color:#fff}
+
+@media(min-width:601px){main{margin-top:-68px}.hero{padding-top:120px}.hero.big{padding-top:112px}}
+
+/* 促銷卡輪播 */
+.promo{margin:0;min-width:0;position:relative}
+.stage{display:grid;position:relative}
+.promo::before{content:"";position:absolute;right:-60px;top:-34px;width:230px;height:230px;border-radius:50%;border:2px dashed #8f9bff99}
+.slide-ad{--fg:#fff;--dim:#d5d9ff;grid-area:1/1;position:relative;display:grid;grid-template:"bank end" auto "card info" 1fr "base base" auto/230px minmax(0,1fr);gap:16px 26px;padding:24px 32px 16px;border-radius:28px;border:2px solid #aab5ffcc;text-decoration:none;color:var(--fg);background:radial-gradient(70% 26% at 50% 0,#ffffff73,#ffffff00),linear-gradient(150deg,#4f5cf5b8,#1d1ac6a6 55%,#3f7df0a6);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);box-shadow:inset 0 0 26px #b9c4ff66,0 0 34px #5b6cff80,0 22px 50px #02002a80;visibility:hidden;opacity:0;transform:translateX(18px);transition:opacity .16s,transform .16s,visibility .16s}
+.slide-ad.on{visibility:visible;opacity:1;transform:none;transition:opacity .4s .14s,transform .4s .14s,visibility 0s .14s}
+.tone1{--fg:var(--ink);--dim:var(--soft);-webkit-backdrop-filter:none;backdrop-filter:none;border-color:#ffffffcc;background:linear-gradient(150deg,#fffffff2,#dfe5fff0 60%,#f7f8fff2)}
+.ad-bank{grid-area:bank;align-self:center;font-size:1.15rem}
+.ad-base{grid-area:base;display:flex;align-items:center;gap:8px;padding-top:12px;border-top:1px solid #ffffff40}
+.tone1 .ad-base{border-color:#c3c9ec}
+.ad-cat{flex:none;display:flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700;padding:3px 11px 3px 4px;border-radius:99px;background:#ffffff2e;box-shadow:var(--rim)}
+.tone1 .ad-cat{background:#fff;box-shadow:0 6px 18px #1a179024}
+.ad-cat .duo{width:24px;height:24px;padding:3px;border-radius:50%;background:var(--tint);filter:none}
+.ad-card{grid-area:card;display:grid;place-items:start center}
+.ad-card img,.glasscard{display:block;width:100%;aspect-ratio:1.586;object-fit:fill;border-radius:13px;box-shadow:0 14px 34px #02002a80}
+.ad-card img.tall{aspect-ratio:.632;width:134px}
+.glasscard{position:relative;border:1.5px solid #ffffff99;background:linear-gradient(140deg,#ffffff73,#ffffff1f 50%,#8fb4ff66);box-shadow:var(--rim),0 14px 34px #02002a66}
+.tone1 .glasscard{background:linear-gradient(140deg,#8f9bff,#3a40dc);color:#fff}
+.glasscard>*{position:absolute}
+.glasscard .chipicon{left:18px;top:34%;width:40px;height:30px}
+.glasscard .wave{right:16px;top:14px;width:28px;height:28px}
+.glasscard span{left:18px;bottom:12px;font-weight:700;font-size:.95rem}
+.ad-info{grid-area:info;min-width:0;display:flex;flex-direction:column}
+.ad-rate{display:flex;align-items:end;flex-wrap:wrap;gap:4px 12px;margin-bottom:10px}
+.ad-rate strong{font-family:var(--latin);font-size:3.6rem;line-height:.95;letter-spacing:-.02em}
+.tone1 .ad-rate strong{color:var(--teal)}
+.ad-rate small{font-size:.85rem;color:var(--dim);padding-bottom:4px}
+.ad-info p{font-size:1.08rem;font-weight:700;line-height:1.45;overflow-wrap:anywhere}
+.ad-sum{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;color:var(--dim);font-size:.9rem;overflow-wrap:anywhere}
+.ad-end{grid-area:end;place-self:center end;text-align:right;color:var(--dim);font-size:.92rem;font-weight:600}
+.ad-more{flex:none;margin-left:auto;padding:6px 14px;border-radius:99px;background:#fff;color:var(--ink);font-weight:700;font-size:.85rem;white-space:nowrap;box-shadow:0 6px 16px #0a084033;transition:background .2s,color .2s}
+.slide-ad:hover .ad-more{background:#d5dcff}
+.tone1 .ad-more{background:var(--teal);color:#fff}
+.tone1:hover .ad-more{background:var(--ink)}
+.ad-note{min-width:0;font-size:.63rem;line-height:1.5;color:var(--dim)}
+.step{position:absolute;z-index:1;top:calc((100% - 48px)/2 - 23px);width:46px;height:46px;display:grid;place-items:center;padding:0;border:1px solid #fff;border-radius:50%;background:linear-gradient(180deg,#fff,#e4e8ff);color:var(--ink);box-shadow:0 8px 22px #02002a66;transition:transform .2s}
+.step .ui{stroke-width:2.8}
+.step:hover{transform:scale(1.08)}
+.back{left:-23px}.ahead{right:-23px}
+.ctrl{display:flex;align-items:center;justify-content:center;margin-top:4px}
+.dot{width:28px;height:44px;padding:0;border:0;background:none;display:grid;place-items:center}
+.dot::before{content:"";width:9px;height:9px;border-radius:9px;background:#fff;opacity:.5;transition:width .2s}
+.dot[aria-current]::before{opacity:1;width:24px}
+
+/* 浮在主視覺上的面板 */
+.panel{position:relative;z-index:2;margin-top:-84px;background:linear-gradient(180deg,#ffffffd9,#f1f3ffeb);-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);border:2px solid #ffffffb3;border-radius:28px;padding:20px;box-shadow:inset 0 1px 0 #fff,0 20px 50px #1a17902e}
+.finder{display:grid;grid-template-columns:1.5fr 1fr 1fr auto auto;gap:12px;align-items:center}
+.field{position:relative;display:block;min-width:0}
+.field .ui{position:absolute;left:15px;top:13px;pointer-events:none}
+.field input,.field select{width:100%;padding-left:46px}
+input[type=search],input[type=number],input[type=date],select{background:var(--paper);border:1px solid #a9b0dc;border-radius:14px;padding:9px 14px;min-height:48px;min-width:0}
+.finder .field input,.finder .field select{padding-left:46px}
+select{appearance:none;-webkit-appearance:none;padding-right:40px;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233a40dc' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/18px}
+.total{padding-inline:12px 4px;color:var(--soft);font-size:.9rem;white-space:nowrap}
+.total strong{font-family:var(--latin);font-size:1.9rem;line-height:1;color:var(--teal);margin-right:6px}
+.form{display:flex;flex-wrap:wrap;gap:16px;align-items:end;padding:24px;margin-bottom:24px}
+.form label{display:grid;gap:6px;font-size:.9rem;font-weight:600;flex:1 1 200px}
+.form .check{display:flex;align-items:center;gap:10px;min-height:48px;font-size:1rem}
+.check input{width:22px;height:22px;accent-color:var(--teal)}
+
+.title{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:48px 0 18px}
+.sheet .title{margin-top:0}
+.tools,.range{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.tools{gap:12px 20px}
+.range{color:var(--soft);font-size:.92rem}
+.range input{color:var(--ink);font-size:1rem;-webkit-appearance:none;appearance:none}
+.range input::-webkit-date-and-time-value{text-align:left}
+
+/* 通路 */
+.tiles{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.tile{min-width:0;min-height:58px;display:grid;grid-template:"i b" auto "i n" auto/auto minmax(0,1fr);align-content:center;column-gap:9px;padding:7px 8px;border:1px solid #fff;border-radius:18px;background:#ffffffb8;box-shadow:0 4px 12px #1a17900f;text-align:left;line-height:1.3;-webkit-tap-highlight-color:transparent;transition:background .2s,box-shadow .2s}
+/* 方塊：左上帶色、右下透白，像霧面玻璃凹槽 */
+.tile i{--g:112,121,255;--e:196,60,255;display:grid;place-items:center;grid-area:i;width:42px;height:42px;border-radius:14px;background:radial-gradient(80% 80% at 78% 84%,rgba(var(--e),.13),rgba(var(--e),0) 70%),linear-gradient(145deg,rgba(var(--g),.2),#ffffffe6 48%,#fffffff2),#fff;box-shadow:inset 0 0 0 1px rgba(var(--g),.16)}
+.jelly{width:68px;height:68px;overflow:visible;filter:drop-shadow(5px 8px 8px rgba(var(--e),.42))}
+.tile .t-sunset{--g:255,176,74;--e:255,74,140}
+.tile .t-teal{--g:46,205,180;--e:47,123,255}
+.tile .t-azure{--g:54,190,255;--e:90,56,255}
+.tile .t-lime{--g:150,205,70;--e:15,159,140}
+.tile .t-rose{--g:255,120,190;--e:169,70,255}
+.tile .jelly{width:28px;height:28px}
+.tile b{grid-area:b;font-size:.95rem;white-space:nowrap}.tile span{grid-area:n;color:var(--soft);font-size:.8rem}
+.tile:hover{background:#fff;box-shadow:0 6px 16px #1a179024}
+.tile[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}.tile[aria-pressed=true] span{color:#e4e8ff}
+.tile:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+/* 一週內截止 */
+.week{margin:0;position:relative}
+/* 左右滑動；四周內距留給陰影，用負邊界抵銷 */
+.feats{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px)/3);gap:20px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none;padding:6px 20px 40px;margin:-6px -20px -40px}
+.feats::-webkit-scrollbar{display:none}
+.week .step{top:130px}.week .back{left:-16px}.week .ahead{right:-16px}
+.week .feat{box-shadow:0 6px 14px #1a179014}
+.week .ctrl{position:relative;margin-top:10px}.week .ctrl[hidden]{display:none}
+.week .dot::before{background:var(--teal);opacity:.3}.week .dot[aria-current]::before{opacity:1}
+@media(min-width:1250px){.week .step{top:calc(50% - 10px)}.week .back{left:-60px}.week .ahead{right:-60px}}
+.step:disabled{opacity:0;visibility:hidden}
+.feat{display:flex;flex-direction:column;background:var(--paper);border-radius:22px;overflow:hidden;text-decoration:none;box-shadow:var(--shadow);transition:transform .2s}
+.feat:hover{transform:translateY(-3px)}
+.scene{position:relative;height:150px;overflow:hidden;display:grid;place-items:center;background:var(--flute),radial-gradient(80% 90% at 50% 120%,#5f8bff,#5f8bff00),linear-gradient(160deg,#060238,#1512b4)}
+.scene1 .scene{background:var(--flute),radial-gradient(80% 90% at 80% 120%,#a5dcff,#a5dcff00),linear-gradient(160deg,#2a2fe0,#4d9cf5)}
+.scene2 .scene{background:var(--flute),radial-gradient(80% 90% at 20% 120%,#e3e7ff,#e3e7ff00),linear-gradient(160deg,#3a40dc,#8f9bff)}
+.scene::before{content:"";position:absolute;width:128px;height:128px;border-radius:34px;background:linear-gradient(160deg,#fffffff2,#e3e8ffd9);border:1.5px solid #ffffff80;box-shadow:var(--rim),0 12px 30px #02002a40}
+.scene .duo{position:relative;width:84px;height:84px}
+/* 有官網 banner 時：完整顯示不裁切，兩側用同一張圖的模糊版補滿 */
+.scene.shot{height:auto;aspect-ratio:16/9;background:#e6e9ff}
+.scene.shot::before{inset:-24px;width:auto;height:auto;border:0;border-radius:0;box-shadow:none;background:var(--pic) center/cover;filter:blur(18px) saturate(1.2)}
+.scene.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.scene.shot .left{box-shadow:0 4px 14px #0a084040}
+.credit{margin-top:8px;font-size:.78rem;color:var(--soft)}
+.left{position:absolute;left:14px;top:19px}
+.feat-body{flex:1;display:flex;flex-direction:column;padding:16px 18px}
+.feat h3{font-size:1.08rem;line-height:1.45;overflow-wrap:anywhere}
+.feat .sum{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.feat-foot{margin-top:auto;padding-top:14px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:.92rem}
+.feat-foot strong{font-family:var(--latin);font-size:1.6rem;line-height:1;color:var(--coral)}
+.learn{flex:none;padding:7px 12px;border-radius:99px;background:var(--ink);color:#fff;font-style:normal;font-weight:700;font-size:.85rem;white-space:nowrap;transition:background .2s}
+.feat:hover .learn{background:var(--teal)}
+.feat-foot span{flex:1;min-width:0}.feat-foot small{display:block;font-weight:400;color:var(--soft)}
+
+/* 優惠清單 */
+.sheet{background:var(--paper);border-radius:40px 40px 0 0;padding:44px 0 72px;margin-bottom:-36px;scroll-margin-top:68px}
+.cols{display:grid;grid-template-columns:240px minmax(0,1fr);gap:36px}
+.results,.pages{display:flex;flex-direction:column;min-width:0}.results{scroll-margin-top:84px}.pages{flex:1}.pages .list{flex:1;align-content:start}.pages .full{align-content:stretch}
+.toppager{display:flex;align-items:center;gap:8px;margin-left:auto;font-size:.92rem;white-space:nowrap}.toppager:empty{display:none}.toppager b{color:var(--ink,#0b0a3c)}
+.tight .offer .sum{-webkit-line-clamp:1}
+.pager{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:20px}
+.pg{display:grid;place-items:center;min-width:44px;height:44px;padding:0 6px;border:1px solid #c3c9ec;border-radius:14px;background:#fff;font-weight:600}
+.pg:hover{border-color:var(--teal);background:var(--mint2)}
+.pg[aria-current]{background:var(--teal);border-color:var(--teal);color:#fff}
+.pg:disabled{opacity:.35;cursor:var(--cur)}
+.pager span{color:var(--soft)}
+.filters>summary{display:none}
+fieldset{border:0;padding:0;margin:0 0 22px;min-width:0}
+fieldset:last-child{margin-bottom:0}
+legend{font-weight:700;padding:0;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.kind{margin:0 0 6px;font-size:.85rem;font-weight:600;color:var(--soft)}
+.chips+.kind{margin-top:16px}
+.chip{border:1px solid #c3c9ec;background:var(--glass-light);box-shadow:inset 0 1px 0 #fff,0 2px 6px #1a17900f;border-radius:99px;padding:5px 13px;font-size:.9rem;min-height:36px}
+.chip:hover{border-color:var(--teal);background:var(--mint2)}
+.chip[aria-pressed=true]{background:var(--glass-blue),#3a40dc;color:#fff;border-color:#8f9bff;box-shadow:var(--rim),0 6px 16px #3a40dc47}
+.count{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 12px;color:var(--soft);min-height:32px}
+.link{background:none;border:0;padding:4px 0;color:var(--teal);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.list{position:relative;isolation:isolate;list-style:none;margin:0;padding:0;display:grid;gap:14px}
+/* 霧玻璃底下的柔和色光 */
+.list::before{content:"";position:absolute;z-index:-1;inset:-30px -24px;background:radial-gradient(circle 250px at 12% 50%,#8f9bff80,#8f9bff00) 0 -200px,radial-gradient(circle 270px at 88% 50%,#c9a4ff75,#c9a4ff00) 0 -40px,radial-gradient(circle 250px at 32% 50%,#7fd8ff70,#7fd8ff00) 0 180px,radial-gradient(circle 240px at 84% 50%,#ffb3d680,#ffb3d600) 0 330px;background-size:100% 760px;
+ -webkit-mask:linear-gradient(90deg,#0000,#000 44px,#000 calc(100% - 44px),#0000),linear-gradient(#0000,#000 44px,#000 calc(100% - 44px),#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 44px,#000 calc(100% - 44px),#0000),linear-gradient(#0000,#000 44px,#000 calc(100% - 44px),#0000);mask-composite:intersect}
+.offer{display:grid;grid-template-columns:156px minmax(0,1fr) auto;align-items:start;gap:4px 18px;padding:18px;border:1px solid #fff;border-radius:22px;background:linear-gradient(160deg,#ffffffd9,#ffffff94 55%,#ffffffbf);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px #ffffff59,0 8px 24px #1a179014;transition:border-color .2s,box-shadow .2s}
+.offer:hover{border-color:var(--teal2);box-shadow:inset 0 1px 0 #fff,0 12px 32px #1a179024}
+.offer.today{border:1.5px solid #f7a8c4;padding:17.5px;background:linear-gradient(160deg,#fffffff0,#fff6f9d9 55%,#fffffff0);box-shadow:inset 0 1px 0 #fff,0 8px 22px #ff4d8c14}
+.gain{display:grid;place-content:center;justify-items:center;align-self:stretch;min-height:104px;padding:8px 4px;border-radius:14px;background:#e4e8ffb3;color:var(--coral);text-align:center;overflow:hidden}
+.gain strong{font-family:var(--latin);font-size:1.85rem;font-weight:700;line-height:1.1;white-space:nowrap}.gain .long strong{font-size:1.3rem}
+.gain small{margin-top:3px;font-size:.78rem;line-height:1.4;color:var(--soft)}
+.gain.photo{position:relative;align-self:start;display:block;aspect-ratio:4/3;padding:0;background:#fff;box-shadow:0 0 0 1px #0a08400f}
+.gain.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gain.plain img{object-fit:contain;padding:10px}.gain.wide::before{content:"";position:absolute;inset:-14px;background:var(--pic) center/cover;filter:blur(12px)}.gain.wide img{object-fit:contain}
+.gain.photo .rate{position:absolute;inset:auto auto 8px 8px;max-width:calc(100% - 16px);display:flex;align-items:baseline;gap:0 5px;padding:3px 12px;border-radius:99px;background:#3a40dc;color:#fff;box-shadow:0 3px 10px #0a084059}
+.gain.photo .rate strong{font-size:1.25rem}.gain.photo .rate.long strong{font-size:1.05rem}.gain.photo .rate small{margin:0;font-size:.75rem;color:#fff;white-space:nowrap}.gain.plain:has(.rate) img{padding-bottom:42px}
+.gain.none{background:radial-gradient(circle at 32% 22%,#fff,var(--tint) 75%)}.gain .duo{width:46px;height:46px}
+.who{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin:0 0 5px;font-size:.88rem;color:var(--soft)}
+.who b{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:600}
+.offer h3{font-size:1.06rem;line-height:1.45;overflow-wrap:anywhere}
+.offer h3 a{text-decoration:none}.offer h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.sum{color:var(--soft);font-size:.93rem;overflow-wrap:anywhere}.offer .sum{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:.88rem;margin-top:8px;color:var(--soft)}
+.meta span{display:inline-flex;align-items:flex-start;gap:5px}
+.meta .ui{width:18px;height:18px;margin-top:2px}
+.blogo{flex:none;width:24px;height:24px;object-fit:contain;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.meta .tag{padding:1px 9px;border-radius:7px;background:#f0f2f9;font-size:.82rem}
+.meta .by{flex-basis:100%;color:var(--soft)}
+.reg,.reg .ui{color:var(--warn)!important;font-weight:600}
+.side{text-align:right;white-space:nowrap}
+.end{font-size:.85rem;color:var(--soft)}
+.end{display:grid;grid-template-columns:1fr auto;justify-items:end;align-items:center;column-gap:10px}.end span{margin-top:3px}
+.heart{grid-area:1/2/span 2;display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--ink);transition:background .2s,transform .15s}
+.heart svg{width:23px;height:23px;fill:none}.heart:hover{background:#fff0f3}.heart:active{transform:scale(.9)}
+.heart[aria-pressed=true]{color:#e3264f}.heart[aria-pressed=true] path{fill:currentColor}
+.slot{position:relative;display:grid;min-width:0;scroll-snap-align:start}.heart.float{position:absolute;right:12px;top:12px;border:0;background:#ffffffe6;box-shadow:0 4px 14px #0a084033}
+.deco .ui{width:58%;height:58%}
+.pop-act .heart{margin-left:auto}
+.gone{margin:0 0 14px;padding-left:1.2em;color:var(--soft)}
+.due{display:inline-block;padding:3px 12px;border-radius:99px;background:var(--mint2);color:#2a2fb8;font-size:.88rem;font-weight:600;line-height:1.55}
+.due.soon{background:#fde4e9;color:#a81c3f}.due.now{background:var(--warn);color:#fff}.due.off{background:#eceef4;color:var(--soft)}
+.more{display:block;margin:20px auto 0;padding:11px 32px;font-weight:600;min-height:48px}
+.empty{padding:40px 20px;text-align:center;background:var(--paper);border:1px dashed #a9b0dc;border-radius:22px;color:var(--soft)}
+.empty .btn{margin-top:16px}
+
+/* 銀行與卡片 */
+.banks{position:sticky;top:68px;z-index:4;display:flex;align-items:center;gap:8px;background:#eef1f8e6;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-radius:0 0 22px 22px;padding-block:10px}
+.strip{position:relative;flex:1;min-width:0;display:flex;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:4px}
+.strip::-webkit-scrollbar{display:none}
+.strip .chip{flex:none;padding:6px 18px;min-height:44px;white-space:nowrap;font-weight:600}
+.strip .kind{flex:none;align-self:center;margin:0 2px 0 14px;white-space:nowrap}
+.slide{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none}
+.slide:disabled{opacity:.25;cursor:var(--cur)}
+.brands{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 4px 0}
+.brands .kind{margin:0 4px 0 0}.brands .chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:5px 16px;font-weight:600}
+.brands .chip[aria-pressed=true] .net{background:#fff;border-radius:5px;padding:2px 4px;box-sizing:content-box}
+.tallyup{margin:16px 0 0;font-size:.85rem;color:var(--soft)}.tallyup a{color:var(--teal);font-weight:600}
+.bankbox{display:flow-root}
+.bank{background:var(--paper);border-radius:24px;padding:22px;margin-top:16px;box-shadow:var(--shadow)}
+.bank header{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.bank h2{display:flex;align-items:center;gap:12px;font-size:1.25rem}
+.bank header a{color:var(--teal);font-weight:600;text-underline-offset:3px}
+.mono{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:linear-gradient(160deg,#0a06a8,#5b6cff);box-shadow:inset 0 1px 0 #ffffff80;color:#fff;font-style:normal;font-size:1.15rem}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.card{display:flex;align-items:center;border:1px solid var(--line);border-radius:16px;padding-right:8px;transition:border-color .2s}
+.card:hover{border-color:var(--teal2)}
+.card .go{flex:1;min-width:0;display:flex;align-items:center;gap:12px;text-align:left;background:none;border:0;padding:12px;min-height:60px;border-radius:16px}
+.go b{font-weight:600;line-height:1.35}.go span{display:block;color:var(--soft);font-size:.85rem;font-weight:400}
+.card .add,.pop-act .add{border:1px solid #c3c9ec;border-radius:99px;background:var(--glass-light);box-shadow:inset 0 1px 0 #fff,0 4px 12px #1a179014;color:var(--teal);font-weight:600;font-size:.9rem;padding:0 14px;min-height:44px;white-space:nowrap}
+.card .add:hover,.pop-act .add:hover{background:var(--mint2)}
+.card .add[aria-pressed=true],.pop-act .add[aria-pressed=true]{background:var(--glass-blue),#3a40dc;border-color:#8f9bff;color:#fff}
+.mini{flex:none;position:relative;width:56px;height:35px;border-radius:6px;background:linear-gradient(130deg,#7683ff,#2a2fe0);box-shadow:inset 0 1px 0 #ffffff80}
+.mini::before{content:"";position:absolute;left:6px;top:9px;width:9px;height:7px;border-radius:2px;background:#dfe5ff}
+.mini::after{content:"";position:absolute;left:6px;bottom:5px;width:24px;height:2px;background:#ffffff99}
+.face{flex:none;width:56px;height:35px;border-radius:5px;object-fit:cover;box-shadow:0 0 0 1px #1a17901f,0 2px 6px #1a179026}
+.logo{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.go .nets{display:flex;flex-wrap:wrap;align-items:center;gap:3px 8px;margin-top:4px;min-height:20px}
+.net{display:block;height:18px;width:auto;font-size:.72rem}.net-visa{height:12px}.net-amex{height:20px}
+.named{background:linear-gradient(130deg,#5cb4ff,#1c18b0)}
+.lv-infinite,.lv-world-elite{background:linear-gradient(130deg,#4a5560,#0d151c)}
+.lv-world{background:linear-gradient(130deg,#3a40dc,#07034a)}
+.lv-titanium{background:linear-gradient(130deg,#98a3aa,#56646d)}
+.lv-platinum{background:linear-gradient(130deg,#ccd8dc,#8a9ca4)}
+.lv-classic{background:linear-gradient(130deg,#e9bd62,#a87322)}
+.group{margin:0 0 10px;font-size:.92rem;color:var(--soft)}
+.sixes{margin-top:18px}.sixes .group{display:flex;align-items:center;min-height:44px;margin-bottom:8px}.sixes .pick{align-content:start}
+.mine{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 8px}
+section{margin-top:36px}section>h2{margin-bottom:12px}
+
+/* 頁尾 */
+/* 活動視窗 */
+.locked{overflow:hidden;scrollbar-gutter:stable}
+.pop{width:min(560px,calc(100vw - 32px));max-height:min(88vh,860px);padding:0;border:0;border-radius:26px;background:#fff;color:var(--ink);box-shadow:0 30px 80px #02002a80;overflow:hidden}
+.pop[open]{display:flex}
+.pop::backdrop{background:#040126b3}
+.pop-in{flex:1;min-width:0;overflow-y:auto;overscroll-behavior:contain}
+.pop-x{position:absolute;z-index:1;right:14px;top:14px;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:#fff;font-size:1.05rem;line-height:1;box-shadow:0 4px 14px #0a084026}
+.pop-x:hover{background:var(--mint2)}
+.pop-pic{display:grid;place-items:center;background:var(--mint)}
+.pop-pic img{display:block;width:100%;height:auto;max-height:240px;object-fit:contain}
+.pop-pic .card{width:auto;max-width:62%;max-height:170px;margin:24px 0;border-radius:10px;box-shadow:0 12px 28px #02002a40}
+.pop-body{padding:22px 26px 24px}
+.pop-bank{display:flex;align-items:center;gap:10px;min-height:28px;padding-right:50px;font-weight:700}
+.pop-bank span{margin-left:auto}
+.pop h2{margin:4px 0 8px;font-size:1.35rem;outline:none;overflow-wrap:anywhere}
+.pop-rate{display:flex;align-items:baseline;gap:10px;color:var(--soft);font-size:.88rem}
+.pop-rate strong{font-family:var(--latin);font-size:2.4rem;line-height:1.15;color:var(--teal)}
+.pop dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:16px 0;padding:14px 0;border-block:1px solid var(--line)}
+.pop dt{color:var(--soft)}.pop dd{margin:0;font-weight:600}
+.pop-note{color:var(--soft);font-size:.82rem}
+.pop-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:18px}
+.pop-act a{color:var(--teal);font-weight:600;text-underline-offset:4px;padding-block:10px}
+
+.foot{position:relative;background:var(--flute),radial-gradient(60% 90% at 100% 120%,#2a2fe0,#2a2fe000),#040126;color:#cfd3f5;padding:20px 0 32px;font-size:.8rem;z-index:1}
+.foot h2{font-size:.92rem;color:#fff}
+.foot details{border-bottom:1px solid #ffffff2e}
+.foot summary{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;min-height:48px;padding:8px 40px 8px 0;position:relative;cursor:var(--cur-link);list-style:none}
+.foot summary::-webkit-details-marker{display:none}
+.foot summary .turn{position:absolute;right:8px;top:50%;margin-top:-10px;width:20px;height:20px;color:#fff;transform:rotate(90deg);transition:transform .2s}
+.foot details[open] .turn{transform:rotate(-90deg)}
+.foot summary:hover h2{text-decoration:underline;text-underline-offset:5px}
+.foot details[open]{padding-bottom:20px}.foot details+p{margin-top:16px}
+.foot ul{list-style:none;padding:0;margin:10px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 20px}
+.foot p{max-width:62em;margin-top:8px}.foot .beige{color:#f0d9ae}
+/* 42 個字排成一行，手機依螢幕寬度縮小 */
+.foot .fine{max-width:none;font-size:min(.72rem,calc((100vw - 32px)/42.6))}
+.foot :focus-visible{outline-color:#fff}
+
+/* 水晶玻璃按鈕：上緣反光、底部透光、邊緣虹彩；--gem 是玻璃本身的顏色 */
+:root{--shine:radial-gradient(closest-side,#fff,#ffffffc4 55%,#fff0) 50% 2px/66% 6px no-repeat,radial-gradient(closest-side,#ffffffb3,#fff0) 50% calc(100% - 2px)/46% 7px no-repeat;
+ --clear:linear-gradient(180deg,#fffffff2,#e9ecff8c 48%,#fffffff2);
+ --edge:inset 0 0 0 1.5px #ffffffe6,inset 3px 0 5px -2px #a99bffb3,inset -3px 0 5px -2px #7fd8ffb3,inset 0 -4px 6px -3px #ffb3dcb3;
+ --edge-gem:inset 0 0 0 1.5px #ffffff8c,inset 3px 0 6px -2px #d9c8ff99,inset -3px 0 6px -2px #a8ecff99,inset 0 -9px 12px -7px #ffffffb3}
+.chip,.pg,.slide,.step,.heart,.tile,.card .add,.pop-act .add{border-color:#8d94c480;background:var(--shine),var(--clear);box-shadow:var(--edge),0 4px 9px #1a17901f;transition:transform .15s,filter .2s,box-shadow .2s}
+.chip:hover,.pg:hover,.heart:hover,.tile:hover,.card .add:hover,.pop-act .add:hover{border-color:#6f78e0;background:var(--shine),var(--clear),#dfe4fd;box-shadow:var(--edge),0 6px 14px #1a179033}
+.step,.heart.float{background:var(--shine),linear-gradient(180deg,#fff,#e6eaffeb 50%,#fff)}.heart.float{box-shadow:var(--edge),0 4px 12px #0a084040}.heart.float[aria-pressed=true]{background:var(--shine),linear-gradient(180deg,#ffd9e4,#fff0f4)}
+.slide{border:1px solid #8d94c480;border-radius:50%}.pg{border-radius:99px}
+.btn,.chip[aria-pressed=true],.pg[aria-current],.tile[aria-pressed=true],.card .add[aria-pressed=true],.pop-act .add[aria-pressed=true]{--gem:linear-gradient(180deg,#2c31b8,#3f46e0 55%,#5f6dfa);border-color:#23279c;background:var(--shine),var(--gem);box-shadow:var(--edge-gem),0 6px 14px #2a2fb866;color:#fff}
+.btn:hover{box-shadow:var(--edge-gem),0 10px 24px #2a2fb880}
+.ghost{border-color:#ffffffb3;background:var(--shine),linear-gradient(180deg,#ffffff40,#ffffff0f 50%,#ffffff40);box-shadow:var(--edge-gem),0 10px 24px #0004}
+.ghost:hover{background:var(--shine),linear-gradient(180deg,#ffffff66,#ffffff26 50%,#ffffff66)}
+nav a[aria-current],nav a[aria-current]:hover{background:var(--shine),linear-gradient(180deg,#f0ad1c,#fbc63f 50%,#ffe58f);box-shadow:var(--edge-gem),0 0 0 1px #b97a0a99,0 4px 18px #f5bd4a80}
+.ad-more,.learn{background:var(--shine),linear-gradient(180deg,#fff,#dfe4ff 50%,#fff)!important;box-shadow:var(--edge),0 0 0 1px #8d94c480,0 5px 12px #0a084033;color:var(--ink)!important}
+.btn .arrow{box-shadow:var(--edge),0 2px 6px #0a084040}
+.heart[aria-pressed=true]{background:var(--shine),linear-gradient(180deg,#ffd9e4,#fff0f4)}
+:is(.chip,.pg,.slide,.step,.tile,.btn,.ghost,.add):active:not(:disabled){transform:scale(.96)}
+
+@media(max-width:1000px){
+ .split .wrap{grid-template-columns:minmax(0,1fr);gap:36px}.promo{width:100%;max-width:610px}
+ .finder{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}.finder .btn{justify-self:end}
+ .tiles{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media(max-width:820px){
+ nav .ui{display:none}nav a{padding:8px 12px}
+ .cols{grid-template-columns:minmax(0,1fr);gap:16px}
+ .filters{border:1px solid var(--line);border-radius:18px;padding:0 18px}
+ .filters>summary{display:block;padding:13px 0;font-weight:700;cursor:var(--cur-link)}
+ .chip{min-height:40px}.pages .full{align-content:start}
+ .feats{grid-auto-columns:calc((100% - 20px)/2)}.scene{height:120px}
+}
+@media(max-width:600px){
+ body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+ .wrap{padding-inline:16px}
+ .top{position:static;background:#040126;-webkit-backdrop-filter:none;backdrop-filter:none}.bar{height:58px}
+ nav{position:fixed;inset:auto 0 0;z-index:8;color:var(--ink);background:#f7f8ffd9;-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6);box-shadow:inset 0 1px 0 #fff,0 -6px 24px #0a08401f;padding:6px 8px calc(6px + env(safe-area-inset-bottom));gap:2px}
+ nav .ui{display:block;width:25px;height:25px}
+ nav a{flex:1;position:relative;flex-direction:column;gap:2px;padding:6px 2px;border-radius:14px;font-size:.78rem}
+ .tally{position:absolute;top:2px;left:calc(50% + 8px)}
+ .hero{border-radius:0 0 28px 28px;padding-top:34px}.hero.big{padding:36px 0 112px}
+ .deco{width:76px;height:76px;border-radius:22px}.deco .duo{width:48px;height:48px}.hero .wrap{gap:16px}.split .wrap{gap:32px}
+ nav a:hover{background:none}.tally{background:var(--warn);color:#fff}
+ .slide-ad{grid-template:"bank end" auto "card info" 1fr "base base" auto/124px minmax(0,1fr);gap:10px 16px;padding:16px 16px 14px}.step{top:auto;bottom:0;width:44px;height:44px}.back{left:0}.ahead{right:0}.ad-bank{font-size:1.05rem}.ad-base{flex-wrap:wrap}.ad-note{order:1;flex-basis:100%}.ad-card img,.glasscard{border-radius:9px}.ad-card img.tall{width:92px}.ad-rate{margin-bottom:6px}.ad-rate strong{font-size:2.5rem}.ad-rate small{padding:0;font-size:.8rem}.ad-info p{font-size:1rem}.glasscard .chipicon{left:10px;width:26px;height:20px}.glasscard .wave{right:8px;top:7px;width:20px;height:20px}.glasscard span{left:10px;bottom:6px;font-size:.78rem}
+ .promo::before{right:-90px}
+ .fresh{margin-inline:-16px}.fresh h2{padding-inline:16px}.fresh ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;padding:2px 16px 6px;scrollbar-width:none}.fresh li{scroll-snap-align:start}
+ .panel{border-radius:20px;padding:14px}.finder{gap:10px}.finder .field select{padding-left:40px;padding-right:30px;background-position:right 10px center}.finder .field .ui{left:12px}.finder .field input{padding-left:42px}
+ .tools{width:100%}.tools>select{width:100%}.range{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);width:100%}.range>span:first-child{grid-column:1/-1}.range input{width:100%;padding-inline:10px}.range .link{grid-column:1/-1;justify-self:start}
+ .title{margin-top:36px}h2{font-size:1.3rem}
+ .feats{grid-auto-columns:86%;gap:12px;padding-inline:16px;margin-inline:-16px;scroll-padding-inline:16px}
+ .week .title{padding-right:100px;min-height:44px}.week .step{top:0;bottom:auto}.week .back{left:auto;right:50px}.week .ahead{right:0}.week .step:disabled{visibility:visible;opacity:.4}
+ .tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tile{min-height:50px;padding:5px 6px;column-gap:6px;border-radius:15px}.tile i{width:32px;height:32px;border-radius:11px}.tile .jelly{width:22px;height:22px}.tile b{font-size:.88rem}.tile span{font-size:.75rem}
+ .pager{gap:4px}.pg{min-width:38px;padding:0 3px}.results{scroll-margin-top:12px}
+ .sheet{border-radius:28px 28px 0 0;padding-top:32px;scroll-margin-top:0}
+ .offer{grid-template-columns:128px minmax(0,1fr);gap:12px;padding:14px}.offer.today{padding:13.5px}.list::before{inset-inline:-16px}
+ .gain{min-height:64px;padding:6px 4px}.gain.photo{padding:0}.gain.photo .rate small{display:none}.gain.photo .rate{inset:auto auto 6px 6px;padding-inline:10px}.gain strong{font-size:1.6rem}.gain .duo{width:38px;height:38px}
+ .offer .body{grid-column:1/-1}.side{grid-area:1/2;align-self:center}
+ .hero:not(.big) h1{font-size:1.65rem;text-wrap:balance}
+ .banks{top:0;margin-inline:-16px;padding-inline:12px}.brands{gap:6px;padding-inline:0}.brands .kind{flex-basis:100%}.brands .chip{padding:5px 13px}.brands .chip span{display:none}.slide{display:none}
+ .bank{padding:16px;border-radius:20px}.pick{grid-template-columns:minmax(0,1fr)}
+
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.flow,.flow *,.flow::before,.flow::after{animation:none}.flow i{display:none}}
+@media(prefers-reduced-transparency:reduce){.offer{background:#fff}.offer.today{background:#fff8fb}.panel{background:#fff}.top{background:#050230}.slide-ad:not(.tone1){background:#1d1ac6}.ghost{background:#2a2790}.btn{background:#3a40dc}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#where"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1c10 0 17 7 17 16 0 11-17 22-17 22S3 28 3 17C3 8 10 1 20 1z" fill="#ff6b5e"/><rect x="10" y="10" width="20" height="14" rx="3" fill="#fff"/><path d="M10 14h20v3.500H10z" fill="#2563eb"/><rect x="13" y="19.500" width="5" height="2.500" rx="1" fill="#ffb400"/></svg>台灣信用卡優惠匯集</a>
+    <nav aria-label="主選單">
+      <a href="#where" data-tab="where" data-icon="i-pin">去哪裡刷</a>
+      <a href="#cards" data-tab="cards" data-icon="i-card">我有哪張卡</a>
+      <a href="#wallet" data-tab="wallet" data-icon="i-wallet">卡包<span class="tally" id="walletCount" hidden></span></a>
+      <a href="#saved" data-tab="saved" data-icon="i-heart">收藏<span class="tally" id="savedCount" hidden></span></a>
+      <a href="#calc" data-tab="calc" data-icon="i-calc">試算</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="foot"><div class="wrap">
+  <details>
+    <summary><h2>資料來源與更新</h2><span id="sourceNote"></span></summary>
+    <p class="beige">米色字：優惠不是由銀行網站發布，或最近一次抓取失敗、沿用先前資料。</p>
+    <ul id="sources"></ul>
+    <p>標示「人工整理」的機構，優惠來自購物平台、新聞與信用卡資訊網站，或銀行官網的個別頁面，不會每天自動更新，過期會自動下架；其中陽信、安泰、第一、遠東在樂天市場的活動每天自動更新。取自非官網來源的，每筆都附出處。</p>
+    <p>「我有哪張卡」的卡片清單於 2026/12/29 整理自各銀行官網；華南、合庫、中信、兆豐、新光、三信、華泰的官網清單讀不完整，以 iCard.AI 補足。發卡組織與多數卡面圖整理自 iCard.AI，其餘約 120 張取自各銀行官網，第一、星展、華南有 4 張取自 Roo.Cash，永豐與星展另有數張為人工補上；優惠縮圖取自該活動的官網頁面，官網沒有附圖的改用 Unsplash 情境照片；新發卡資訊於 2026/12/29 人工整理，上市滿一年後不再顯示；銀行標誌取自各銀行官網與維基百科，發卡組織標誌取自維基共享資源。圖案權利屬於各銀行與發卡組織，層級的卡面只是該層級其中一張卡的示意，實際發行種類以銀行為準。</p>
+    <p>其餘優惠整理自各銀行官網公開頁面，分類、卡別與回饋率由程式依官網文字判讀，可能有遺漏或誤判。</p>
+  </details>
+  <details>
+    <summary><h2>目前沒有收錄優惠的發卡機構</h2><span id="unlistedNote"></span></summary>
+    <p>官網無法自動讀取，其他公開平台也沒有查到可核對的優惠，請直接到官網查詢。</p>
+    <ul id="unlisted"></ul>
+  </details>
+  <p class="fine">實際條件、名額與上限以銀行官網公告為準。本站與各銀行無隸屬關係。謹慎理財，信用至上。</p>
+</div></footer>
+<noscript><p class="wrap">此網站需要啟用 JavaScript 才能篩選優惠。</p></noscript>
+<script src="data/offers.js?v=5ad3c8222b"></script>
+<script>
+// 圖示：全部自行繪製的彩色圖示。{red} 這類記號代表漸層填色，{hi} 是亮面。
+(function () {
+  var COLORS = {
+    red: ["#ff9a8b", "#f0384f"], orange: ["#ffc46b", "#ff7a1f"], yellow: ["#ffe98a", "#ffb400"], green: ["#8ff0b0", "#14a86b"],
+    teal: ["#7ff0e2", "#0fa3a8"], sky: ["#c4f0ff", "#4db8ff"], blue: ["#7cc0ff", "#2563eb"], purple: ["#c9a8ff", "#7a3ff2"],
+    pink: ["#ffb3d6", "#f0408f"], wood: ["#e0a878", "#a4602f"], dark: ["#6b74a8", "#2c3163"], white: ["#ffffff", "#dbe6ff"], gold: ["#fff0a8", "#e6a31a"]
+  };
+  var defs = Object.keys(COLORS).map(function (k) {
+    return '<linearGradient id="g-' + k + '" x1=".15" y1="0" x2=".85" y2="1"><stop stop-color="' + COLORS[k][0] + '"/><stop offset="1" stop-color="' + COLORS[k][1] + '"/></linearGradient>';
+  }).join("");
+  // 果凍圖示：整個圖形共用一道漸層，由左上到右下三段色
+  var JELLY = {
+    sunset: ["#ffdc52", "#ff8a4a", "#ff4a9c"], teal: ["#52ffc4", "#1fc6d0", "#2f7bff"], violet: ["#42d4ff", "#7079ff", "#c43cff"],
+    azure: ["#36eeff", "#2f8fff", "#5a38ff"], lime: ["#c9fb4e", "#4fd26b", "#0f9f9b"], rose: ["#ffb3dc", "#ff5cae", "#a946ff"]
+  };
+  defs += Object.keys(JELLY).map(function (k) {
+    var c = JELLY[k];
+    return '<linearGradient id="j-' + k + '" gradientUnits="userSpaceOnUse" x1="14" y1="4" x2="32" y2="44"><stop stop-color="' + c[0] + '"/><stop offset=".5" stop-color="' + c[1] + '"/><stop offset="1" stop-color="' + c[2] + '"/></linearGradient>';
+  }).join("") +
+    // 邊緣內側的柔光，做出半透明的厚度
+    '<filter id="j-rim" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feComponentTransfer in="SourceAlpha"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer><feGaussianBlur stdDeviation="1.7"/><feOffset dx="-1" dy="-1.4" result="e"/><feFlood flood-color="#fff" flood-opacity=".8"/><feComposite in2="e" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="r"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="r"/></feMerge></filter>';
+  // 不可用 display:none，否則部分瀏覽器會讀不到漸層
+  document.body.insertAdjacentHTML("afterbegin", '<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>' + defs + "</defs></svg>");
+
+  var RAW = {
+    // 通路（48×48）
+    food: '<path d="M27 15 39 3M32 17 44 7" stroke="#b56a35" stroke-width="2.8"/><path {white} d="M10 26a14 13 0 0 1 28 0z"/><circle {green} cx="17" cy="20" r="4"/><circle {orange} cx="26" cy="18" r="5"/><circle cx="26" cy="18" r="2" fill="#fff3c9"/><path {red} d="M4 24h40c0 9-5 14-12 16.500V42a2 2 0 0 1-2 2H18a2 2 0 0 1-2-2v-1.500C9 38 4 33 4 24z"/><path {hi} d="M9 28c1 4 3 7 7 8.500-2-2.500-3-5-3-8.500z"/><path d="M20 32h13" stroke="#ffe08a" stroke-width="2.600"/>',
+    delivery: '<rect {orange} x="3" y="9" width="19" height="17" rx="4"/><path d="M8 15h9" stroke="#fff" stroke-width="2.600"/><path {teal} d="M4 27h21l5-8v-7h8a2 2 0 0 1 0 4h-3l5 14a8 8 0 0 0-9 6H19a7 7 0 0 0-14 0H3v-5a4 4 0 0 1 1-4z"/><path {hi} d="M6 29h17l-1 2H6z"/><circle {dark} cx="12" cy="38" r="6"/><circle cx="12" cy="38" r="2.400" fill="#ffd45c"/><circle {dark} cx="39" cy="38" r="6"/><circle cx="39" cy="38" r="2.400" fill="#ffd45c"/><circle {yellow} cx="37" cy="21" r="2.500"/>',
+    stay: '<path {yellow} d="M36 3a7 7 0 1 0 8 9 6 6 0 0 1-8-9z"/><path {wood} d="M3 13a3 3 0 0 1 6 0v17h36v12a2 2 0 0 1-5 0v-3H8v3a2 2 0 0 1-5 0z"/><rect {white} x="10" y="20" width="13" height="10" rx="4"/><path {purple} d="M20 32v-6a6 6 0 0 1 6-6h11a8 8 0 0 1 8 8v4z"/><path {hi} d="M25 23h12a5 5 0 0 1 4 2H24z"/><path d="M9 33.500h36" stroke="#ffd9ec" stroke-width="3"/>',
+    travel: '<circle {yellow} cx="13" cy="14" r="9"/><path {blue} d="M43 5c-2-2-5-1-7 1l-7 7L11 9l-4 4 15 8-7 7-6-1-3 3 8 4 4 8 3-3-1-6 7-7 8 15 4-4-5-18 7-7c2-2 4-4 2-6z"/><path {hi} d="M41 7c-2-.500-3 1-5 3L18 28l1 1 19-18c2-2 3-3 3-4z"/><path {white} d="M27 45a5 5 0 0 1 1-9 7 7 0 0 1 12-1 5 5 0 0 1 3 10z"/>',
+    overseas: '<circle {blue} cx="22" cy="27" r="18"/><path {green} d="M9 15c5-3 10-2 12 1s-3 5-3 8-4 5-7 4-6-2-6.500-4S6 17 9 15zM26 26c4-2 9 0 13 3-1 6-5 11-10 13-3-2-1-6-3-9s-3-5 0-7z"/><path {hi} d="M9 20c2-5 6-8 11-9-3 2-7 5-9 10z"/><path {red} d="M36 2a10 10 0 0 1 10 10c0 7-10 16-10 16S26 19 26 12A10 10 0 0 1 36 2z"/><circle cx="36" cy="12" r="4" fill="#fff"/>',
+    shopping: '<path d="M16 18v-5a8 8 0 0 1 16 0v5" stroke="#8b4df5" stroke-width="3"/><path {pink} d="M8 15h32l3 25a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/><path {hi} d="M10.500 18h4L13 40H8z"/><circle cx="16" cy="20" r="1.800" fill="#fff"/><circle cx="32" cy="20" r="1.800" fill="#fff"/><circle {yellow} cx="37" cy="35" r="9"/><path d="m33.500 38.500 7-7" stroke="#b84a00" stroke-width="2.400"/><circle cx="34" cy="32" r="1.700" fill="#b84a00"/><circle cx="40" cy="38" r="1.700" fill="#b84a00"/>',
+    online: '<rect {purple} x="5" y="6" width="38" height="28" rx="5"/><rect {sky} x="9" y="10" width="30" height="20" rx="2"/><path d="M9 12a2 2 0 0 1 2-2h15L13 30h-2a2 2 0 0 1-2-2z" fill="#fff" opacity=".35"/><path {dark} d="M2 36h44v1a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z"/><path d="M19 38.500h10" stroke="#ffd45c" stroke-width="2.400"/><path {orange} d="m21 13 17 7-7 3-3 7.500z" stroke="#fff" stroke-width="1.600"/>',
+    grocery: '<path {sky} d="M27 9l3-5h7l3 5v14H27z"/><path d="M27 13h13v5H27z" fill="#2f80ed"/><path {red} d="M16 11c3-3 10-1 9 6l-2 7H12l-2-7c-1-7 4-8 6-6z"/><path d="M17 11c0-3 1-5 3-6" stroke="#8a5a2b" stroke-width="2.400"/><path {green} d="M20 8c1-3 4-4 7-3-1 3-4 4-7 3z"/><path {yellow} d="M3 21h42v5h-2l-3 14a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4L5 26H3z"/><path {hi} d="M3 21h42v2H3z"/><path d="M16 30v8M24 30v8M32 30v8" stroke="#c25e00" stroke-width="2.800"/>',
+    transport: '<path d="M29 25h3a3 3 0 0 1 3 3v6a3.500 3.500 0 0 0 7 0V17l-7-7" stroke="#3f4780" stroke-width="3"/><path {red} d="M6 9a5 5 0 0 1 5-5h14a5 5 0 0 1 5 5v31H6z"/><path {hi} d="M8 10a4 4 0 0 1 3-3v31H8z"/><rect {dark} x="3" y="39" width="30" height="5" rx="2"/><rect {sky} x="12" y="9" width="13" height="10" rx="2"/><path {yellow} d="M18.500 22c3.500 4.500 5.500 7 5.500 9.500a5.500 5.500 0 0 1-11 0c0-2.500 2-5 5.500-9.500z"/><circle {green} cx="42" cy="17" r="3"/>',
+    fun: '<path {purple} d="M9 7 38 3a3 3 0 0 1 3 3l1 9-36 4-1-8a4 4 0 0 1 4-4z"/><path d="m13 7 5 9M23 5.500l5 9M33 4l5 9" stroke="#fff" stroke-width="3" opacity=".75"/><path {orange} d="M4 18h40v7a4 4 0 0 0 0 8v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-7a4 4 0 0 0 0-8z"/><path {hi} d="M4 18h40v3H4z"/><path d="m24 22 2.700 5.700 6.300.800-4.600 4.300 1.200 6.200-5.600-3-5.600 3 1.200-6.200L15 28.500l6.300-.800z" fill="#fff6d6"/>',
+    beauty: '<path {red} d="M9 20V11l10-7v16z"/><rect {gold} x="7" y="19" width="14" height="8" rx="1"/><path {dark} d="M5 27h18v14a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3z"/><path {hi} d="M8 29h3v13H8z"/><path d="M31 13h8v6h-8z" fill="#bff5ee"/><rect {pink} x="29" y="5" width="12" height="9" rx="3"/><rect {teal} x="26" y="18" width="18" height="26" rx="6"/><path {hi} d="M29 23h3v16h-3z"/><path d="M36 26v10M31 31h10" stroke="#fff" stroke-width="3.200"/>',
+    pay: '<rect {dark} x="5" y="2" width="27" height="44" rx="6"/><rect {sky} x="8.500" y="7" width="20" height="33" rx="2.500"/><path d="M8.500 9.500A2.500 2.500 0 0 1 11 7h12L8.500 30z" fill="#fff" opacity=".35"/><circle {green} cx="18.500" cy="22" r="7.500"/><path d="m15 22 2.700 2.800L22.300 19.500" stroke="#fff" stroke-width="2.600"/><path d="M16 43h5" stroke="#c9d0f5" stroke-width="1.800"/><path d="M35 19a8 8 0 0 1 0 10" stroke="#ffb400" stroke-width="3"/><path d="M39 15a14 14 0 0 1 0 18" stroke="#ff7a1f" stroke-width="3"/><path d="M43 11a20 20 0 0 1 0 26" stroke="#f0408f" stroke-width="3"/>',
+    bills: '<path {sky} d="M7 6a3 3 0 0 1 3-3h25a3 3 0 0 1 3 3v39l-5-4-5.200 4-5.300-4-5.200 4-5.300-4-5 4z"/><path {orange} d="M7 6a3 3 0 0 1 3-3h25a3 3 0 0 1 3 3v6H7z"/><path d="M13 7.500h11" stroke="#fff" stroke-width="2.400"/><path d="M13 19h19M13 26h12M13 33h8" stroke="#2563eb" stroke-width="2.600"/><circle {green} cx="36" cy="32" r="10"/><path d="m31.500 32 3.300 3.500 5.700-6.500" stroke="#fff" stroke-width="3"/>',
+    other: '<rect {purple} x="6" y="22" width="36" height="23" rx="4"/><path {hi} d="M9 25h4v17H9z"/><rect {pink} x="3" y="14" width="42" height="11" rx="3.500"/><path {yellow} d="M20.500 14h7v31h-7z"/><path d="M24 14c-3-9-13-11-13-5 0 4 7 5 13 5 6 0 13-1 13-5 0-6-10-4-13 5z" stroke="#ff9d1f" stroke-width="3.200"/><circle {yellow} cx="24" cy="14" r="3"/>',
+    // 介面（24×24）
+    "i-pin": '<ellipse cx="12" cy="21" rx="6" ry="2" fill="#8fd3ff"/><path {red} d="M12 21.500S4.500 14.500 4.500 8.800a7.500 7.500 0 0 1 15 0c0 5.700-7.500 12.700-7.500 12.700z"/><circle cx="12" cy="9" r="3" fill="#fff"/>',
+    "i-card": '<rect {teal} x="2" y="4.500" width="20" height="15" rx="3.500"/><path d="M2 8.500h20v3.500H2z" fill="#0b4f6c"/><rect {yellow} x="5" y="14" width="5.500" height="3.500" rx="1"/><circle cx="17" cy="15.700" r="1.900" fill="#fff"/>',
+    "i-heart": '<path {red} d="M12 21C5 15.800 2.500 12.400 2.500 8.700 2.500 5.700 4.800 3.500 7.500 3.500c1.900 0 3.500 1 4.500 2.700 1-1.700 2.600-2.700 4.500-2.700 2.700 0 5 2.200 5 5.200 0 3.700-2.500 7.100-9.500 12.300z"/>',
+    "i-like": '<path d="M12 20.500C5.500 15.600 3 12.300 3 8.800 3 6 5.100 4 7.600 4 9.500 4 11.100 5.100 12 6.800 12.900 5.100 14.500 4 16.400 4 18.900 4 21 6 21 8.800c0 3.500-2.500 6.800-9 11.700z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    "i-wallet": '<path {green} d="M6 7l10-5 3 5z"/><path {orange} d="M3 8.500A2.500 2.500 0 0 1 5.500 6H19a2 2 0 0 1 2 2v11a2.500 2.500 0 0 1-2.500 2.500h-13A2.500 2.500 0 0 1 3 19z"/><path d="M15 11.500h7.500v5H15a2.500 2.500 0 0 1 0-5z" fill="#fff1cf"/><circle cx="16" cy="14" r="1.300" fill="#c2410c"/>',
+    "i-calc": '<rect {pink} x="4" y="2" width="16" height="20" rx="4"/><rect x="7" y="5" width="10" height="4.500" rx="1.200" fill="#fff"/><g fill="#fff"><circle cx="8.300" cy="13" r="1.300"/><circle cx="12" cy="13" r="1.300"/><circle cx="8.300" cy="17.500" r="1.300"/><circle cx="12" cy="17.500" r="1.300"/></g><rect x="14.500" y="11.700" width="2.800" height="7.100" rx="1.400" fill="#ffe27a"/>',
+    "i-search": '<path d="m16 16 5 5" stroke="#ff7a1f" stroke-width="4"/><circle {sky} cx="10.500" cy="10.500" r="7" stroke="#2563eb" stroke-width="2.400"/><path d="M7 10a4 4 0 0 1 3-3.300" stroke="#fff" stroke-width="1.800"/>',
+    "i-pen": '<path d="M12.500 21h8" stroke="#2f80ed" stroke-width="2.200"/><path {orange} d="M5 15 15 5l4 4L9 19z"/><path {pink} d="m15 5 1.500-1.500a1.800 1.800 0 0 1 2.500 0l1.500 1.500a1.800 1.800 0 0 1 0 2.500L19 9z"/><path d="m5 15-2 6 6-2z" fill="#6b3f1d"/>',
+    "i-bank": '<path {red} d="M2 9.500 12 3l10 6.500z"/><path {gold} d="M5 11h3.500v6.500H5zM10.300 11h3.500v6.500h-3.500zM15.500 11H19v6.500h-3.500z"/><rect {blue} x="3" y="18" width="18" height="3.500" rx="1"/><circle cx="12" cy="7" r="1.200" fill="#fff"/>',
+    // 方向與感應符號，跟著按鈕的文字顏色
+    "i-next": '<path d="m9 6 6 6-6 6" stroke="currentColor"/>',
+    "i-prev": '<path d="m15 6-6 6 6 6" stroke="currentColor"/>',
+    "i-wave": '<path d="M7 9a5 5 0 0 1 0 6" stroke="#ffc42e"/><path d="M11 6.500a10 10 0 0 1 0 11" stroke="#ff8a3d"/><path d="M15 4a16 16 0 0 1 0 16" stroke="#ff5c93"/>',
+    chip: '<rect {gold} x="1" y="1" width="38" height="28" rx="6"/><path d="M1 11h12v8H1M39 11H27v8h12M13 1v28M27 1v28" stroke="#a86a08" stroke-width="1.500"/>'
+  };
+  // 通路方塊專用：[色系, 主體形狀, 白色細節, 亮面位置]
+  var TILE = {
+    food: ["sunset", '<path d="M7 24h34c0 8-4 13-10 15H17C11 37 7 32 7 24z"/><path d="M16 16c-3-3 3-5 0-9M24 16c-3-3 3-5 0-9M32 16c-3-3 3-5 0-9" fill="none" stroke-width="4"/>', "", "M12 28c.6 2.600 1.800 4.500 3.500 6"],
+    delivery: ["teal", '<rect x="5" y="9" width="16" height="13" rx="4"/><path d="M6 27h18l5-8v-8h6v5l5 14H6z"/><circle cx="13" cy="36" r="6"/><circle cx="37" cy="36" r="6"/>', '<circle cx="13" cy="36" r="2.200"/><circle cx="37" cy="36" r="2.200"/>', "M8.500 15a3 3 0 0 1 3-3"],
+    stay: ["violet", '<path d="M7 11v27M41 38v-6" fill="none" stroke-width="6"/><path d="M7 28h34v5H7z"/><path d="M21 28v-6a4 4 0 0 1 4-4h9a7 7 0 0 1 7 7v3z"/><circle cx="14" cy="21" r="4.500"/>', "", "M25 22.500a2 2 0 0 1 2-1.500h4"],
+    travel: ["azure", '<path d="M41 7c-2-2-5-1-7 1l-7 7-15-4-3 3 13 8-7 7-6-1-2 2 8 4 4 8 2-2-1-6 7-7 8 13 3-3-4-15 7-7c2-2 3-5 1-7z"/>', "", "M37 9.500c-1.500.500-3 2-5 4"],
+    overseas: ["lime", '<circle cx="24" cy="24" r="18"/>', '<path d="M6 24h36M24 6c8 7 8 29 0 36M24 6c-8 7-8 29 0 36" fill="none" stroke="#fff" stroke-width="2.400"/>', "M11 20c1.200-4 4-7 8-8.500"],
+    shopping: ["rose", '<path d="M10 17h28l3 21a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4z"/><path d="M16 17v-3a8 8 0 0 1 16 0v3" fill="none" stroke-width="4.500"/>', '<path d="M17 25a7 7 0 0 0 14 0" fill="none" stroke="#fff" stroke-width="3"/>', "M13.500 21.500 12 31"],
+    online: ["violet", '<rect x="8" y="8" width="32" height="23" rx="5"/><rect x="4" y="36" width="40" height="5" rx="2.500"/>', '<path d="m21 13 12 6-5.500 2-2.500 5.500z" stroke="#fff" stroke-width="1.500"/>', "M11.500 16v-1a3.500 3.500 0 0 1 3.500-3.500"],
+    grocery: ["lime", '<path d="M5 9h5l5 20h21" fill="none" stroke-width="5"/><path d="M13 15h28l-4 14H16z"/><circle cx="19" cy="38" r="4"/><circle cx="34" cy="38" r="4"/>', '<path d="M23 19.500v5M30 19.500v5" fill="none" stroke="#fff" stroke-width="3"/>', "M16 18.500h2.500"],
+    transport: ["sunset", '<path d="M10 10a5 5 0 0 1 5-5h9a5 5 0 0 1 5 5v31H10z"/><path d="M6 42h27" fill="none" stroke-width="5"/><path d="M30 25h2a3 3 0 0 1 3 3v5a3.500 3.500 0 0 0 7 0V18l-6-6" fill="none" stroke-width="4"/>', '<path d="M19.500 19c3 4 5 6.500 5 9a5 5 0 0 1-10 0c0-2.500 2-5 5-9z"/>', "M13 14v-2.500A3.500 3.500 0 0 1 16.500 8"],
+    fun: ["rose", '<path d="M7 13h34a2 2 0 0 1 2 2v5a4.500 4.500 0 0 0 0 9v5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-5a4.500 4.500 0 0 0 0-9v-5a2 2 0 0 1 2-2z" transform="rotate(-10 24 24)"/>', '<path d="m24 16.500 2.400 4.900 5.400.800-3.900 3.800.900 5.400-4.800-2.600-4.800 2.600.900-5.400-3.900-3.800 5.400-.800z" stroke="#fff" stroke-width="1.500" transform="rotate(-10 24 24)"/>', "M8.500 20.500 14 19.300"],
+    beauty: ["sunset", '<path d="M24 41S6 30 6 18a9.500 9.500 0 0 1 18-4 9.500 9.500 0 0 1 18 4c0 12-18 23-18 23z"/>', '<path d="M24 19v11M18.500 24.500h11" fill="none" stroke="#fff" stroke-width="4"/>', "M10.500 18a6 6 0 0 1 4.500-5.500"],
+    pay: ["azure", '<rect x="11" y="5" width="26" height="38" rx="7"/>', '<path d="M19 21a7 7 0 0 1 0 8M24 18a13 13 0 0 1 0 14M29 15a19 19 0 0 1 0 20" fill="none" stroke="#fff" stroke-width="2.800"/>', "M14.500 14v-2A3.500 3.500 0 0 1 18 8.500"],
+    bills: ["teal", '<path d="M9 9a4 4 0 0 1 4-4h22a4 4 0 0 1 4 4v33l-5-3.500-5 3.500-5-3.500-5 3.500-5-3.500L9 42z"/>', '<path d="M17 17h14M17 24h14M17 31h8" fill="none" stroke="#fff" stroke-width="3"/>', "M12 13v-2a3 3 0 0 1 3-3"],
+    other: ["violet", '<rect x="8" y="23" width="32" height="19" rx="4"/><rect x="5" y="15" width="38" height="8" rx="3"/><path d="M24 15c-3-8-12-10-12-4.500 0 4 7 4.500 12 4.500 5 0 12-.500 12-4.500C36 5 27 7 24 15z" fill="none" stroke-width="4"/>', '<path d="M24 17v24" fill="none" stroke="#fff" stroke-width="4.500"/>', "M12 28v4"]
+  };
+  window.ICONS = {}; window.TILE_TONE = {};
+  Object.keys(TILE).forEach(function (k) {
+    var t = TILE[k], c = "url(#j-" + t[0] + ")";
+    window.TILE_TONE[k] = t[0];
+    window.ICONS["j-" + k] = '<g filter="url(#j-rim)" fill="' + c + '" stroke="' + c + '" stroke-width="2.500">' + t[1] + '</g><g fill="#fff" opacity=".88">' + t[2] +
+      '</g><path d="' + t[3] + '" stroke="#fff" stroke-width="2.600" opacity=".85"/>';
+  });
+  Object.keys(RAW).forEach(function (k) {
+    window.ICONS[k] = RAW[k].replace(/\{(\w+)\}/g, function (_, c) { return c === "hi" ? 'fill="#fff" opacity=".38"' : 'fill="url(#g-' + c + ')"'; });
+  });
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  var D = window.OFFER_DATA, main = document.getElementById("main");
+  if (!D) { main.textContent = "優惠資料載入失敗，請重新整理頁面。"; return; }
+
+  // ---------- 工具 ----------
+  function h(tag, attrs) {
+    var e = document.createElement(tag), kids = [].slice.call(arguments, 2);
+    Object.keys(attrs || {}).forEach(function (k) {
+      var v = attrs[k];
+      if (v == null || v === false) return;
+      if (k.slice(0, 2) === "on") e.addEventListener(k.slice(2), v);
+      else if (k === "value") e.value = v;
+      else e.setAttribute(k, v === true ? "" : v);
+    });
+    (function add(list) {
+      list.forEach(function (c) {
+        if (Array.isArray(c)) add(c);
+        else if (c != null && c !== false) e.append(c);
+      });
+    })(kids);
+    return e;
+  }
+  function names(list) { var m = {}; list.forEach(function (x) { m[x.id] = x.name; }); return m; }
+  // 發卡銀行分組，組內依此順序排列；沒列到的新機構歸在最後一組
+  var BANK_GROUPS = [
+    ["公股銀行", "bot land tcb first hncb chb mega tbb"],
+    ["民營銀行", "ctbc cathay esun taishin fubon sinopac yuanta kgi skbank ubot feib scsb sunny tcbb bok entie cota hwatai"],
+    ["外商與其他發卡機構", "hsbc dbs sc amex rakuten"]
+  ].map(function (g) { return { name: g[0], ids: g[1].split(" "), banks: [] }; });
+  D.banks.forEach(function (b) {
+    (BANK_GROUPS.filter(function (g) { return g.ids.indexOf(b.id) >= 0; })[0] || BANK_GROUPS[BANK_GROUPS.length - 1]).banks.push(b);
+  });
+  BANK_GROUPS.forEach(function (g) {
+    function at(b) { var i = g.ids.indexOf(b.id); return i < 0 ? 99 : i; }
+    g.banks.sort(function (a, b) { return at(a) - at(b); });
+  });
+  D.banks = [].concat.apply([], BANK_GROUPS.map(function (g) { return g.banks; }));
+  var N = { cat: names(D.categories), bank: names(D.banks), level: names(D.levels), net: names(D.networks), pay: names(D.pays), reward: names(D.rewards) };
+  // 以台灣日期為準
+  var today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  function days(iso) { return Math.round((Date.parse(iso) - Date.parse(today)) / 864e5); }
+  function md(iso) { return iso.replace(/-/g, "/"); }
+  function num(n) { return Math.round(n).toLocaleString("zh-TW"); }
+  var OFFERS = D.offers.filter(function (o) { return !o.end || o.end >= today; });
+  function active(o) { return !o.start || o.start <= today; }
+
+  // ---------- 卡包（只存在這台裝置） ----------
+  var KEY = "cardWallet.v1", wallet = [];
+  try { wallet = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { /* 無法使用時只在本次瀏覽有效 */ }
+  if (!Array.isArray(wallet)) wallet = [];
+  wallet = wallet.filter(function (w) { return w && N.bank[w.bank] && (w.kind === "card" ? cardName(w.bank, w.id) : N.level[w.id]); });
+  function cardName(bank, id) { var c = (D.cards[bank] || []).filter(function (x) { return x.id === id; })[0]; return c && c.name; }
+  function wName(w) { return N.bank[w.bank] + " " + (w.kind === "card" ? cardName(w.bank, w.id) : N.level[w.id]); }
+  function has(b, k, id) { return wallet.some(function (w) { return w.bank === b && w.kind === k && w.id === id; }); }
+  function toggle(b, k, id) {
+    if (has(b, k, id)) wallet = wallet.filter(function (w) { return !(w.bank === b && w.kind === k && w.id === id); });
+    else wallet.push({ bank: b, kind: k, id: id });
+    try { localStorage.setItem(KEY, JSON.stringify(wallet)); } catch (e) { /* 同上 */ }
+    badge();
+  }
+  function badge() { var e = document.getElementById("walletCount"); e.textContent = wallet.length; e.hidden = !wallet.length; }
+
+  // ---------- 收藏（只存在這台裝置） ----------
+  // 一併記下名稱與期限，優惠下架後仍能告訴使用者少了哪一筆
+  var SAVE_KEY = "savedOffers.v1", saved = [];
+  try { saved = JSON.parse(localStorage.getItem(SAVE_KEY)) || []; } catch (e) { /* 同上 */ }
+  if (!Array.isArray(saved)) saved = [];
+  saved = saved.filter(function (x) { return x && typeof x.id === "string" && typeof x.title === "string"; });
+  function isSaved(id) { return saved.some(function (x) { return x.id === id; }); }
+  function keep(list) {
+    saved = list;
+    try { localStorage.setItem(SAVE_KEY, JSON.stringify(saved)); } catch (e) { /* 同上 */ }
+    tally();
+  }
+  function tally() { var e = document.getElementById("savedCount"); e.textContent = saved.length; e.hidden = !saved.length; }
+  function heart(o, cls) {
+    var e = h("button", { type: "button", class: "heart" + (cls ? " " + cls : ""), "data-save": o.id, "aria-label": "收藏：" + o.title, onclick: function () {
+      keep(isSaved(o.id) ? saved.filter(function (x) { return x.id !== o.id; }) : [{ id: o.id, title: o.title, bank: o.bank, end: o.end }].concat(saved));
+      // 同一筆優惠可能同時出現在好幾個地方
+      document.querySelectorAll("[data-save]").forEach(function (b) { if (b.dataset.save === o.id) b.setAttribute("aria-pressed", String(isSaved(o.id))); });
+    } }, icon("i-like"));
+    e.setAttribute("aria-pressed", String(isSaved(o.id))); return e;
+  }
+
+  // 回傳 "yes"（官網有提到）、"maybe"（官網未寫明，需確認）或 null（不適用）
+  function fit(o, w) {
+    if (o.bank !== w.bank || o.debit === "only") return null;
+    var lv = o.levels.filter(function (x) { return x !== "all"; });
+    if (w.kind === "card") {
+      if (o.cards.indexOf(w.id) >= 0) return "yes";
+      if (o.cards.length) return null;
+    } else {
+      if (lv.indexOf(w.id) >= 0) return "yes";
+      if (lv.length) return null;
+    }
+    return o.levels.indexOf("all") >= 0 ? "yes" : "maybe";
+  }
+  function walletFit(o) {
+    var best = null;
+    wallet.forEach(function (w) { var f = fit(o, w); if (f === "yes" || (f && !best)) best = f; });
+    return best;
+  }
+
+  // ---------- 版面元件 ----------
+  var NS = "http://www.w3.org/2000/svg";
+  function icon(name, cls) {
+    var e = document.createElementNS(NS, "svg"), ui = name.slice(0, 2) === "i-";
+    e.setAttribute("viewBox", name === "chip" ? "0 0 40 30" : ui ? "0 0 24 24" : "0 0 48 48");
+    e.setAttribute("class", (ui ? "ui" : name === "chip" ? "chipicon" : name.slice(0, 2) === "j-" ? "jelly" : "duo c-" + name) + (cls ? " " + cls : "")); e.setAttribute("aria-hidden", "true");
+    e.innerHTML = window.ICONS[name]; return e;
+  }
+  // 銀行標誌；缺檔時退回通用銀行圖示
+  function bankLogo(id) {
+    var e = h("img", { class: "blogo", src: "logos/" + id + ".webp", alt: "", width: 24, height: 24, loading: "lazy", onerror: function () { e.replaceWith(icon("i-bank")); } });
+    return e;
+  }
+  function pill(text, href, light) { return h("a", { class: "pill" + (light ? " light" : ""), href: href }, text, icon("i-next", "arrow")); }
+  function hero(title, sub, opt) {
+    opt = opt || {};
+    return h("div", { class: "hero" + (opt.big ? " big" : "") + (opt.side ? " split" : "") }, h("div", { class: "flow", "aria-hidden": "true" }, Array.from({ length: Math.ceil(Math.max(screen.width, innerWidth) / 46) }, function (_, i) { return h("i", { style: "--i:" + i }); })), h("div", { class: "wrap" },
+      h("div", {}, h("h1", {}, title), h("p", { class: "lead" }, sub), opt.extra), opt.side || h("div", { class: "deco", "aria-hidden": "true" }, icon(opt.icon))));
+  }
+  // ---------- 首頁促銷 banner ----------
+  // 各通路挑一檔標示優惠幅度最大的進行中活動，有卡面圖的優先，銀行不重複；剩不到 3 天、額滿或限特定品項的不放
+  function picks() {
+    var used = {}, out = [];
+    ["food", "stay", "overseas", "shopping", "transport", "online", "grocery", "fun"].forEach(function (c) {
+      var o = OFFERS.filter(function (x) {
+        return !x.by && x.rate && x.rateText && x.end && days(x.end) >= 3 && active(x) && x.debit !== "only" && x.cats.indexOf(c) >= 0 &&
+          !used[x.bank] && x.title.length <= 34 && !/額滿|訂閱|套餐|第二|第2|試用|指定國家/.test(x.title + x.summary);
+      }).sort(function (a, b) { return !!artOf(b) - !!artOf(a) || b.rate - a.rate || a.end.localeCompare(b.end); })[0];
+      if (o && out.length < 6) { used[o.bank] = 1; out.push({ o: o, cat: c }); }
+    });
+    return out;
+  }
+  // 官網公開的卡面圖（檔名、卡名、國際組織），只作示意。活動有指定卡片、層級，或國際組織不符時不使用，以免誤會適用卡別
+  var CARD_ART = { esun: [["esun", "玉山 Unicard", "visa"]], yuanta: [["yuanta", "元大鑽金智富卡", "visa"]], mega: [["mega", "兆豐世界卡", "mastercard"]],
+    taishin: [["taishin", "台新卓富無限卡", "visa"]], ubot: [["ubot", "聯邦賴點卡", "visa"], ["ubot-jcb", "聯邦吉鶴卡", "jcb"]], cathay: [["cathay", "國泰 CUBE 卡", "visa"]],
+    tcb: [["tcb", "合庫御璽商旅卡", "visa"]], kgi: [["kgi", "凱基現金回饋卡", "mastercard"]], tbb: [["tbb", "臺灣企銀永續生活悠遊鈦金卡", "mastercard"]],
+    land: [["land", "土銀 JCB 極緻卡", "jcb"]], hsbc: [["hsbc", "滙豐現金回饋御璽卡", "visa"]], chb: [["chb", "彰銀 My購卡", "mastercard"]],
+    amex: [["amex", "美國運通簽帳白金卡", "amex"]], sinopac: [["sinopac", "永豐 DAWHO 卡", "visa"]] };
+  function artOf(o) {
+    if (o.cards.length || o.levels.some(function (l) { return l !== "all"; })) return null;
+    return (CARD_ART[o.bank] || []).filter(function (a) { return !o.networks.length || o.networks.indexOf(a[2]) >= 0; })[0] || null;
+  }
+  // 沒有合適卡面圖時，用一張玻璃卡代替
+  function glass(o) { return h("div", { class: "glasscard", "aria-hidden": "true" }, icon("chip"), icon("i-wave", "wave"), h("span", {}, N.bank[o.bank])); }
+  function promo() {
+    var list = picks(), at = 0, timer;
+    if (!list.length) return null;
+    var slides = list.map(function (x, i) {
+      var o = x.o, a = artOf(o), note = a && h("small", { class: "ad-note" }, "卡面示意：" + a[1] + "，來源：" + N.bank[o.bank] + "官網。適用卡別見官網");
+      var pic = a ? h("img", { class: a[0] === "taishin" ? "tall" : null, src: "cards/" + a[0] + ".webp", alt: a[1] + "卡面", onerror: function () { pic.replaceWith(glass(o)); note.remove(); } }) : glass(o);
+      return h("a", { class: "slide-ad tone" + i % 3, href: o.url, rel: "noopener noreferrer", "aria-haspopup": "dialog", onclick: popup(o) },
+        h("b", { class: "ad-bank" }, N.bank[o.bank]),
+        h("span", { class: "ad-end" }, "至 " + md(o.end) + (o.register ? "，需登錄" : "")),
+        h("div", { class: "ad-card" }, pic),
+        h("div", { class: "ad-info" }, h("div", { class: "ad-rate" }, h("strong", {}, o.rateText), h("small", {}, "官網標示最高優惠")),
+          h("p", {}, o.title), o.summary && h("small", { class: "ad-sum" }, o.summary)),
+        h("div", { class: "ad-base" }, h("span", { class: "ad-cat" }, icon(x.cat), N.cat[x.cat]), note, h("span", { class: "ad-more" }, "前往了解")));
+    });
+    var dots = list.map(function (x, i) { return h("button", { type: "button", class: "dot", "aria-label": "第 " + (i + 1) + " 檔：" + N.cat[x.cat], onclick: function () { start(); go(i); } }); });
+    var box = h("section", { class: "promo", "aria-label": "精選促銷" }, h("div", { class: "stage" }, slides), slides.length > 1 && [step("上一檔", -1, "i-prev"), step("下一檔", 1, "i-next")], h("div", { class: "ctrl" }, dots));
+    function step(label, d, pic) {
+      return h("button", { type: "button", class: "step " + (d < 0 ? "back" : "ahead"), "aria-label": label, onclick: function () { start(); go((at + d + slides.length) % slides.length); } }, icon(pic));
+    }
+    function go(i) {
+      at = i;
+      slides.forEach(function (e, j) { e.classList.toggle("on", j === i); });
+      dots.forEach(function (e, j) { if (j === i) e.setAttribute("aria-current", "true"); else e.removeAttribute("aria-current"); });
+    }
+    // 一直自動輪播；手動換頁後重新計時。滑鼠停在卡片上、用鍵盤操作或開著活動視窗時先不換
+    var still = slides.length < 2 || matchMedia("(prefers-reduced-motion:reduce)").matches, mouse = matchMedia("(hover:hover)").matches;
+    function start() {
+      clearInterval(timer);
+      if (still) return;
+      timer = setInterval(function () {
+        if (!box.isConnected) return clearInterval(timer);
+        if (!(mouse && box.matches(":hover")) && !box.querySelector(":focus-visible") && !document.querySelector("dialog[open]")) go((at + 1) % slides.length);
+      }, 5000);
+    }
+    // 手機左右滑動換下一檔
+    var x0 = null;
+    box.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener("touchend", function (e) {
+      var dx = e.changedTouches[0].clientX - x0;
+      if (x0 != null && Math.abs(dx) > 40) { start(); go((at + (dx < 0 ? 1 : slides.length - 1)) % slides.length); }
+      x0 = null;
+    });
+    go(0); start();
+    return box;
+  }
+  function show(top) {
+    var items = [].slice.call(arguments, 1).filter(Boolean), sheet = items.filter(function (x) { return x.classList.contains("sheet"); });
+    main.replaceChildren.apply(main, [top, h("div", { class: "wrap page" }, items.filter(function (x) { return sheet.indexOf(x) < 0; }))].concat(sheet));
+  }
+
+  // ---------- 適用卡別 ----------
+  function cardText(o) {
+    var who = [];
+    o.cards.forEach(function (c) { who.push(cardName(o.bank, c)); });
+    o.levels.forEach(function (l) { who.push(N.level[l]); });
+    var card = who.length ? who.join("、") : "層級未註明，請見官網";
+    if (o.networks.length) card += "（" + o.networks.map(function (n) { return N.net[n]; }).join("、") + "）";
+    if (o.debit === "only") card = "簽帳金融卡";
+    else if (o.debit === "ok") card += "，含簽帳金融卡";
+    return card;
+  }
+  // ---------- 活動視窗 ----------
+  // 「前往了解」在本站彈出整理好的內容；用 Ctrl／Cmd 點或新分頁開啟時，連結仍通往官網
+  function popup(o) {
+    return function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+      e.preventDefault(); openOffer(o);
+    };
+  }
+  function openOffer(o) {
+    var left = o.end ? days(o.end) : null, art = !o.img && artOf(o);
+    var pic = o.img ? h("img", { src: o.img.src, width: o.img.w, height: o.img.h, alt: "" }) : art ? h("img", { class: "card", src: "cards/" + art[0] + ".webp", alt: art[1] + "卡面示意" }) : null;
+    var frame = pic && h("div", { class: "pop-pic" }, pic);
+    if (pic) pic.addEventListener("error", function () { frame.remove(); });
+    function line(name, value) { return value && [h("dt", {}, name), h("dd", {}, value)]; }
+    dialog(frame, function (close) { return [
+          h("p", { class: "pop-bank" }, N.bank[o.bank], left != null && left <= 7 && h("span", { class: "due " + (left ? "soon" : "now") }, left ? "剩 " + left + " 天" : "今天截止")),
+          h("h2", { id: "popTitle", tabindex: "-1" }, o.title),
+          o.rateText && h("p", { class: "pop-rate" }, h("strong", {}, o.rateText), "標示最高優惠"),
+          o.summary && h("p", {}, o.summary),
+          h("dl", {},
+            line("活動期間", o.end ? (o.start ? md(o.start) + " 至 " : "至 ") + md(o.end) : "請見官網"),
+            line("適用卡別", cardText(o)),
+            line("是否登錄", o.register ? "需要登錄" : "未註明，請見活動說明"),
+            line("標示上限", o.cap && num(o.cap)),
+            line("回饋方式", o.rewards.map(function (x) { return N.reward[x]; }).join("、")),
+            line("支付方式", o.pays.map(function (x) { return N.pay[x]; }).join("、")),
+            line("通路", o.cats.map(function (c) { return N.cat[c]; }).join("、"))),
+          h("p", { class: "pop-note" }, (o.img && o.img.stock ? "情境照片（Unsplash），非活動圖片。" : pic ? (art ? "卡面示意：" + art[1] + "，來源：" : "圖片來源：") + N.bank[o.bank] + "官網。" : "") + (o.by ? "出處：" + o.by + "。非官網資料。" : "") + "內容為本站整理，完整條件與名額以銀行公告為準。"),
+          h("div", { class: "pop-act" },
+            h("button", { type: "button", class: "btn", onclick: close }, "關閉"),
+            h("a", { href: o.url, target: "_blank", rel: "noopener noreferrer" }, (o.by ? "看原始出處" : "看官網完整條款") + "（另開分頁）"), heart(o))]; });
+  }
+  function dialog(frame, body) {
+    var down = null;
+    function close() { box.close(); }
+    var box = h("dialog", { class: "pop", "aria-labelledby": "popTitle",
+      onmousedown: function (e) { down = e.target; },
+      onclick: function (e) { if (e.target === box && down === box) close(); },
+      onclose: function () { box.remove(); document.documentElement.classList.remove("locked"); } },
+      h("div", { class: "pop-in" },
+        h("button", { type: "button", class: "pop-x", "aria-label": "關閉", onclick: close }, "✕"),
+        frame, h("div", { class: "pop-body" }, body(close))));
+    document.body.append(box); document.documentElement.classList.add("locked"); box.showModal();
+    box.querySelector("h2").focus({ preventScroll: true });
+  }
+
+  // ---------- 新發卡資訊 ----------
+  function freshFace(c) { return ((D.faces[c.bank] || {})[c.id] || {}).of ? "cards/pick/" + c.bank + "-" + c.id + ".webp" : null; }
+  function openFresh(c) {
+    var src = freshFace(c), nets = ((D.faces[c.bank] || {})[c.id] || {}).nets || [];
+    dialog(src && h("div", { class: "pop-pic" }, h("img", { class: "card", src: src, alt: c.card + "卡面示意", width: 168, height: 106 })), function (close) {
+      var add = h("button", { type: "button", class: "add", onclick: function () { toggle(c.bank, "card", c.id); paint(); } });
+      function paint() { var on = has(c.bank, "card", c.id); add.textContent = on ? "已加入" : "加入卡包"; add.setAttribute("aria-pressed", String(on)); }
+      paint();
+      return [
+        h("p", { class: "pop-bank" }, N.bank[c.bank]),
+        h("h2", { id: "popTitle", tabindex: "-1" }, c.card),
+        h("p", {}, c.short + "。"),
+        h("dl", {}, [[c.kind === "新發行" ? "上市時間" : "改版時間", month(c)], ["發卡組織", nets.map(function (n) { return N.net[n]; }).join("、") || "見官網"]].concat(c.facts).map(function (f) { return [h("dt", {}, f[0]), h("dd", {}, f[1])]; })),
+        h("p", { class: "pop-note" }, "上市時間出處：", h("a", { href: c.source, target: "_blank", rel: "noopener noreferrer" }, c.from), "。內容為本站整理，申辦條件與回饋以銀行官網為準。"),
+        h("div", { class: "pop-act" }, h("button", { type: "button", class: "btn", onclick: close }, "關閉"), add,
+          h("a", { href: c.url, target: "_blank", rel: "noopener noreferrer" }, "看官網卡片介紹（另開分頁）"))];
+    });
+  }
+  function month(c) { return c.month.slice(0, 4) + " 年 " + Number(c.month.slice(5)) + " 月"; }
+  function freshPanel() {
+    var list = D.fresh || [];
+    return list.length ? h("section", { class: "fresh", "aria-labelledby": "freshTitle" }, h("h2", { id: "freshTitle" }, "新發卡資訊"),
+      h("ul", {}, list.map(function (c) {
+        var src = freshFace(c);
+        return h("li", {}, h("button", { type: "button", "aria-haspopup": "dialog", onclick: function () { openFresh(c); } },
+          src ? h("img", { src: src, alt: "", width: 84, height: 53 }) : h("i", { class: "mini" }),
+          h("span", {}, h("small", {}, N.bank[c.bank] + "・" + c.month.replace("-", "/") + (c.kind === "新發行" ? "" : " " + c.kind)), h("b", {}, c.card), h("small", {}, c.short))));
+      }))) : null;
+  }
+
+  // ---------- 優惠列 ----------
+  function row(o, extra) {
+    var left = o.end ? days(o.end) : null, card = cardText(o);
+    var big = extra ? extra.big : o.rateText, due = !active(o) ? [md(o.start) + " 開始", "off"] : !o.end ? ["期限見官網", "off"] : left ? ["剩 " + left + " 天", left <= 7 ? "soon" : ""] : ["今天截止", "now"];
+    // 最左邊先看到活動照片與回饋；沒有照片的放通路圖示
+    var wide = o.img && (o.img.plain || o.img.w / o.img.h > 2.1);
+    var rate = big && h("div", { class: "rate" + (big.length > 6 ? " long" : "") }, h("strong", {}, big), h("small", {}, extra ? extra.small : "標示最高"));
+    var pic = o.img && h("img", { src: o.img.src, width: o.img.w, height: o.img.h, alt: "", title: o.img.stock ? "情境照片" : null, loading: "lazy", decoding: "async", onerror: function () { pic.replaceWith(rate ? "" : icon(o.cats[0] || "other")); gain.className = "gain" + (rate ? "" : " none"); } });
+    var gain = h("div", { class: "gain" + (o.img ? " photo" + (o.img.plain ? " plain" : wide ? " wide" : "") : rate ? "" : " none"), style: wide && !o.img.plain ? "--pic:url(" + o.img.src + ")" : null }, pic || (!rate && icon(o.cats[0] || "other")), rate);
+    return h("li", { class: "offer" + (left === 0 && active(o) ? " today" : "") },
+      gain,
+      h("div", { class: "body" },
+        h("p", { class: "who" }, h("b", {}, bankLogo(o.bank), N.bank[o.bank]), h("span", {}, card)),
+        h("h3", {}, h("a", { href: o.url, target: "_blank", rel: "noopener noreferrer" }, o.title)),
+        o.summary && h("p", { class: "sum" }, o.summary),
+        h("div", { class: "meta" },
+          o.cats.map(function (c) { return h("span", { class: "tag" }, N.cat[c]); }),
+          o.register && h("span", { class: "reg" }, icon("i-pen"), "需登錄"),
+          extra && extra.note && h("span", {}, extra.note),
+          o.by && h("span", { class: "by" }, "出處：" + o.by + "。非官網資料，請以銀行公告為準"))),
+      h("div", { class: "side" },
+        h("div", { class: "end" }, h("strong", { class: "due " + due[1] }, due[0]), o.end && h("span", {}, "至 " + md(o.end)), heart(o))));
+  }
+  function list(items, empty) {
+    var box = h("div"), shown = 0, ul = h("ul", { class: "list" });
+    if (!items.length) return h("div", { class: "empty" }, empty || "沒有符合的優惠。");
+    var btn = h("button", { class: "chip more", type: "button", onclick: more });
+    function more() {
+      items.slice(shown, shown + 30).forEach(function (x) { ul.append(x.offer ? row(x.offer, x) : row(x)); });
+      shown += 30; btn.hidden = shown >= items.length;
+      btn.textContent = "再看 " + Math.min(30, items.length - shown) + " 筆";
+    }
+    more(); box.append(ul, btn); return box;
+  }
+
+  // ---------- 篩選 ----------
+  // 活動沒寫明是哪張卡、哪個層級
+  function unnamed(o) { return !o.cards.length && !o.levels.some(function (l) { return l !== "all"; }); }
+  var GROUPS = [
+    ["bank", "發卡銀行", D.banks, function (o) { return [o.bank]; }],
+    ["level", "卡片層級", D.levels.concat([{ id: "none", name: "未註明" }]), function (o) { return o.levels.length ? o.levels : ["none"]; }],
+    ["card", "卡片", null, function (o) { return o.cards.length ? o.cards.map(function (c) { return o.bank + "." + c; }) : unnamed(o) ? ["none"] : []; }],
+    ["net", "國際組織", D.networks, function (o) { return o.networks; }],
+    ["reg", "是否需登錄", [{ id: "yes", name: "需登錄" }, { id: "no", name: "免登錄／未註明" }], function (o) { return [o.register ? "yes" : "no"]; }],
+    ["when", "有效期限", [{ id: "d7", name: "7 天內截止" }, { id: "d30", name: "30 天內截止" }, { id: "now", name: "進行中" }, { id: "next", name: "即將開始" }],
+      function (o) {
+        if (!active(o)) return ["next"];
+        var r = ["now"], n = o.end ? days(o.end) : 999;
+        if (n <= 7) r.push("d7"); if (n <= 30) r.push("d30"); return r;
+      }],
+    ["reward", "回饋類型", D.rewards, function (o) { return o.rewards; }],
+    ["pay", "支付方式", D.pays, function (o) { return o.pays; }],
+    ["debit", "卡片種類", [{ id: "yes", name: "簽帳金融卡可用" }], function (o) { return o.debit ? ["yes"] : []; }],
+    ["cat", "通路", D.categories, function (o) { return o.cats; }]
+  ];
+  // 日期欄輸入到一半會出現 0002 年這類值，視為未填
+  function isDay(v) { return /^20\d\d-\d\d-\d\d$/.test(v || "") && !isNaN(Date.parse(v)) ? v : ""; }
+  function parse() {
+    var raw = location.hash.slice(1), i = raw.indexOf("?"), s = { tab: i < 0 ? raw : raw.slice(0, i), q: "", sort: "" };
+    var p = new URLSearchParams(i < 0 ? "" : raw.slice(i + 1));
+    GROUPS.forEach(function (g) { s[g[0]] = (p.get(g[0]) || "").split(",").filter(Boolean); });
+    s.q = p.get("q") || ""; s.sort = p.get("sort") || "end";
+    s.from = isDay(p.get("from")); s.to = isDay(p.get("to"));
+    if (["where", "cards", "wallet", "saved", "calc"].indexOf(s.tab) < 0) s.tab = "where";
+    return s;
+  }
+  function save(s) {
+    var p = new URLSearchParams();
+    GROUPS.forEach(function (g) { if (s[g[0]].length) p.set(g[0], s[g[0]].join(",")); });
+    if (s.q) p.set("q", s.q); if (s.sort !== "end") p.set("sort", s.sort);
+    if (s.from) p.set("from", s.from); if (s.to) p.set("to", s.to);
+    var q = p.toString(); history.replaceState(null, "", "#" + s.tab + (q ? "?" + q : ""));
+  }
+  function matches(s, skip) {
+    var words = s.q.toLowerCase().split(/\s+/).filter(Boolean);
+    return OFFERS.filter(function (o) {
+      // 活動期間和所選日期有重疊就列出；期限未註明的也保留
+      if ((s.from && o.end && o.end < s.from) || (s.to && o.start && o.start > s.to)) return false;
+      var text = (o.title + " " + o.summary + " " + N.bank[o.bank]).toLowerCase();
+      return words.every(function (w) { return text.indexOf(w) >= 0; }) && GROUPS.every(function (g) {
+        var want = s[g[0]]; if (!want.length || g[0] === skip) return true;
+        return g[3](o).some(function (v) { return want.indexOf(v) >= 0; });
+      });
+    });
+  }
+  function sorter(kind) {
+    return function (a, b) {
+      if (kind === "rate") return (b.rate || 0) - (a.rate || 0);
+      if (kind === "new") return a.added < b.added ? 1 : a.added > b.added ? -1 : (b.start || "").localeCompare(a.start || "");
+      return (a.end || "9999").localeCompare(b.end || "9999");
+    };
+  }
+  function flip(arr, v) { var i = arr.indexOf(v); if (i < 0) arr.push(v); else arr.splice(i, 1); }
+
+  // 一週內截止、有標示優惠幅度的活動，最多 12 檔，每家銀行最多 3 檔，有官網 banner 的優先
+  function soonest() {
+    // 橫幅比例接近版面的最優先，太扁或方形的其次，白底商標再其次，沒有圖的最後
+    function shape(o) { var r = o.img ? o.img.w / o.img.h : 0; return !r || o.img.stock ? 0 : o.img.plain ? 1 : r >= 1.4 && r <= 2.6 ? 3 : 2; }
+    var used = {}, items = OFFERS.filter(function (o) {
+      return !o.by && o.rateText && o.end && active(o) && days(o.end) <= 7 && o.debit !== "only" && !/額滿|訂閱|試用/.test(o.title + o.summary);
+    }).sort(function (a, b) { return shape(b) - shape(a) || a.end.localeCompare(b.end) || b.rate - a.rate; }).filter(function (o) { return (used[o.bank] = (used[o.bank] || 0) + 1) <= 3; });
+    // 前幾檔的銀行與通路不重複，其餘依序接在後面
+    var seen = {}, head = items.filter(function (o) { return !seen[o.bank] && !seen[o.cats[0]] && (seen[o.bank] = seen[o.cats[0]] = 1); });
+    items = head.concat(items.filter(function (o) { return head.indexOf(o) < 0; })).sort(function (a, b) { return shape(b) - shape(a); }).slice(0, 12);
+    if (!items.length) return h("div");
+    var track = h("div", { class: "feats", onscroll: function () { if (aim !== null) settle(200); ends(); } }, items.map(function (o, i) {
+      var left = days(o.end), pic = o.img && h("img", { src: o.img.src, width: o.img.w, height: o.img.h, alt: "", onerror: function () { pic.closest(".scene").classList.remove("shot"); pic.replaceWith(icon(o.cats[0])); credit.remove(); } });
+      var credit = pic && h("small", { class: "credit" }, o.img.stock ? "情境照片：Unsplash" : "圖片來源：" + N.bank[o.bank] + "官網");
+      return h("div", { class: "slot" }, h("a", { class: "feat scene" + i % 3, href: o.url, rel: "noopener noreferrer", "aria-haspopup": "dialog", onclick: popup(o) },
+        h("div", { class: "scene" + (pic ? " shot" : ""), style: pic ? "--pic:url(" + o.img.src + ")" : null }, pic || icon(o.cats[0]), h("span", { class: "left due " + (left ? "soon" : "now") }, left ? "剩 " + left + " 天" : "今天截止")),
+        h("div", { class: "feat-body" }, h("h3", {}, o.title), h("p", { class: "sum" }, o.summary), credit,
+          h("div", { class: "feat-foot" }, h("strong", {}, o.rateText), h("span", {}, N.bank[o.bank], h("small", {}, "至 " + md(o.end))), h("em", { class: "learn" }, "前往了解")))), heart(o, "float"));
+    }));
+    function step(label, d, pic) {
+      return h("button", { type: "button", class: "step " + (d < 0 ? "back" : "ahead"), "aria-label": label, onclick: function () {
+        toPage((aim === null ? now : aim) + d);
+      } }, icon(pic));
+    }
+    // aim 是正要滑去的頁，滑動停下後清掉；連按時從它往下算，不會少翻頁
+    var now = 0, pages = 1, aim = null, rest;
+    function settle(ms) { clearTimeout(rest); rest = setTimeout(function () { aim = null; ends(); }, ms); }
+    function toPage(i) {
+      aim = Math.max(0, Math.min(pages - 1, i));
+      track.scrollTo({ left: aim * pageWidth(), behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
+      settle(1500); ends();
+    }
+    // 一頁幾檔依螢幕寬度而定：電腦 3、平板 2、手機 1
+    function pitch() { return items.length > 1 ? track.children[1].offsetLeft - track.children[0].offsetLeft : track.clientWidth || 1; }
+    function perPage() { return Math.max(1, Math.floor(track.clientWidth / pitch())); }
+    function pageWidth() { return pitch() * perPage(); }
+    var dots = h("div", { class: "ctrl" });
+    var back = step("往前看快截止的優惠", -1, "i-prev"), ahead = step("看更多快截止的優惠", 1, "i-next");
+    back.disabled = true;
+    function ends() {
+      back.disabled = track.scrollLeft <= 4;
+      ahead.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      if (!track.clientWidth) return;
+      pages = Math.ceil(items.length / perPage());
+      now = ahead.disabled ? pages - 1 : Math.min(pages - 1, Math.round(track.scrollLeft / pageWidth()));
+      if (dots.children.length !== pages) dots.replaceChildren.apply(dots, Array.from({ length: pages }, function (_, i) {
+        return h("button", { type: "button", class: "dot", "aria-label": "第 " + (i + 1) + " 頁，共 " + pages + " 頁", onclick: function () { toPage(i); } });
+      }));
+      dots.hidden = pages < 2;
+      Array.from(dots.children).forEach(function (b, i) { if (i === (aim === null ? now : aim)) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
+    }
+    new ResizeObserver(ends).observe(track);
+    return h("section", { class: "week" }, h("div", { class: "title" }, h("h2", {}, "一週內截止，把握時間")), track, back, ahead, dots);
+  }
+
+  // ---------- 去哪裡刷 ----------
+  function where(s) {
+    var tiles = h("div", { class: "tiles", role: "group", "aria-label": "通路" }), panel = h("div"), results = h("div", { class: "results" });
+    var fold = h("details", { class: "filters" }, h("summary", {}, "篩選條件"), panel);
+    var wide = matchMedia("(min-width:821px)"); fold.open = wide.matches;
+    wide.onchange = function () { fold.open = wide.matches; };
+    var hadFocus;
+    function press(cls, label, on, act, count, key) {
+      var pic = cls === "tile" && h("i", { class: "t-" + (window.TILE_TONE[key.slice(3)] || "violet") }, icon(window.ICONS["j-" + key.slice(3)] ? "j-" + key.slice(3) : key.slice(3)));
+      return h("button", { type: "button", class: cls, "aria-pressed": String(on), "data-key": key, onclick: function () { hadFocus = key; act(); draw(); } }, pic, pic ? h("b", {}, label) : label, count == null ? null : h("span", {}, count + " 筆"));
+    }
+    function draw() {
+      save(s); sync();
+      var noCat = matches(s, "cat");
+      tiles.replaceChildren.apply(tiles, D.categories.map(function (c) {
+        var n = noCat.filter(function (o) { return o.cats.indexOf(c.id) >= 0; }).length;
+        return press("tile", c.name, s.cat.indexOf(c.id) >= 0, function () { flip(s.cat, c.id); }, n, "cat" + c.id);
+      }));
+      panel.replaceChildren.apply(panel, GROUPS.filter(function (g) { return g[0] !== "cat"; }).map(function (g) {
+        var opts = g[2] || s.card.map(function (v) { var x = v.split("."); return { id: v, name: v === "none" ? "未註明卡別" : cardName(x[0], x[1]) || v }; });
+        opts = opts.filter(function (x) { return s[g[0]].indexOf(x.id) >= 0 || OFFERS.some(function (o) { return g[3](o).indexOf(x.id) >= 0; }); });
+        function chips(xs, label) {
+          return h("div", { class: "chips", role: label ? "group" : null, "aria-label": label || null }, xs.map(function (x) {
+            return press("chip", x.name, s[g[0]].indexOf(x.id) >= 0, function () { flip(s[g[0]], x.id); }, null, g[0] + x.id);
+          }));
+        }
+        if (!opts.length) return "";
+        return h("fieldset", {}, h("legend", {}, g[1]), g[0] !== "bank" ? chips(opts) : BANK_GROUPS.map(function (k) {
+          var xs = opts.filter(function (x) { return k.banks.indexOf(x) >= 0; });
+          return xs.length ? [h("p", { class: "kind", "aria-hidden": "true" }, k.name), chips(xs, k.name)] : null;
+        }));
+      }));
+      paint();
+      if (hadFocus) { var f = main.querySelector('[data-key="' + hadFocus + '"]'); if (f) f.focus({ preventScroll: true }); hadFocus = null; }
+    }
+    function clear() { GROUPS.forEach(function (g) { s[g[0]] = []; }); s.q = s.from = s.to = ""; search.value = ""; draw(); }
+    function paint() {
+      var items = matches(s).sort(sorter(s.sort)), any = s.q || s.from || s.to || GROUPS.some(function (g) { return s[g[0]].length; });
+      total.textContent = num(items.length); week.hidden = !!any;
+      results.replaceChildren(
+        h("div", { class: "count" }, h("span", { "aria-live": "polite" }, "共 " + num(items.length) + " 筆優惠"), topPager, any && h("button", { type: "button", class: "link", onclick: clear }, "清除全部條件")),
+        items.length ? listBox : list(items, "沒有符合全部條件的優惠，試著取消一兩個條件。"));
+      found = items; topPager.replaceChildren(); split(); turn(0);
+    }
+    // 電腦版的清單和左側篩選欄（到「卡片種類」為止）一樣高，其餘翻頁；手機每頁 10 筆
+    var found = [], starts = [0], page = 0, listBox = h("div", { class: "pages" }), topPager = h("div", { class: "toppager", role: "navigation", "aria-label": "優惠清單頁數" }), sized = "";
+    // 先依文字長度估每筆的高度，再決定每頁放到第幾筆，不必把上千筆都畫出來量
+    function split() {
+      var w = results.offsetWidth - 378, room = panel.offsetHeight - 96, used = 0, count = 0;
+      function lines(text, size) { return Math.ceil((text || "").split("").reduce(function (n, c) { return n + (c.charCodeAt(0) < 256 ? .56 : 1); }, 0) * size / w); }
+      sized = [wide.matches, results.offsetWidth, panel.offsetHeight].join();
+      starts = [0];
+      found.forEach(function (o, i) {
+        var who = N.bank[o.bank] + cardText(o) + "＿＿＿", meta = o.cats.map(function (c) { return N.cat[c] + "＿＿"; }).join("") + (o.register ? "需登錄＿＿" : "");
+        var tall = 52 + Math.max(117, lines(who, 14) * 24 + 4 + lines(o.title, 17) * 25 + Math.min(2, lines(o.summary, 15)) * 24 + 8 + (lines(meta, 13) + (o.by ? lines(o.by + "出處：。非官網資料，請以銀行公告為準", 14) : 0)) * 27);
+        if (count && (wide.matches ? used + tall > room : count === 10)) { starts.push(i); used = count = 0; }
+        used += tall; count++;
+      });
+    }
+    function turn(p) {
+      if (!found.length) return;
+      var pages = starts.length; page = Math.max(0, Math.min(pages - 1, p));
+      var ul = h("ul", { class: "list" + (page < pages - 1 ? " full" : "") }, found.slice(starts[page], starts[page + 1]).map(function (o) { return row(o); }));
+      listBox.replaceChildren(ul, pages > 1 ? pager(pages) : "");
+      topPager.replaceChildren.apply(topPager, pages > 1 ? [step(-1, "上一頁", "i-prev"), h("span", {}, h("b", {}, page + 1), " / " + pages + " 頁"), step(1, "下一頁", "i-next")] : []);
+      function over() { return wide.matches && results.offsetHeight > panel.offsetHeight + 1; }
+      if (over()) ul.classList.add("tight");
+      // 估高偏低時實際量過，放不下的最後一筆移到下一頁
+      if (over() && ul.children.length > 1) {
+        if (page < pages - 1) starts[page + 1]--; else starts.push(found.length - 1);
+        turn(page);
+      }
+    }
+    function step(d, label, ic) {
+      return h("button", { type: "button", class: "pg turn", "aria-label": label, disabled: page + d < 0 || page + d >= starts.length, onclick: function () {
+        turn(page + d);
+        var b = topPager.querySelectorAll("button"), now = b[d > 0 ? 1 : 0];
+        (now.disabled ? b[d > 0 ? 0 : 1] : now).focus({ preventScroll: true });
+      } }, icon(ic));
+    }
+    function pager(pages) {
+      function go(label, p, body, cls) {
+        return h("button", { type: "button", class: "pg" + (cls || ""), "aria-label": label, "aria-current": p === page && !cls ? "page" : null, disabled: p < 0 || p >= pages, onclick: function () {
+          turn(p);
+          var now = listBox.querySelector("[aria-current]"); if (now) now.focus({ preventScroll: true });
+          results.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
+        } }, body);
+      }
+      // 頁碼：頭、尾、目前頁與左右各一頁，中間省略
+      var near = [0, page - 1, page, page + 1, pages - 1];
+      if (page < 3) near.push(1, 2, 3); if (page > pages - 4) near.push(pages - 2, pages - 3, pages - 4);
+      near = near.filter(function (n, i) { return n >= 0 && n < pages && near.indexOf(n) === i; }).sort(function (a, b) { return a - b; });
+      return h("div", { class: "pager", role: "navigation", "aria-label": "優惠清單頁碼" }, go("上一頁", page - 1, icon("i-prev"), " turn"),
+        near.map(function (n, i) { return [i > 0 && n - near[i - 1] > 1 && h("span", { "aria-hidden": "true" }, "…"), go("第 " + (n + 1) + " 頁，共 " + pages + " 頁", n, n + 1)]; }),
+        go("下一頁", page + 1, icon("i-next"), " turn"));
+    }
+    // 篩選欄高度或視窗寬度改變時重新分頁，保留正在看的那一筆
+    new ResizeObserver(function () {
+      if (sized === [wide.matches, results.offsetWidth, panel.offsetHeight].join()) return;
+      var first = starts[page]; split();
+      turn(starts.filter(function (x) { return x <= first; }).length - 1);
+    }).observe(panel);
+    // 面板的下拉選單只處理單選，複選請用下方篩選條件
+    function menu(key, label, all, opts) {
+      var first = h("option", { value: "" }, all), e = h("select", { "aria-label": label, onchange: function () { s[key] = e.value ? [e.value] : []; draw(); } },
+        first, key === "bank" ? BANK_GROUPS.map(function (k) { return h("optgroup", { label: k.name }, k.banks.map(option)); }) : opts.map(option));
+      function option(x) { return h("option", { value: x.id }, x.name); }
+      e.sync = function () { var n = s[key].length; first.textContent = n > 1 ? "已選 " + n + " 項" : all; e.value = n === 1 ? s[key][0] : ""; };
+      return e;
+    }
+    function sync() { bank.sync(); level.sync(); range.sync(); }
+    function jump() { sheet.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); }
+    var search = h("input", { type: "search", placeholder: "店家或活動，例如：王品", "aria-label": "搜尋優惠", value: s.q, oninput: function () { s.q = search.value.trim(); draw(); } });
+    var bank = menu("bank", "發卡銀行", "全部銀行", D.banks), level = menu("level", "卡片層級", "全部層級", D.levels);
+    var total = h("strong", {}), week = soonest();
+    // 日期區間：結束早於開始時，把另一端調成同一天
+    function dayBox(key, label) {
+      return h("input", { type: "date", "aria-label": label, min: today, onchange: function (e) {
+        s[key] = isDay(e.target.value);
+        if (s.from && s.to && s.from > s.to) s[key === "from" ? "to" : "from"] = s[key];
+        draw();
+      } });
+    }
+    var from = dayBox("from", "使用日期，開始"), to = dayBox("to", "使用日期，結束");
+    var wipe = h("button", { type: "button", class: "link", onclick: function () { s.from = s.to = ""; draw(); from.focus(); } }, "清除日期");
+    var range = h("div", { class: "range", role: "group", "aria-label": "使用日期區間" }, h("span", {}, "使用日期"), from, h("span", {}, "至"), to, wipe);
+    range.sync = function () {
+      if (from.value !== s.from) from.value = s.from;
+      if (to.value !== s.to) to.value = s.to;
+      to.min = s.from > today ? s.from : today; wipe.hidden = !s.from && !s.to;
+    };
+    var sort = h("select", { "aria-label": "排序", onchange: function () { s.sort = sort.value; save(s); paint(); } },
+      h("option", { value: "end" }, "即將截止優先"), h("option", { value: "new" }, "最新收錄優先"), h("option", { value: "rate" }, "標示優惠幅度大優先"));
+    sort.value = s.sort;
+    var finder = h("form", { class: "panel finder", role: "search", onsubmit: function (e) { e.preventDefault(); jump(); } },
+      h("label", { class: "field wide" }, icon("i-search"), search), h("label", { class: "field" }, icon("i-bank"), bank), h("label", { class: "field" }, icon("i-card"), level),
+      h("p", { class: "total" }, total, "筆符合"), h("button", { class: "btn", type: "submit" }, "看優惠", icon("i-next", "arrow")));
+    var sheet = h("div", { class: "sheet" }, h("div", { class: "wrap" }, h("div", { class: "title" }, h("h2", {}, "全部優惠"), h("div", { class: "tools" }, range, sort)), h("div", { class: "cols" }, fold, results)));
+    var latest = D.banks.map(function (b) { return b.updated || ""; }).sort().pop();
+    show(hero(["今天要去", h("br"), "哪裡刷？"], "彙整 " + D.banks.length + " 家發卡機構的 " + num(OFFERS.length) + " 筆優惠，" + md(latest) + " 更新。",
+      { big: true, side: promo(), extra: h("div", { class: "cta" }, h("a", { class: "btn", href: "#cards" }, "選我的卡", icon("i-next", "arrow")), h("a", { class: "ghost", href: "#calc" }, icon("i-calc"), "試算這筆刷哪張")) }),
+      finder, h("div", { class: "title" }, h("h2", {}, "選一個消費通路")), tiles, week, sheet);
+    draw();
+  }
+
+  // ---------- 我有哪張卡 ----------
+  function cardsView(s) {
+    var pick = s.bank.filter(function (id) { return N.bank[id]; })[0] || "", net = s.net.filter(function (id) { return N.net[id]; })[0] || "";
+    function entry(b, kind, id, name, stopped) {
+      var n = OFFERS.filter(function (o) { return o.bank === b && (kind === "card" ? o.cards : o.levels).indexOf(id) >= 0; }).length;
+      var slot = (kind === "level" ? "lv-" : "") + id, face = (D.faces[b] || {})[slot] || {}, nets = face.nets || [];
+      // 現行卡片沒有專屬活動也列出；層級只列活動中有寫到的
+      if (!n && !has(b, kind, id) && (kind === "level" || (id.indexOf("c-") && !nets.length))) return null;
+      if (net && nets.indexOf(net) < 0) return null;
+      var add = h("button", { type: "button", class: "add", onclick: function () { toggle(b, kind, id); paint(); } });
+      function paint() { var on = has(b, kind, id); add.textContent = on ? "已加入" : "加入卡包"; add.setAttribute("aria-pressed", String(on)); add.setAttribute("aria-label", name + (on ? "，從卡包移除" : "，加入卡包")); }
+      paint();
+      return h("div", { class: "card" }, h("button", { type: "button", class: "go", title: n ? null : "沒有專屬活動，看這家銀行的全部優惠", onclick: function () {
+        location.hash = "where?bank=" + b + (!n ? "" : kind === "card" ? "&card=" + b + "." + id : "&level=" + id);
+      } }, face.of ? h("img", { class: "face", src: "cards/pick/" + b + "-" + slot + ".webp", alt: "", width: 56, height: 35, loading: "lazy", title: kind === "level" || /公司卡$/.test(face.of) && face.of !== name ? "示意圖：" + face.of : null }) : h("i", { class: "mini " + (kind === "card" ? "named" : "lv-" + id) }), h("b", {}, name, h("span", { class: "nets" }, nets.map(function (x) { return h("img", { class: "net net-" + x, src: "logos/net-" + x + ".svg", alt: N.net[x], title: N.net[x] }); }), (nets.length ? "" : "發卡組織見官網・") + (n ? n + " 筆" : "無專屬活動") + (stopped ? "・停止新申辦" : "")))), add);
+    }
+    var tabs = [{ id: "", name: "全部銀行" }].concat(D.banks).map(function (b) {
+      return h("button", { type: "button", class: "chip", "data-bank": b.id, onclick: function () {
+        pick = b.id; s.bank = pick ? [pick] : []; save(s); draw(); center(true);
+        // 清單變短後，讓選到的銀行接在選擇列下方
+        var gap = box.getBoundingClientRect().top - bar.getBoundingClientRect().bottom;
+        if (gap < 0) scrollBy(0, gap);
+      } }, b.name);
+    });
+    var strip = h("div", { class: "strip", role: "group", "aria-label": "選擇銀行", onscroll: ends }, tabs[0], BANK_GROUPS.map(function (g) {
+      return g.banks.length ? [h("span", { class: "kind" }, g.name), tabs.filter(function (t) { return g.banks.some(function (b) { return b.id === t.dataset.bank; }); })] : null;
+    })), box = h("div", { class: "bankbox" });
+    function arrow(label, dir, d) {
+      return h("button", { type: "button", class: "slide", "aria-label": label, onclick: function () { slide(dir * strip.clientWidth * .7, true); } }, icon(d, "arrow"));
+    }
+    var prev = arrow("往前捲動銀行", -1, "i-prev"), next = arrow("往後捲動銀行", 1, "i-next");
+    var bar = h("div", { class: "banks" }, prev, strip, next);
+    var brand = [{ id: "", name: "全部" }].concat(["visa", "mastercard", "jcb", "amex"].map(function (x) { return { id: x, name: N.net[x] }; })).map(function (x) {
+      return h("button", { type: "button", class: "chip", "data-net": x.id, "aria-label": x.id ? x.name : "全部發卡組織", onclick: function () { net = x.id; s.net = net ? [net] : []; save(s); draw(); } },
+        x.id ? h("img", { class: "net net-" + x.id, src: "logos/net-" + x.id + ".svg", alt: "" }) : null, x.id === "visa" ? null : x.id ? h("span", {}, x.name) : x.name);
+    });
+    var brands = h("div", { class: "brands", role: "group", "aria-label": "發卡組織" }, h("span", { class: "kind" }, "發卡組織"), brand);
+    show(hero("你手邊有哪張卡？", "點卡片名稱看專屬活動，或加入卡包，之後只看用得到的優惠。標示「無專屬活動」的卡，仍可用銀行的一般優惠。", { icon: "pay", side: freshPanel() }),
+      bar, brands, box);
+    // 每頁最多六張，左右切換
+    function sixes(title, items, bank) {
+      var at = 0, pages = Math.ceil(items.length / 6), grid = h("div", { class: "pick" }), count = h("span", { "aria-live": "polite" });
+      function flip(d, label, ic) { return h("button", { type: "button", class: "pg turn", "aria-label": bank + title + label, onclick: function () { grid.style.minHeight = grid.offsetHeight + "px"; at += d; draw6(); } }, icon(ic)); }
+      var back = flip(-1, "上一頁", "i-prev"), on = flip(1, "下一頁", "i-next");
+      function draw6() {
+        grid.replaceChildren.apply(grid, items.slice(at * 6, at * 6 + 6));
+        count.replaceChildren(h("b", {}, at + 1), " / " + pages + " 頁"); back.disabled = !at; on.disabled = at === pages - 1;
+      }
+      draw6();
+      return h("div", { class: "sixes" }, h("div", { class: "group" }, title + "（" + items.length + "）", pages > 1 && h("div", { class: "toppager" }, back, count, on)), grid);
+    }
+    function section(b) {
+        var cs = (D.cards[b.id] || []).map(function (c) { return entry(b.id, "card", c.id, c.name, c.stopped); }).filter(Boolean);
+        var ls = D.levels.filter(function (l) { return l.id !== "all"; }).map(function (l) { return entry(b.id, "level", l.id, l.name); }).filter(Boolean);
+        var mine = OFFERS.filter(function (o) { return o.bank === b.id; }), rest = mine.filter(unnamed).length;
+        if (net && !cs.length && !ls.length) return null;
+        return h("div", { class: "bank" },
+          h("header", {}, h("h2", {}, h("img", { class: "logo", src: "logos/" + b.id + ".webp", alt: "", width: 44, height: 44, loading: "lazy", onerror: function (e) { e.target.replaceWith(h("i", { class: "mono", "aria-hidden": "true" }, b.name.replace("台北", "").charAt(0))); } }), b.name), h("a", { href: "#where?bank=" + b.id }, "看全部 " + mine.length + " 筆")),
+          cs.length ? sixes("卡片", cs, b.name) : null,
+          ls.length ? sixes("卡片層級", ls, b.name) : null,
+          !net && h("p", { class: "tallyup" }, "全部 " + mine.length + " 筆 ＝ 寫明卡片或層級 " + (mine.length - rest) + " 筆 ＋ ",
+            rest ? h("a", { href: "#where?bank=" + b.id + "&card=none" }, "未註明 " + rest + " 筆") : "未註明 0 筆", "。同一筆可能適用多張卡，各卡筆數相加會重複計算。"));
+    }
+    function draw() {
+      box.replaceChildren.apply(box, D.banks.filter(function (b) { return !pick || b.id === pick; }).map(section).filter(Boolean));
+      if (!box.children.length) box.append(h("div", { class: "empty" }, h("p", {}, "這家銀行沒有查到這個發卡組織的卡片。")));
+      brand.forEach(function (t) { t.setAttribute("aria-pressed", String(t.dataset.net === net)); });
+      tabs.forEach(function (t) { t.setAttribute("aria-pressed", String(t.dataset.bank === pick)); });
+    }
+    // 只左右捲動選擇列，把選到的銀行帶到中間
+    function center(smooth) {
+      var t = tabs.filter(function (x) { return x.dataset.bank === pick; })[0];
+      slide(t.offsetLeft - (strip.clientWidth - t.offsetWidth) / 2 - strip.scrollLeft, smooth);
+    }
+    function slide(dx, smooth) {
+      strip.scrollBy({ left: dx, behavior: smooth && !matchMedia("(prefers-reduced-motion:reduce)").matches ? "smooth" : "auto" });
+    }
+    function ends() {
+      prev.disabled = strip.scrollLeft <= 1;
+      next.disabled = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 1;
+    }
+    draw(); center(); ends();
+  }
+
+  // ---------- 卡包與提醒 ----------
+  function walletView() {
+    if (!wallet.length) {
+      show(hero("我的卡包", "先選手邊的卡，再看適用優惠與截止提醒。", { icon: "shopping" }), h("div", { class: "empty" }, h("p", {}, "加入手邊的卡片後，這裡會列出適用的優惠和快截止的活動。"), h("a", { class: "btn", href: "#cards" }, "選擇我的卡片")));
+      return;
+    }
+    var yes = [], maybe = [];
+    OFFERS.forEach(function (o) { var f = walletFit(o); if (f === "yes") yes.push(o); else if (f) maybe.push(o); });
+    var all = yes.concat(maybe), by = sorter("end");
+    var soon = all.filter(function (o) { return active(o) && o.end && days(o.end) <= 7; }).sort(by);
+    var next = all.filter(function (o) { return !active(o); }).sort(function (a, b) { return a.start.localeCompare(b.start); });
+    function sec(t, items, note) { return h("section", {}, h("h2", {}, t + "（" + items.length + "）"), note && h("p", { class: "group" }, note), list(items, "目前沒有。")); }
+    show(hero("我的卡包", "卡包只存在這台裝置的瀏覽器裡，不會上傳。清除瀏覽資料後會消失。", { icon: "shopping" }),
+      h("div", { class: "mine" }, wallet.map(function (w) {
+        return h("button", { type: "button", class: "chip", "aria-label": "移除 " + wName(w), onclick: function () { toggle(w.bank, w.kind, w.id); walletView(); } }, wName(w) + "　移除");
+      }), h("a", { class: "btn", href: "#cards" }, "新增卡片")),
+      sec("7 天內截止", soon, "標示「需登錄」的活動，記得在截止前到銀行網站登錄。"),
+      sec("即將開始", next),
+      sec("活動有提到你的卡", yes.slice().sort(by), "多張卡並列的活動，各卡優惠可能不同，請以官網說明為準。"),
+      sec("同銀行，需確認卡別", maybe.slice().sort(by), "活動沒有寫清楚適用卡片，使用前請點進活動確認。"));
+  }
+
+  // ---------- 收藏 ----------
+  function savedView() {
+    var top = hero("我的收藏", "收藏只存在這台裝置的瀏覽器裡，不會上傳，換裝置不會同步。", { icon: "i-heart" });
+    if (!saved.length) {
+      show(top, h("div", { class: "empty" }, h("p", {}, "還沒有收藏。在優惠上點愛心，就會出現在這裡。"), h("a", { class: "btn", href: "#where" }, "去看優惠")));
+      return;
+    }
+    var found = {}; OFFERS.forEach(function (o) { found[o.id] = o; });
+    var live = saved.map(function (x) { return found[x.id]; }).filter(Boolean).sort(sorter("end"));
+    var gone = saved.filter(function (x) { return !found[x.id]; });
+    show(top,
+      live.length > 0 && h("section", {}, h("h2", {}, "收藏的優惠（" + live.length + "）"), h("p", { class: "group" }, "快截止的排在前面。再點一次愛心就取消收藏，離開這頁後會從清單移除。"), list(live)),
+      gone.length > 0 && h("section", {}, h("h2", {}, "已過期或下架（" + gone.length + "）"),
+        h("ul", { class: "gone" }, gone.map(function (x) { return h("li", {}, (N.bank[x.bank] ? N.bank[x.bank] + "　" : "") + x.title + (x.end ? "（至 " + md(x.end) + "）" : "")); })),
+        h("button", { type: "button", class: "chip", onclick: function () { keep(saved.filter(function (x) { return found[x.id]; })); savedView(); } }, "清掉這些")));
+  }
+
+  // ---------- 試算 ----------
+  var calcState = { amount: 3000, cat: "food", mine: wallet.length > 0 };
+  function calc() {
+    var out = h("div", { "aria-live": "polite" });
+    var amt = h("input", { type: "number", min: 1, max: 9999999, step: 1, inputmode: "numeric", value: calcState.amount, oninput: paint });
+    var cat = h("select", { onchange: paint }, D.categories.map(function (c) { return h("option", { value: c.id }, c.name); })); cat.value = calcState.cat;
+    var mine = h("input", { type: "checkbox", onchange: paint }); mine.checked = calcState.mine && wallet.length > 0; mine.disabled = !wallet.length;
+    function paint() {
+      var a = Number(amt.value); calcState = { amount: amt.value, cat: cat.value, mine: mine.checked };
+      if (!(a > 0)) { out.replaceChildren(h("div", { class: "empty" }, "請輸入大於 0 的消費金額。")); return; }
+      var pool = OFFERS.filter(function (o) { return active(o) && o.cats.indexOf(cat.value) >= 0 && (!mine.checked || walletFit(o)); });
+      var rows = pool.filter(function (o) { return o.rate && !/訂閱|套餐|第二|第2|試用/.test(o.title + o.summary); }).map(function (o) {
+        var raw = a * o.rate / 100, val = o.cap ? Math.min(raw, o.cap) : raw, note = "未寫明上限";
+        if (o.cap) note = raw >= o.cap ? "已達標示上限 " + num(o.cap) : "再刷約 " + num(o.cap / (o.rate / 100) - a) + " 元達標示上限 " + num(o.cap);
+        if (mine.checked && walletFit(o) !== "yes") note += "，卡別需確認";
+        return { offer: o, val: val, big: "$" + num(val), small: "最高，以 " + o.rateText + " 計", note: note };
+      }).sort(function (x, y) { return y.val - x.val; });
+      out.replaceChildren(h("div", { class: "count" }, h("span", {}, "可試算 " + rows.length + " 筆，另有 " + (pool.length - rows.length) + " 筆沒寫回饋率，或只限特定品項")), list(rows, "這個條件下沒有寫明回饋率的優惠。"));
+    }
+    show(hero("這筆消費刷哪張？", "用活動標示的最高回饋率或折數估算。實際常需登錄、達門檻或指定卡別，多半低於這個金額。", { icon: "bills" }),
+      h("div", { class: "panel form" }, h("label", {}, "消費金額（元）", amt), h("label", {}, "通路", cat),
+        h("label", { class: "check" }, mine, wallet.length ? "只看卡包裡的卡" : "只看卡包裡的卡（尚未加入卡片）")), out);
+    paint();
+  }
+
+  // ---------- 啟動 ----------
+  function route(e) {
+    var s = parse();
+    document.querySelectorAll("[data-tab]").forEach(function (a) { if (a.dataset.tab === s.tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+    ({ where: where, cards: cardsView, wallet: walletView, saved: savedView, calc: calc })[s.tab](s);
+    if (e) { scrollTo(0, 0); main.focus({ preventScroll: true }); }
+  }
+  document.getElementById("sources").append.apply(document.getElementById("sources"), D.banks.map(function (b) {
+    // 有非官網來源的優惠，或最近一次抓取失敗，用米色字標註
+    var other = OFFERS.filter(function (o) { return o.bank === b.id && o.by; }).length, lost = !b.ok || (b.market && !D.rakuten.ok);
+    return h("li", { class: other || lost ? "beige" : null }, h("a", { href: b.home, target: "_blank", rel: "noopener noreferrer" }, b.name),
+      "：" + [(b.manual || !b.market) && (b.updated ? md(b.updated) + (b.manual ? " 人工整理" : " 更新") + (b.ok ? "" : "（最近一次抓取失敗）") : "尚無資料"),
+        b.market && "樂天市場活動" + (D.rakuten.updated ? " " + md(D.rakuten.updated) + " 自動更新" : "") + (D.rakuten.ok ? "" : "（最近一次抓取失敗）")].filter(Boolean).join("，"), b.id === "fubon" ? "，僅收各分類最新活動" : "", other ? "，" + (other === b.count ? "全部" : "其中 " + other + " 筆") + "非銀行官網發布" : "");
+  }));
+  document.getElementById("unlisted").append.apply(document.getElementById("unlisted"), D.unlisted.map(function (b) {
+    return h("li", {}, h("a", { href: b.home, target: "_blank", rel: "noopener noreferrer" }, b.name), "：" + b.why);
+  }));
+  // 收合時也看得到的摘要
+  document.getElementById("sourceNote").textContent = D.banks.length + " 家，最近更新 " + md(D.banks.map(function (b) { return b.updated || ""; }).sort().pop());
+  document.getElementById("unlisted").closest("details").hidden = !D.unlisted.length;
+  document.getElementById("unlistedNote").textContent = D.unlisted.length + " 家";
+  document.querySelectorAll(".foot summary").forEach(function (s) { s.append(icon("i-next", "turn")); });
+  document.querySelectorAll("[data-icon]").forEach(function (a) { a.prepend(icon(a.dataset.icon)); });
+  badge(); tally(); addEventListener("hashchange", route); route();
+})();
+</script>
+</body>
+</html>
